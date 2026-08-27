@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
-    --fontColorBlack: rgb(0, 0, 0);
-    --fontColorWhite: rgb(255, 255, 255);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
+    --fontColorBlack: var(--text-primary);
+    --fontColorWhite: var(--bg-card);
     --backgroundColor: #E6FFED;
 }
 
@@ -31,7 +31,7 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color: #fff;
+    background-color: var(--bg-card);
 }
 
 .topLeft {
@@ -68,7 +68,7 @@
 .main-container {
     width: 100%;
     max-width: 900px;
-    background-color: #ffffff;
+    background-color: var(--bg-card);
     border: 2px solid black;
     border-radius: 15px;
     padding: 20px 25px;
@@ -82,7 +82,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 2px solid #f0f0f0;
+    border-bottom: 2px solid var(--bg-secondary);
     margin-bottom: 25px;
     padding-bottom: 20px;
 }
@@ -97,12 +97,12 @@
     font-family: 'Sarabun', sans-serif;
     font-size: 15px;
     font-weight: 600;
-    color: #555;
+    color: var(--text-secondary);
     background-color: transparent;
     border: none;
     padding: 10px 18px;
     cursor: pointer;
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     text-decoration: none;
     /* เอาขีดเส้นใต้ลิงก์ออก */
     transition: background-color 0.2s, color 0.2s;
@@ -156,20 +156,20 @@
 /* --- รายการดาวน์โหลด --- */
 .download-item {
     background-color: #f7f7f7;
-    border: 1px solid #e0e0e0;
-    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
     padding: 18px 25px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 12px;
     font-size: 16px;
-    color: #333;
+    color: var(--text-primary);
 }
 
 .download-icon {
     font-size: 22px;
-    color: #555;
+    color: var(--text-secondary);
     cursor: pointer;
     transition: color 0.2s;
 }
@@ -183,7 +183,7 @@
 .no-content {
     text-align: center;
     padding: 60px 0;
-    color: #888;
+    color: var(--border-color);
     font-size: 18px;
     font-weight: 600;
 }
@@ -226,7 +226,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid var(--border-color);
     padding-bottom: 10px;
     margin-bottom: 5px;
 }
@@ -235,7 +235,7 @@
     font-size: 20px;
     /* เพิ่มขนาดตามรูป */
     font-weight: 700;
-    color: #333;
+    color: var(--text-primary);
 }
 
 /* [ใหม่] ปุ่มปิด X แบบวงกลม */
@@ -247,7 +247,7 @@
     height: 30px;
     border: none;
     background-color: transparent;
-    color: #555;
+    color: var(--text-secondary);
     font-size: 20px;
     font-weight: bold;
     line-height: 1;
@@ -256,13 +256,13 @@
 }
 
 .modal-close-btn-circle:hover {
-    color: #000;
-    border-color: #000;
+    color: var(--text-primary);
+    border-color: var(--text-primary);
 }
 
 .modal-subtitle {
     font-size: 14px;
-    color: #555;
+    color: var(--text-secondary);
     margin-bottom: 20px;
     /* เพิ่มระยะห่าง */
 }
@@ -288,8 +288,8 @@
     /* เพิ่ม padding */
     font-size: 14px;
     font-family: 'Sarabun', sans-serif;
-    border: 1px solid #ccc;
-    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
     /* ทำให้ขอบมนขึ้น */
 }
 
@@ -299,14 +299,14 @@
     /* ใช้ inline-flex ให้อยู่ในบรรทัด */
     align-items: center;
     /* gap: 8px; */
-    border: 1px solid #ccc;
+    border: 1px solid var(--border-color);
     border-radius: 5px;
     padding: 10px 15px;
     text-align: center;
     cursor: pointer;
-    background-color: #f9f9f9;
+    background-color: var(--bg-secondary);
     font-size: 14px;
-    color: #555;
+    color: var(--text-secondary);
 }
 
 .file-upload-btn .upload-icon {
@@ -314,7 +314,7 @@
 }
 
 .file-upload-btn:hover {
-    background-color: #f0f0f0;
+    background-color: var(--bg-secondary);
     border-color: #aaa;
 }
 
@@ -345,20 +345,20 @@
 
 /* [ใหม่] ปุ่มยกเลิก (แบบขอบ) */
 .btn-cancel-outline {
-    background-color: #ffffff;
-    color: #555;
-    border: 1px solid #ccc;
+    background-color: var(--bg-card);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
 }
 
 .btn-cancel-outline:hover {
-    background-color: #f0f0f0;
+    background-color: var(--bg-secondary);
 }
 
 /* [ใหม่] ปุ่มยืนยัน (สีเขียวอ่อน) */
 .btn-confirm-light {
     background-color: #90ee90;
     /* สีเขียวอ่อน */
-    color: #333;
+    color: var(--text-primary);
     /* สีตัวอักษรเข้ม */
 }
 
@@ -406,7 +406,7 @@
     /* จัดกึ่งกลางแนวตั้ง */
     transform: translateY(-50%);
     font-size: 16px;
-    color: #888;
+    color: var(--border-color);
     cursor: pointer;
 }
 
@@ -420,19 +420,19 @@
 /* [ใหม่] กล่องแสดงชื่อไฟล์ (ในหน้าแก้ไข) */
 .file-display-box {
     position: relative;
-    border: 1px solid #ccc;
+    border: 1px solid var(--border-color);
     border-radius: 5px;
     padding: 11.5px 15px;
     /* เว้นที่ไอคอนขวา */
-    background-color: #f9f9f9;
+    background-color: var(--bg-secondary);
     font-size: 14px;
-    color: #333;
+    color: var(--text-primary);
     /* สีชื่อไฟล์ */
     cursor: pointer;
 }
 
 .file-display-box:hover {
-    background-color: #f0f0f0;
+    background-color: var(--bg-secondary);
 }
 
 /* ไอคอนในกล่องแสดงไฟล์ */
@@ -442,5 +442,5 @@
     top: 50%;
     transform: translateY(-50%);
     font-size: 16px;
-    color: #888;
+    color: var(--border-color);
 }

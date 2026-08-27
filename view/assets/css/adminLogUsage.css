@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
-    --fontColorBlack: rgb(0, 0, 0);
-    --fontColorWhite: rgb(255, 255, 255);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
+    --fontColorBlack: var(--text-primary);
+    --fontColorWhite: var(--bg-card);
     --backgroundColor: #E6FFED;
 }
 
@@ -59,7 +59,7 @@
 .box-left {
     width: 69%;
     background: linear-gradient(to right, #3a4a3f, #1a9e3e);
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     padding: 20px;
     display: grid;
     grid-template-areas:
@@ -90,25 +90,25 @@
 .form-group select {
     background-color: white;
     border: none;
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     padding: 5px 15px;
     font-size: 14px;
     flex: 1;
     box-sizing: border-box;
-    color: #333;
+    color: var(--text-primary);
 }
 
 .form-group input[type="text"]::placeholder {
-    color: #888;
+    color: var(--border-color);
     opacity: 1;
 }
 
 .form-group select:invalid {
-    color: #888;
+    color: var(--border-color);
 }
 
 .form-group select option {
-    color: #333;
+    color: var(--text-primary);
 }
 
 .username-group {
@@ -183,7 +183,7 @@
     font-weight: bold;
     font-size: 0.9rem;
     border: none;
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     cursor: pointer;
     border: gray 1.5px solid;
     background-color: white;
@@ -197,9 +197,9 @@
 
 .content-table {
     width: 100%;
-    background-color: #ffffff;
+    background-color: var(--bg-card);
     padding: 24px;
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     border: black 1.5px solid;
 }
 
@@ -214,7 +214,7 @@ th,
 td {
     padding: 10px 12px;
     vertical-align: middle;
-    border-bottom: 1px solid #f0f0f0;
+    border-bottom: 1px solid var(--bg-secondary);
     white-space: nowrap;
 }
 
@@ -232,7 +232,7 @@ thead th {
 
 tbody td {
     font-size: 15px;
-    color: #444;
+    color: var(--text-primary);
 }
 
 tbody tr:last-child td {
@@ -250,7 +250,7 @@ td:first-child {
     font-size: 13px;
     font-weight: bold;
     color: black;
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     width: 85%;
     text-align: center;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);

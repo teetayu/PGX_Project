@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
-    --fontColorBlack: rgb(0, 0, 0);
-    --fontColorWhite: rgb(255, 255, 255);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
+    --fontColorBlack: var(--text-primary);
+    --fontColorWhite: var(--bg-card);
     --backgroundColor: #E6FFED;
 }
 
@@ -41,14 +41,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid #000;
+    border-left: 1px solid var(--text-primary);
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: #60DB83;
+    background: var(--accent-secondary);
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -68,7 +68,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #FFFFFF;
+    background: var(--bg-card);
     padding: 32px 56px 28px;
     margin: -40px -56px 32px;
     border-bottom: 1px solid rgba(20, 56, 31, 0.14);
@@ -93,7 +93,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #ffffff;
+    background-color: var(--bg-card);
     padding: 32px 56px 28px;
     margin: -40px -56px 32px;
     border-bottom: 1px solid rgba(20, 56, 31, 0.14);
@@ -102,7 +102,7 @@
 .patient2-header h1 {
     margin: 0;
     font-size: 48px;
-    color: #111;
+    color: var(--text-primary);
     font-weight: 700;
 }
 
@@ -115,7 +115,7 @@
 .patient2-header-separator {
     width: 2px;
     height: 42px;
-    background: #000000;
+    background: var(--text-primary);
     border-radius: 1px;
 }
 
@@ -127,7 +127,7 @@
     justify-content: center;
     border-radius: 50%;
     border: 1.8px solid rgba(34, 104, 58, 0.6);
-    background: #ffffff;
+    background: var(--bg-card);
     box-shadow: 0 6px 18px rgba(22, 64, 37, 0.18);
     cursor: pointer;
 }
@@ -155,8 +155,8 @@
     border: none;
     border-radius: 24px;
     padding: 10px 28px;
-    background: #60db83;
-    color: #0d2816;
+    background: var(--accent-secondary);
+    color: var(--text-primary);
     font-size: 16px;
     font-weight: 600;
     cursor: pointer;
@@ -165,9 +165,9 @@
 
 /* ========== Result Card ========== */
 .result-card {
-    background: #ffffff;
-    border: 2px solid #cccccc;
-    border-radius: 20px;
+    background: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: var(--border-radius-xl);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     max-width: calc(100% - 112px);
     width: 100%;
@@ -194,7 +194,7 @@
     margin: 0;
     font-size: 18px;
     font-weight: 700;
-    color: #0f3b1e;
+    color: var(--text-primary);
 }
 
 /* ไอคอนวงกลมด้านซ้าย */
@@ -233,7 +233,7 @@
 .verify-text {
     font-size: 14px;
     font-weight: 700;
-    color: #000000;
+    color: var(--text-primary);
 }
 
 /* จุดเขียว 20x20 ไม่มีขอบ */
@@ -247,9 +247,9 @@
 /* ตัวเนื้อหาการ์ด */
 .result-card-body {
     padding: 24px;
-    background: #f5f5f5;
-    border-radius: 12px;
-    border: 2px solid #dddddd;
+    background: var(--bg-secondary);
+    border-radius: var(--border-radius-md);
+    border: 2px solid var(--border-color);
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
 }
 
@@ -279,10 +279,10 @@
 
 .print-button {
     border: none;
-    border-radius: 20px;
+    border-radius: var(--border-radius-xl);
     padding: 10px 24px;
     background: linear-gradient(90deg, #12a541 0%, #0b5b24 100%);
-    color: #ffffff;
+    color: var(--bg-card);
     font-size: 14px;
     font-weight: 600;
     box-shadow: 0 4px 12px rgba(12, 78, 31, 0.18);
@@ -300,11 +300,11 @@
     width: 100%;
     border-collapse: collapse;
     border: 1px solid rgba(24, 70, 36, 0.3);
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     overflow: hidden;
-    background: #f5f5f5;
+    background: var(--bg-secondary);
     font-size: 14px;
-    color: #143820;
+    color: var(--text-primary);
     table-layout: fixed;
 }
 
@@ -317,7 +317,7 @@
 }
 
 .result-info-table th {
-    background: #f5f5f5;
+    background: var(--bg-secondary);
     font-weight: 700;
     width: 22%;
     border-left: none;
@@ -325,7 +325,7 @@
 }
 
 .result-info-table td {
-    background: #f5f5f5;
+    background: var(--bg-secondary);
     font-weight: 600;
     border-left: none;
     border-right: none;
@@ -350,11 +350,11 @@
     justify-content: flex-start;
     min-height: 32px;
     padding: 4px 14px;
-    border: 1.2px solid #0f341b;
+    border: 1.2px solid var(--text-primary);
     border-radius: 6px;
-    background: #f5f5f5;
+    background: var(--bg-secondary);
     font-size: 14px;
-    color: #111111;
+    color: var(--text-primary);
     box-shadow: none;
     width: 100%;
 }
@@ -363,7 +363,7 @@
 
 .geno-section {
     width: 100%;
-    background: #f5f5f5;
+    background: var(--bg-secondary);
     border-top: none !important;   /* 🔥 ลบเส้นบนที่เห็นในภาพ */
 }
 
@@ -419,11 +419,11 @@
     justify-content: flex-start;
     min-height: 32px;
     padding: 4px 14px;
-    border: 1.2px solid #0f341b;
+    border: 1.2px solid var(--text-primary);
     border-radius: 6px;
-    background: #f5f5f5;
+    background: var(--bg-secondary);
     font-size: 14px;
-    color: #111111;
+    color: var(--text-primary);
     box-shadow: none;
     width: 100%;
 }

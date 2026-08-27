@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
-    --fontColorBlack: rgb(0, 0, 0);
-    --fontColorWhite: rgb(255, 255, 255);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
+    --fontColorBlack: var(--text-primary);
+    --fontColorWhite: var(--bg-card);
     --backgroundColor: #E6FFED;
     --backgroundColorWhite: #ffff;
 }
@@ -49,14 +49,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid #000;
+    border-left: 1px solid var(--text-primary);
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: #60DB83;
+    background: var(--accent-secondary);
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -80,8 +80,8 @@
 
 .patient-box {
     padding: 20px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
 }
 
 .panel-title {
@@ -105,7 +105,7 @@
     /* ❌ เอาขอบออก */
     outline: none;
     /* ❌ เอาเส้นขอบเวลา focus ออก */
-    color: #fff;
+    color: var(--bg-card);
     width: 120px;
     height: 30px;
     border-radius: 15px;
@@ -118,11 +118,11 @@
 
 .paper-wrap {
     background: #F2F2F2;
-    border: 1px solid #000;
+    border: 1px solid var(--text-primary);
 }
 
 .paper {
-    background: #fff;
+    background: var(--bg-card);
     padding: 25px;
 }
 
@@ -134,7 +134,7 @@
 
 .paper-sep {
     margin-top: 5px;
-    background-color: #000;
+    background-color: var(--text-primary);
 }
 
 .paper-title {
@@ -204,7 +204,7 @@
 .order-table .th-code,
 .order-table .th-name {
     padding: 8px 10px;
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--text-primary);
     /* เส้นแนวนอนใต้หัวตาราง */
     position: relative;
     /* เพิ่มส่วนนี้เพื่อจัดให้อยู่ตรงกลางแนวตั้งและแนวนอน */
@@ -221,7 +221,7 @@
     bottom: -10px;
     left: 140px;
     width: 0.5px;
-    background: #000;
+    background: var(--text-primary);
     pointer-events: none;
 }
 
@@ -230,7 +230,7 @@
 .order-table .td {
     padding: 5px 5px;
     /* ระยะห่างข้อความบน–ล่าง */
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--text-primary);
     /* เส้นแนวนอนคั่นแถว */
     position: relative;
 }
@@ -272,7 +272,7 @@
     padding: 14px 18px;
     font-size: 16px;
     font-family: 'Inter', sans-serif;
-    color: #333;
+    color: var(--text-primary);
     outline: none;
 }
 
@@ -322,7 +322,7 @@
 .sign .line {
     width: 178px;
     height: 1px;
-    background: #000;
+    background: var(--text-primary);
     margin-bottom: 6px;
     /* ระยะระหว่างเส้นกับคำอธิบาย */
 }
@@ -359,7 +359,7 @@
         margin: 0 !important;
         padding: 0 !important;
         width: 100% !important;
-        background: #fff !important;
+        background: var(--bg-card) !important;
     }
 
     /* กันบล็อกสำคัญถูกตัดหน้า */

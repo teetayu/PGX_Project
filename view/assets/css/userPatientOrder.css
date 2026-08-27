@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
-    --fontColorBlack: rgb(0, 0, 0);
-    --fontColorWhite: rgb(255, 255, 255);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
+    --fontColorBlack: var(--text-primary);
+    --fontColorWhite: var(--bg-card);
     --backgroundColor: #E6FFED;
     --backgroundColorWhite: #ffff;
 }
@@ -49,14 +49,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid #000;
+    border-left: 1px solid var(--text-primary);
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: #60DB83;
+    background: var(--accent-secondary);
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -73,9 +73,9 @@
 }
 
 .patient-box {  
-    border-radius: 12px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
 }
 
 .patient {
@@ -142,8 +142,8 @@
     width: 680px;
     height: 40px;
     border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
     padding: 8px 12px 8px 16px;
 }
 
@@ -156,8 +156,8 @@
     width: 325px;
     height: 40px;
     border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
     padding: 8px 12px 8px 16px;
     margin-right: 30px;
 }
@@ -166,13 +166,13 @@
     width: 325px;
     height: 40px;
     border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
     padding: 8px 12px 8px 16px;
 }
 
 .check-box {
-    border: 1px solid #000;
+    border: 1px solid var(--text-primary);
     border-radius: 5px;
     padding: 10px 12px 16px;
     height: 402px;
@@ -196,7 +196,7 @@
 
 .check-box hr {
     border: none;
-    border-top: 1px solid #000;
+    border-top: 1px solid var(--text-primary);
     margin: 6px -12px -6px -12px;
 }
 
@@ -205,7 +205,7 @@
     font-size: 10px;
     display: flex;
     flex-direction: row;
-    background-color: #ffffff;
+    background-color: var(--bg-card);
     border: none;
     border-radius: 6px;
     padding: 8px 4px;
@@ -215,7 +215,7 @@
 
 .tab-btn.active {
     background: linear-gradient(to right, #314B38, #1DBE32);
-    color: #fff;
+    color: var(--bg-card);
     font-weight: bold;
 }
 
@@ -253,7 +253,7 @@
 .btn-secondary {
     border: none;
     outline: none;
-    color: #fff;
+    color: var(--bg-card);
     width: 150px;
     height: 45px;
     border-radius: 15px;
@@ -285,9 +285,9 @@
 .selected-table {
     width: 400px;
     height: 562px;
-    border: 1px solid #000;
+    border: 1px solid var(--text-primary);
     border-radius: 6px;
-    background: #FAFAFA;
+    background: var(--bg-secondary);
     overflow: hidden;
     box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
 }
@@ -316,13 +316,13 @@
     bottom: 0;
     left: 140px;
     width: 1px;
-    background: #000;
+    background: var(--text-primary);
     pointer-events: none;
 }
 
 /* ----- เส้นใต้หัวตาราง “เส้นเดียว” ----- */
 .table thead th {
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--text-primary);
     padding: 6px 8px;
 }
 
@@ -368,7 +368,7 @@
     background: repeating-linear-gradient(to bottom,
             transparent,
             transparent calc(var(--row-h) - 1px),
-            #000 calc(var(--row-h)),
+            var(--text-primary) calc(var(--row-h)),
             transparent calc(var(--row-h) + 1px));
 }
 

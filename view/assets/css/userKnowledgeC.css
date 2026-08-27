@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
-    --fontColorBlack: rgb(0, 0, 0);
-    --fontColorWhite: rgb(255, 255, 255);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
+    --fontColorBlack: var(--text-primary);
+    --fontColorWhite: var(--bg-card);
     --backgroundColor: #E6FFED;
     --backgroundColorWhite: #ffff;
 }
@@ -60,7 +60,7 @@ header {
 header h2 {
 	margin: 0;
 	font-size: 48px;
-	color: #111;
+	color: var(--text-primary);
 	font-weight: 700;
 }
 
@@ -75,7 +75,7 @@ header h2 {
 .user-profile .sep {
 	width: 1px;
 	height: 28px;
-	background: #000000;
+	background: var(--text-primary);
 	border-radius: 1px;
 	margin-right: 8px;
 }
@@ -87,7 +87,7 @@ header h2 {
 	width: 36px;
 	height: 36px;
 	border-radius: 50%;
-	border: 1px solid #000000;
+	border: 1px solid var(--text-primary);
 	background: transparent;
 }
 
@@ -98,10 +98,10 @@ header h2 {
 }
 
 .user-profile .user-chip {
-	background: #60DB83;
-	color: #000000;
+	background: var(--accent-secondary);
+	color: var(--text-primary);
 	padding: 8px 14px;
-	border-radius: 20px;
+	border-radius: var(--border-radius-xl);
 	font-size: 14px;
 	font-weight: 600;
 }
@@ -118,7 +118,7 @@ header h2 {
 	background-color: white;
 	padding: 20px;
 	border-radius: 10px;
-	border: 2px solid #000000;
+	border: 2px solid var(--text-primary);
 }
 
 .input-group {
@@ -130,25 +130,25 @@ header h2 {
 
 .input-group label {
 	min-width: 150px;
-	color: #333;
+	color: var(--text-primary);
 	font-size: 14px;
 }
 
 input[type="text"] {
 	width: 100px;
 	padding: 6px 10px;
-	border: 2px solid #000000;
+	border: 2px solid var(--text-primary);
 	border-radius: 4px;
-	background-color: #ffffff;
+	background-color: var(--bg-card);
 	font-size: 14px;
 }
 
 textarea {
 	width: 100%;
 	padding: 10px;
-	border: 2px solid #000000;
+	border: 2px solid var(--text-primary);
 	border-radius: 4px;
-	background-color: #ffffff;
+	background-color: var(--bg-card);
 	min-height: 80px;
 	resize: none;
 }
@@ -156,14 +156,14 @@ textarea {
 .patient-info {
 	background: white;
 	padding: 0;
-	border-radius: 8px;
-	border: 2px solid #000000;
+	border-radius: var(--border-radius-sm);
+	border: 2px solid var(--text-primary);
 	height: fit-content;
 }
 
 .patient-info h2 {
 	background-color: white;
-	color: #333;
+	color: var(--text-primary);
 	margin: 0;
 	padding: 12px 15px;
 	font-size: 16px;
@@ -186,12 +186,12 @@ textarea {
 }
 
 .info-item label {
-	color: #666;
+	color: var(--text-secondary);
 	font-size: 14px;
 }
 
 .info-item span {
-	color: #333;
+	color: var(--text-primary);
 	font-size: 14px;
 	font-weight: 500;
 }
@@ -203,13 +203,13 @@ textarea {
 .predicted-section label, .recommendation-section label {
 	display: block;
 	margin-bottom: 5px;
-	color: #666;
+	color: var(--text-secondary);
 }
 
 .predicted-section textarea {
 	width: 773px;
 	height: 89px;
-	border: 2px solid #000000;
+	border: 2px solid var(--text-primary);
 }
 
 @media (max-width: 980px) {
@@ -238,7 +238,7 @@ textarea {
 }
 
 .knowledge3-content header {
-	background: #ffffff;
+	background: var(--bg-card);
 	margin: 0 0 32px;
 	padding: 26px 56px;
 	border-radius: 0;
@@ -259,7 +259,7 @@ textarea {
 .knowledge3-header h1 {
 	font-size: 48px;
 	font-weight: 700;
-	color: #111111;
+	color: var(--text-primary);
 	margin: 0;
 }
 
@@ -272,7 +272,7 @@ textarea {
 .knowledge3-header-separator {
 	width: 2px;
 	height: 42px;
-	background: #000000;
+	background: var(--text-primary);
 	border-radius: 1px;
 }
 
@@ -284,7 +284,7 @@ textarea {
 	justify-content: center;
 	border-radius: 50%;
 	border: 1.8px solid rgba(34, 104, 58, 0.6);
-	background: #ffffff;
+	background: var(--bg-card);
 	box-shadow: 0 6px 18px rgba(22, 64, 37, 0.18);
 	cursor: pointer;
 }
@@ -312,8 +312,8 @@ textarea {
 	border: none;
 	border-radius: 24px;
 	padding: 10px 28px;
-	background: #60db83;
-	color: #0d2816;
+	background: var(--accent-secondary);
+	color: var(--text-primary);
 	font-size: 16px;
 	font-weight: 600;
 	cursor: pointer;
@@ -331,7 +331,7 @@ textarea {
 .knowledge3-card {
 	width: min(1480px, 100%);
 	max-width: 1480px;
-	background: #ffffff;
+	background: var(--bg-card);
 	border: 2px solid #244c2e;
 	border-radius: 26px;
 	padding: 28px 30px 36px;
@@ -370,7 +370,7 @@ textarea {
 
 .knowledge3-tab.is-active {
 	background: linear-gradient(180deg, #268432 0%, #1d5b28 100%);
-	color: #ffffff;
+	color: var(--bg-card);
 	box-shadow: 0 6px 12px rgba(30, 120, 54, 0.3);
 }
 
@@ -378,8 +378,8 @@ textarea {
 	width: 44px;
 	height: 44px;
 	border-radius: 100%;
-	background: radial-gradient(circle at 40% 40%, #a9f3a0 0%, #60db83 55%, #3ea956 100%);
-	border: 2px solid #111111;
+	background: radial-gradient(circle at 40% 40%, #a9f3a0 0%, var(--accent-secondary) 55%, #3ea956 100%);
+	border: 2px solid var(--text-primary);
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -407,7 +407,7 @@ textarea {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	background: #ffffff;
+	background: var(--bg-card);
 	padding: 40px 20px;
 }
 

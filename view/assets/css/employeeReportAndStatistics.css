@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
-    --fontColorBlack: rgb(0, 0, 0);
-    --fontColorWhite: rgb(255, 255, 255);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
+    --fontColorBlack: var(--text-primary);
+    --fontColorWhite: var(--bg-card);
     --backgroundColor: #E6FFED;
 }
 
@@ -31,7 +31,7 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color: #fff;
+    background-color: var(--bg-card);
 }
 
 .topLeft {
@@ -60,7 +60,7 @@
 /* StyleContentCeter */
 
 .center {
-    color: #333;
+    color: var(--text-primary);
     margin: 40px 40px;
 }
 
@@ -94,8 +94,8 @@
 
 /* --- Card Styles --- */
 .card {
-    background: #ffffff;
-    border-radius: 12px;
+    background: var(--bg-card);
+    border-radius: var(--border-radius-md);
     padding: 20px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
     display: flex;
@@ -122,7 +122,7 @@
     font-size: 0.9rem;
     font-weight: bold;
     border: none;
-    border-radius: 20px;
+    border-radius: var(--border-radius-xl);
     padding: 8px 16px;
     cursor: pointer;
     transition: background-color 0.3s;
@@ -173,12 +173,12 @@
 }
 
 .chart-card .time-filters span {
-    color: #888;
+    color: var(--border-color);
     cursor: pointer;
 }
 
 .chart-card .time-filters span.active {
-    color: #333;
+    color: var(--text-primary);
     font-weight: bold;
 }
 
@@ -189,7 +189,7 @@
     height: 250px;
     margin-top: 20px;
     padding: 0 10px;
-    border-bottom: 2px solid #f0f0f0;
+    border-bottom: 2px solid var(--bg-secondary);
     flex-grow: 1;
 }
 
@@ -210,7 +210,7 @@
 .bar-group .label {
     font-size: 0.8rem;
     font-weight: bold;
-    color: #555;
+    color: var(--text-secondary);
 }
 
 /* --- Pie Cards (General) --- */
@@ -285,7 +285,7 @@
 
 .tat-card .legend-item span:last-child {
     font-weight: bold;
-    color: #555;
+    color: var(--text-secondary);
 }
 
 /* --- Export System Card (Sidebar) --- */
@@ -301,7 +301,7 @@
 .dateBox {
     width: 100%;
     background-color: #F2F2F2;
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     border: 1px solid black;
     padding: 10px;
 }
@@ -316,9 +316,9 @@
 .export-system-card input[type="text"] {
     width: 100%;
     padding: 12px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    background-color: #f9f9f9;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    background-color: var(--bg-secondary);
     font-size: 1rem;
 }
 
@@ -328,7 +328,7 @@
     gap: 10px;
     padding: 10px;
     background-color: #F2F2F2;
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     border: 1px solid black;
 }
 
@@ -362,7 +362,7 @@
 .export-options p {
     text-decoration: none;
     /* ลบขีดเส้นใต้ปกติ */
-    color: #333;
+    color: var(--text-primary);
     /* สีข้อความ (ปรับได้) */
     font-size: 16px;
 }
@@ -371,17 +371,17 @@
     font-family: 'Tahoma', sans-serif;
     padding: 12px 15px;
     background: #f8f8f8;
-    border: 1px solid #eee;
-    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
     text-align: left;
     cursor: pointer;
     font-size: 0.95rem;
-    color: #444;
+    color: var(--text-primary);
     transition: background-color 0.3s;
 }
 
 .export-option-btn:hover {
-    background-color: #f0f0f0;
+    background-color: var(--bg-secondary);
 }
 
 .export-system-card .btn.primary {

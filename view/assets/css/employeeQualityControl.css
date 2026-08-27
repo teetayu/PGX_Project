@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
-    --fontColorBlack: rgb(0, 0, 0);
-    --fontColorWhite: rgb(255, 255, 255);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
+    --fontColorBlack: var(--text-primary);
+    --fontColorWhite: var(--bg-card);
     --backgroundColor: #E6FFED;
 }
 
@@ -31,7 +31,7 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color: #fff;
+    background-color: var(--bg-card);
 }
 
 .topLeft {
@@ -78,7 +78,7 @@
     width: 100%;
     max-width: 1300px;
     padding: 15px;
-    border-radius: 12px;
+    border-radius: var(--border-radius-md);
     background-image: var(--greenOriginalRight);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
@@ -111,10 +111,10 @@
     width: 100%;
     padding: 8px 12px;
     border: none;
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     font-size: 14px;
     box-sizing: border-box;
-    background-color: #ffffff;
+    background-color: var(--bg-card);
 }
 
 /* 5. สไตล์เฉพาะกลุ่ม "วันที่" (ที่มี 2 ช่อง) */
@@ -144,7 +144,7 @@
 
 /* สไตล์ของ placeholder */
 .form-groupe input::placeholder {
-    color: #999;
+    color: var(--border-color);
     opacity: 1;
 }
 
@@ -163,7 +163,7 @@
 .button-container button {
     padding: 20px 20px;
     border: 2px solid white;
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     border: 1px solid black;
     font-size: 15px;
     font-weight: bold;
@@ -177,21 +177,21 @@
 /* ปุ่ม "ค้นหา" (แบบทึบ) */
 .btn-search {
     background-color: white;
-    color: #222;
+    color: var(--text-primary);
 }
 
 .btn-search:hover {
-    background-color: #f0f0f0;
+    background-color: var(--bg-secondary);
 }
 
 /* ปุ่ม "ล้างค่า" (แบบโปร่งใส) */
 .btn-clear {
     background-color: white;
-    color: #222;
+    color: var(--text-primary);
 }
 
 .btn-clear:hover {
-    background-color: #f0f0f0;
+    background-color: var(--bg-secondary);
 }
 
 /* 8. ทำให้หน้าตาของ Select Box สวยงาม */
@@ -217,7 +217,7 @@
 .table-container {
     width: 100%;
     max-width: 1400px;
-    background-color: #ffffff;
+    background-color: var(--bg-card);
     border-radius: 10px;
     padding: 20px 25px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
@@ -256,20 +256,20 @@ table {
 
 /* 4. สไตล์หัวตาราง (thead) */
 thead th {
-    color: #555;
+    color: var(--text-secondary);
     font-weight: bold;
     font-size: 14px;
     text-align: center;
     padding: 12px 15px;
-    border: 1px solid #000;
+    border: 1px solid var(--text-primary);
 }
 
 /* 5. สไตล์เนื้อหาตาราง (tbody) */
 tbody td {
     padding: 12px 15px;
     font-size: 14px;
-    color: #333;
-    border: 1px solid #000;
+    color: var(--text-primary);
+    border: 1px solid var(--text-primary);
     text-align: center;
     vertical-align: middle;
 }
@@ -306,7 +306,7 @@ tbody td {
 /* 7. สไตล์ตัวหนาในช่อง "ชนิด QC" */
 tbody td strong {
     font-weight: 900;
-    color: #000;
+    color: var(--text-primary);
 }
 
 /* 8. สไตล์ลิงก์ไฟล์แนบ */
@@ -315,7 +315,7 @@ tbody td strong {
     align-items: center;
     gap: 8px;
     text-decoration: none;
-    color: #333;
+    color: var(--text-primary);
 }
 
 .file-link:hover {
@@ -356,13 +356,13 @@ tbody td strong {
     left: 50%;
     transform: translate(-50%, -50%);
     background-color: white;
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
     z-index: 101;
     width: 800px;
     /* กว้างขึ้นตามแบบ */
     max-width: 95%;
-    border-top: 4px solid #333;
+    border-top: 4px solid var(--text-primary);
     /* ขอบบนสีดำ (ตามรูป) */
 }
 
@@ -373,30 +373,30 @@ tbody td strong {
     align-items: flex-start;
     /* จัดชิดบน */
     padding: 20px 25px;
-    border-bottom: 1px solid #e0e0e0;
+    border-bottom: 1px solid var(--border-color);
 }
 
 .modal-header-text h2 {
     margin: 0 0 5px 0;
     font-size: 24px;
     /* ปรับขนาดตามแบบ */
-    color: #000;
+    color: var(--text-primary);
     font-weight: bold;
 }
 
 .modal-header-text p {
     margin: 0;
     font-size: 14px;
-    color: #555;
+    color: var(--text-secondary);
 }
 
 #close-modal {
     font-size: 18px;
     /* ขนาดตัว X */
     font-weight: bold;
-    color: #555;
+    color: var(--text-secondary);
     cursor: pointer;
-    background-color: #f0f0f0;
+    background-color: var(--bg-secondary);
     border-radius: 50%;
     width: 32px;
     height: 32px;
@@ -408,8 +408,8 @@ tbody td strong {
 }
 
 #close-modal:hover {
-    background-color: #e0e0e0;
-    color: #000;
+    background-color: var(--border-color);
+    color: var(--text-primary);
 }
 
 /* 4. ส่วนฟอร์มข้างใน (ใช้ Grid) */
@@ -434,7 +434,7 @@ tbody td strong {
     margin-bottom: 8px;
     font-weight: bold;
     font-size: 14px;
-    color: #333;
+    color: var(--text-primary);
 }
 
 .form-group input[type="text"],
@@ -442,7 +442,7 @@ tbody td strong {
 .input-with-icon input[type="text"] {
     width: 100%;
     padding: 10px 12px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--border-color);
     border-radius: 6px;
     font-size: 14px;
     box-sizing: border-box;
@@ -477,7 +477,7 @@ tbody td strong {
     right: 12px;
     transform: translateY(-50%);
     font-size: 16px;
-    color: #666;
+    color: var(--text-secondary);
     pointer-events: none;
     /* ไอคอนจะได้ไม่บังการคลิก */
 }
@@ -504,18 +504,18 @@ tbody td strong {
     align-items: center;
     gap: 8px;
     padding: 10px 15px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--border-color);
     border-radius: 6px;
     cursor: pointer;
-    background-color: #f9f9f9;
+    background-color: var(--bg-secondary);
     font-size: 14px;
     font-weight: bold;
-    color: #333;
+    color: var(--text-primary);
     transition: background-color 0.2s;
 }
 
 .custom-file-upload-btn:hover {
-    background-color: #f0f0f0;
+    background-color: var(--bg-secondary);
 }
 
 .custom-file-upload-btn .icon-upload {
@@ -524,7 +524,7 @@ tbody td strong {
 
 #file-name-display {
     font-size: 13px;
-    color: #555;
+    color: var(--text-secondary);
     /* (ถ้าชื่อไฟล์ยาวไป) */
     overflow: hidden;
     text-overflow: ellipsis;
@@ -537,8 +537,8 @@ tbody td strong {
     justify-content: flex-end;
     gap: 10px;
     padding: 20px 25px;
-    background-color: #f9f9f9;
-    border-top: 1px solid #e0e0e0;
+    background-color: var(--bg-secondary);
+    border-top: 1px solid var(--border-color);
     border-radius: 0 0 8px 8px;
 }
 
@@ -558,7 +558,7 @@ tbody td strong {
 .btn-save {
     background-color: #92d050;
     /* สีเขียวอ่อนตามแบบ */
-    color: #000;
+    color: var(--text-primary);
     /* สีตัวอักษรสีดำ */
     border: 1px solid #70ad47;
 }
@@ -569,22 +569,22 @@ tbody td strong {
 
 /* ปุ่ม "ยกเลิก" (สีเทาขอบ) */
 .btn-cancel {
-    background-color: #fff;
-    color: #333;
-    border: 1px solid #ccc;
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
 }
 
 .btn-cancel:hover {
-    background-color: #f0f0f0;
+    background-color: var(--bg-secondary);
 }
 
 /* ปุ่ม "ลบ" (ซ่อนไว้ก่อน) */
 .btn-delete {
-    background-color: #dc3545;
+    background-color: var(--accent-red);
     /* สีแดง (สำหรับโหมดแก้ไข) */
     color: white;
 }
 
 .btn-delete:hover {
-    background-color: #c82333;
+    background-color: var(--accent-red);
 }

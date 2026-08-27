@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
-    --fontColorBlack: rgb(0, 0, 0);
-    --fontColorWhite: rgb(255, 255, 255);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
+    --fontColorBlack: var(--text-primary);
+    --fontColorWhite: var(--bg-card);
     --backgroundColor: #E6FFED;
     --backgroundColorWhite: #ffff;
 }
@@ -49,14 +49,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid #000;
+    border-left: 1px solid var(--text-primary);
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: #60DB83;
+    background: var(--accent-secondary);
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -79,7 +79,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #FFFFFF;
+    background: var(--bg-card);
     box-sizing: border-box;
     padding: 16px 24px;
     z-index: 60;
@@ -105,10 +105,10 @@
     align-items: center;
     gap: 8px;
     border: none;
-    background: #60DB83;
-    color: #000;
+    background: var(--accent-secondary);
+    color: var(--text-primary);
     font-size: 20px;
-    border-radius: 20px;
+    border-radius: var(--border-radius-xl);
     justify-content: center;
     cursor: pointer;
     transition: background .2s ease, transform .04s ease;
@@ -140,16 +140,16 @@
 /* .divider {
     width: 1px;
     height: 50px;
-    background: #000;
+    background: var(--text-primary);
     margin: 0 4px 0 2px;
 } */
 
 .send-box {
     width: fit-content;
     padding: 32px;
-    border-radius: 12px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
 }
 
 .send-toolbar {
@@ -168,12 +168,12 @@
     display: flex;
     align-items: center;
     background: linear-gradient(to right, #314D38, #268432);
-    border: 1px solid #000;
-    border-radius: 8px;
+    border: 1px solid var(--text-primary);
+    border-radius: var(--border-radius-sm);
     padding: 6px;
     width: 550px;
     height: 35px;
-    color: #FFFFFF;
+    color: var(--bg-card);
 }
 
 .search-label {
@@ -200,10 +200,10 @@
     height: 25px;
     margin-left: 10px;
     background-color: #C0FFD2;
-    color: #000;
+    color: var(--text-primary);
     font-size: 14px;
     font-weight: bold;
-    border-radius: 12px;
+    border-radius: var(--border-radius-md);
 }
 
 /* เมื่อเอาเมาส์วางบนปุ่ม */
@@ -231,7 +231,7 @@
     width: 630px;
     height: 530px;
     border-radius: 10px;
-    border: 1px solid #000;
+    border: 1px solid var(--text-primary);
     padding: 10px 10px 10px 10px;
     /*(บน , ขวา 1, ล่าง , ซ้าย )*/
     overflow: auto;
@@ -241,20 +241,20 @@
     width: 100%;
     border-collapse: collapse;
     font-size: 14px;
-    color: #000;
+    color: var(--text-primary);
     text-align: center;
 }
 
 .order-table thead th {
     text-align: center;
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--text-primary);
     padding: 6px 10px;
 }
 
 .order-table tbody td {
     padding: 8px 10px;
     text-align: center;
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--text-primary);
     height: 20px;
 }
 
@@ -268,7 +268,7 @@
     width: 450px;
     height: 530px;
     border-radius: 10px;
-    border: 1px solid #000;
+    border: 1px solid var(--text-primary);
     padding: 10px 10px 50px 10px;
     /*(บน , ขวา 1, ล่าง , ซ้าย )*/
     overflow: auto;
@@ -282,14 +282,14 @@
 .form-row label,
 .form-rowtwo label {
     font-size: 14px;
-    color: #000;
+    color: var(--text-primary);
 }
 
 .form-row input {
     width: 420px;
     height: 35px;
     border-radius: 6px;
-    border: 1px solid #000;
+    border: 1px solid var(--text-primary);
     padding-left: 8px;
     font-weight: bold;
 }
@@ -308,7 +308,7 @@
     width: 202px;
     height: 30px;
     border-radius: 6px;
-    border: 1px solid #000;
+    border: 1px solid var(--text-primary);
     padding-left: 8px;
     font-weight: bold;
 }
@@ -328,8 +328,8 @@
     width: 100px;
     height: 30px;
     border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #ffffff;
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
     font-size: 14px;
     font-weight: bold;
 }
@@ -348,8 +348,8 @@
 .btn-success {
     width: 120px;
     height: 30px;
-    background-color: #60DB83;
-    border: 1px solid #000;
+    background-color: var(--accent-secondary);
+    border: 1px solid var(--text-primary);
     border-radius: 6px;
     font-size: 14px;
     font-weight: bold;
@@ -358,8 +358,8 @@
 .btn-danger {
     width: 120px;
     height: 30px;
-    background-color: #FF5E5E;
-    border: 1px solid #000;
+    background-color: var(--accent-red);
+    border: 1px solid var(--text-primary);
     border-radius: 6px;
     font-size: 14px;
     font-weight: bold;
@@ -368,8 +368,8 @@
 .btn-neutral {
     width: 100px;
     height: 30px;
-    background-color: #ffffff;
-    border: 1px solid #000;
+    background-color: var(--bg-card);
+    border: 1px solid var(--text-primary);
     border-radius: 6px;
     font-size: 14px;
     font-weight: bold;
@@ -442,7 +442,7 @@
 
 /* (ออปชัน) ทำให้ฟอร์มดูยังเป็นโหมดว่าง ๆ ตอนยังไม่เลือก */
 .panel-detail:not(.active) .input {
-    background-color: #ffffff;
+    background-color: var(--bg-card);
 }
 
 /* (เมื่อมีการเลือกแถวแล้ว) */
