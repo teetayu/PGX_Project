@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
-    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
-    --fontColorBlack: var(--text-primary);
-    --fontColorWhite: var(--bg-card);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
+    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --fontColorBlack: rgb(0, 0, 0);
+    --fontColorWhite: rgb(255, 255, 255);
     --backgroundColor: #E6FFED;
     --backgroundColorWhite: #ffff;
 }
@@ -49,14 +49,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid var(--text-primary);
+    border-left: 1px solid #000;
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: var(--accent-secondary);
+    background: #60DB83;
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -76,9 +76,9 @@
 .patient-box {
     width: fit-content;
     padding: 30px 0 3px 30px;
-    border-radius: var(--border-radius-md);
-    border: 1px solid var(--text-primary);
-    background-color: var(--bg-card);
+    border-radius: 12px;
+    border: 1px solid #000;
+    background-color: #FFFFFF;
 }
 
 .form-card {
@@ -113,7 +113,7 @@
 
 .form-label {
     font-size: 18px;
-    color: var(--text-primary);
+    color: #000;
     margin-bottom: 3px;
 }
 
@@ -135,7 +135,7 @@
     height: 40px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
     border-radius: 6px;
-    border: 1px solid var(--text-primary);
+    border: 1px solid #000;
     background-color: #F2F2F2;
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
@@ -146,7 +146,7 @@
     height: 40px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
     border-radius: 6px;
-    border: 1px solid var(--text-primary);
+    border: 1px solid #000;
     background-color: #F2F2F2;
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
@@ -157,7 +157,7 @@
     height: 40px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
     border-radius: 6px;
-    border: 1px solid var(--text-primary);
+    border: 1px solid #000;
     background-color: #F2F2F2;
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
@@ -168,7 +168,7 @@
     height: 40px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
     border-radius: 6px;
-    border: 1px solid var(--text-primary);
+    border: 1px solid #000;
     background-color: #F2F2F2;
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
@@ -179,7 +179,7 @@
     height: 80px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
     border-radius: 6px;
-    border: 1px solid var(--text-primary);
+    border: 1px solid #000;
     background-color: #F2F2F2;
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
@@ -190,7 +190,7 @@
     height: 40px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
     border-radius: 6px;
-    border: 1px solid var(--text-primary);
+    border: 1px solid #000;
     background-color: #F2F2F2;
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
@@ -222,7 +222,7 @@
     /* วาง radio + ข้อความในบรรทัดเดียว */
     font-size: 18px;
     /* ✅ ขนาดข้อความ */
-    color: var(--text-primary);
+    color: #000;
     cursor: pointer;
     /* ✅ ให้เปลี่ยนเป็นมือเมื่อ hover */
     white-space: nowrap;
@@ -232,11 +232,11 @@
 .inline input[type="radio"] {
     width: 20px;
     height: 20px;
-    border: 10px solid var(--text-primary);
+    border: 10px solid #000;
     border-radius: 50%;
     /* ✅ ทำให้เป็นวงกลม */
-    accent-color: var(--text-primary);
-    border: 2px solid var(--text-primary);
+    accent-color: #000;
+    border: 2px solid #000;
     /* ✅ ขอบดำ */
     border-radius: 50%;
     /* ✅ วงกลม */
@@ -264,7 +264,7 @@
     /* ❌ เอาขอบออก */
     outline: none;
     /* ❌ เอาเส้นขอบเวลา focus ออก */
-    color: var(--bg-card);
+    color: #fff;
     width: 157px;
     height: 41px;
     border-radius: 15px;
@@ -288,7 +288,7 @@
     /* ❌ เอาขอบออก */
     outline: none;
     /* ❌ เอาเส้นขอบเวลา focus ออก */
-    color: var(--bg-card);
+    color: #fff;
     width: 297px;
     height: 41px;
     border-radius: 15px;

@@ -63,7 +63,7 @@
 
 .new-password input {
     padding: 15px 35px;
-    border: 1px solid var(--border-color);
+    border: 1px solid #ccc;
     border-radius: 25px;
     background-color: #e6ffed;
     margin: 15px 0 15px 0;
@@ -82,7 +82,7 @@
     font-weight: bold;
     width: 30%;
     height: 60px;
-    background-color: var(--accent-secondary);
+    background-color: #60DB83;
     border-radius: 100px;
     border: 1.5px solid;
     border-color: black;

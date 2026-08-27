@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
-    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
-    --fontColorBlack: var(--text-primary);
-    --fontColorWhite: var(--bg-card);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
+    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --fontColorBlack: rgb(0, 0, 0);
+    --fontColorWhite: rgb(255, 255, 255);
     --backgroundColor: #E6FFED;
     --backgroundColorWhite: #ffff;
 }
@@ -49,14 +49,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid var(--text-primary);
+    border-left: 1px solid #000;
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: var(--accent-secondary);
+    background: #60DB83;
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -75,9 +75,9 @@
 .patient-box {
     width: fit-content;
     padding: 30px;
-    border-radius: var(--border-radius-md);
-    border: 1px solid var(--text-primary);
-    background-color: var(--bg-card);
+    border-radius: 12px;
+    border: 1px solid #000;
+    background-color: #FFFFFF;
 }
 
 .head-patient {
@@ -128,9 +128,9 @@
 
 .patient-form2 {
     padding: 30px;
-    border-radius: var(--border-radius-md);
-    border: 1px solid var(--text-primary);
-    background-color: var(--bg-secondary);
+    border-radius: 12px;
+    border: 1px solid #000;
+    background-color: #FAFAFA;
 }
 
 .order-id {
@@ -189,7 +189,7 @@
     /* 👈 ยืดเส้นออกทางขวา */
     height: 1px;
     width: 100%;
-    border-bottom: 1px solid var(--text-primary);
+    border-bottom: 1px solid #000;
 }
 
 .genotype-list::after {
@@ -204,7 +204,7 @@
     /* 👈 ยืดเส้นออกทางขวา */
     height: 1px;
     width: 100%;
-    border-bottom: 1px solid var(--text-primary);
+    border-bottom: 1px solid #000;
 }
 
 .genotype-group {
@@ -229,7 +229,7 @@
     /* 👈 คำนวณตำแหน่งเส้น: ห่างจากขวาพอดีกับ select */
     width: 1px;
     height: 318%;
-    background-color: var(--text-primary);
+    background-color: #000;
     /* สีของเส้น */
 }
 
@@ -289,8 +289,8 @@
 .input1 {
     width: 250px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -298,8 +298,8 @@
 .input2 {
     width: 308px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -308,8 +308,8 @@
     margin-left: 7px;
     width: 308px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -318,8 +318,8 @@
     margin-left: 4px;
     width: 265px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -328,8 +328,8 @@
     margin-left: 38px;
     width: 265px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -338,8 +338,8 @@
     margin-left: 89px;
     width: 265px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -352,8 +352,8 @@
     margin-left: 30px;
     width: 300px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -391,7 +391,7 @@
     /* 👈 ยืดเส้นออกทางขวา */
     height: 1px;
     width: 100%;
-    border-bottom: 1px solid var(--text-primary);
+    border-bottom: 1px solid #000;
 }
 
 .form-actions {
@@ -420,9 +420,9 @@
 }
 
 .btn-confirm {
-    background-color: var(--accent-secondary);
-    color: var(--text-primary);
-    border: 1px solid var(--accent-secondary);
+    background-color: #60DB83;
+    color: #000;
+    border: 1px solid #60DB83;
 }
 
 .btn-confirm:hover {
@@ -430,9 +430,9 @@
 }
 
 .btn-cancel {
-    background-color: var(--accent-red);
-    color: var(--text-primary);
-    border: 1px solid var(--accent-red);
+    background-color: #FF5E5E;
+    color: #000;
+    border: 1px solid #FF5E5E;
 }
 
 .btn-cancel:hover {
@@ -441,7 +441,7 @@
 
 .btn-print {
     background-color: #E2E2E2;
-    color: var(--text-primary);
+    color: #000;
     border: 1px solid #E2E2E2;
 }
 
@@ -479,13 +479,13 @@
     top: 50%;
     left: 55%;
     transform: translate(-50%, -50%);
-    background-color: var(--bg-card);
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 8px;
     width: 580px;
     height: 280px;
     padding: 20px;
-    border: 2px solid var(--text-primary);
+    border: 2px solid #000;
 }
 
 /* ปุ่มปิด (X) พร้อมวงกลม */
@@ -500,9 +500,9 @@
     justify-content: center;
     font-size: 20px;
     font-weight: bold;
-    color: var(--text-primary);
-    background-color: var(--bg-card);
-    border: 3px solid var(--text-primary);
+    color: #000;
+    background-color: #fff;
+    border: 3px solid #000;
     border-radius: 50%;
     cursor: pointer;
     transition: all 0.2s ease;
@@ -510,14 +510,14 @@
 
 /* เอฟเฟกต์ตอน hover */
 .close-btn:hover {
-    background-color: var(--bg-secondary);
+    background-color: #f5f5f5;
     transform: scale(1.05);
 }
 
 .modal-label {
     display: block;
     font-size: 16px;
-    color: var(--text-primary);
+    color: #000;
     margin-bottom: 8px;
 }
 
@@ -528,7 +528,7 @@
     resize: none;
     padding: 8px;
     font-family: inherit;
-    border: 2px solid var(--text-primary);
+    border: 2px solid #000;
 }
 
 /* ปุ่มใน Modal */
@@ -541,22 +541,22 @@
 .btn-cancel-modal {
     width: 150px;
     height: 30px;
-    background-color: var(--bg-card);
-    color: var(--text-primary);
+    background-color: #FFFFFF;
+    color: #000;
     font-weight: bold;
     border: none;
     border-radius: 6px;
     padding: 0 20px;
     cursor: pointer;
-    border: 1px solid var(--text-primary);
+    border: 1px solid #000;
 }
 
 .btn-send-modal {
     width: 150px;
     height: 30px;
-    background-color: var(--accent-red);
-    border: 1px solid var(--text-primary);
-    color: var(--text-primary);
+    background-color: #FF5E5E;
+    border: 1px solid #000;
+    color: #000;
     font-weight: bold;
     border-radius: 6px;
     padding: 0 20px;

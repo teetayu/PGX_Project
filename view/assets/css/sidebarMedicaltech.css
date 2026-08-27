@@ -7,9 +7,9 @@
 
 :root {
     --greenOriginalBottom: linear-gradient(to bottom, #304B38, #249031);
-    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
-    --fontColorBlack: var(--text-primary);
-    --fontColorWhite: var(--bg-card);
+    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --fontColorBlack: rgb(0, 0, 0);
+    --fontColorWhite: rgb(255, 255, 255);
 }
 
 /* sidebar */
@@ -62,7 +62,7 @@
 
 .selectMenu {
     background-color: rgba(255, 255, 255, 0.2);
-    /* border-right: 7px solid var(--accent-secondary); */
+    /* border-right: 7px solid #60DB83; */
 }
 
 .sidebarMedicaltech ul li.logout {

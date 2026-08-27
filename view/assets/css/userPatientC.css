@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
-    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
-    --fontColorBlack: var(--text-primary);
-    --fontColorWhite: var(--bg-card);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
+    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --fontColorBlack: rgb(0, 0, 0);
+    --fontColorWhite: rgb(255, 255, 255);
     --backgroundColor: #E6FFED;
     --backgroundColorWhite: #ffff;
 }
@@ -49,14 +49,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid var(--text-primary);
+    border-left: 1px solid #000;
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: var(--accent-secondary);
+    background: #60DB83;
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -75,7 +75,7 @@
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	background-color: var(--bg-card);
+	background-color: #ffffff;
 	padding: 32px 56px 28px;
 	margin: -40px -56px 32px;
 	border-bottom: 1px solid rgba(20, 56, 31, 0.14);
@@ -86,7 +86,7 @@
 .patient-content > header h2 {
 	margin: 0;
 	font-size: 48px;
-	color: var(--text-primary);
+	color: #111;
 	font-weight: 700;
 }
 
@@ -102,7 +102,7 @@
 .user-profile .sep {
 	width: 1px;
 	height: 28px;
-	background: var(--text-primary);
+	background: #000000;
 	border-radius: 1px;
 	margin-right: 8px;
 }
@@ -114,7 +114,7 @@
 	width: 36px;
 	height: 36px;
 	border-radius: 50%;
-	border: 1px solid var(--text-primary);
+	border: 1px solid #000000;
 	background: transparent;
 }
 
@@ -125,10 +125,10 @@
 }
 
 .user-profile .user-chip {
-	background: var(--accent-secondary);
-	color: var(--text-primary);
+	background: #60DB83;
+	color: #000000;
 	padding: 8px 14px;
-	border-radius: var(--border-radius-xl);
+	border-radius: 20px;
 	font-size: 14px;
 	font-weight: 600;
 }
@@ -147,7 +147,7 @@
 	background-color: white;
 	padding: 20px;
 	border-radius: 10px;
-	border: 2px solid var(--text-primary);
+	border: 2px solid #000000;
 }
 
 .input-group {
@@ -159,25 +159,25 @@
 
 .input-group label {
 	min-width: 150px;
-	color: var(--text-primary);
+	color: #333;
 	font-size: 14px;
 }
 
 input[type="text"] {
 	width: 100px;
 	padding: 6px 10px;
-	border: 2px solid var(--text-primary);
+	border: 2px solid #000000;
 	border-radius: 4px;
-	background-color: var(--bg-card);
+	background-color: #ffffff;
 	font-size: 14px;
 }
 
 textarea {
 	width: 100%;
 	padding: 10px;
-	border: 2px solid var(--text-primary);
+	border: 2px solid #000000;
 	border-radius: 4px;
-	background-color: var(--bg-card);
+	background-color: #ffffff;
 	min-height: 80px;
 	resize: none;
 }
@@ -185,14 +185,14 @@ textarea {
 .patient-info {
 	background: white;
 	padding: 0;
-	border-radius: var(--border-radius-sm);
-	border: 2px solid var(--text-primary);
+	border-radius: 8px;
+	border: 2px solid #000000;
 	height: fit-content;
 }
 
 .patient-info h2 {
 	background-color: white;
-	color: var(--text-primary);
+	color: #333;
 	margin: 0;
 	padding: 12px 15px;
 	font-size: 16px;
@@ -215,12 +215,12 @@ textarea {
 }
 
 .info-item label {
-	color: var(--text-secondary);
+	color: #666;
 	font-size: 14px;
 }
 
 .info-item span {
-	color: var(--text-primary);
+	color: #333;
 	font-size: 14px;
 	font-weight: 500;
 }
@@ -234,13 +234,13 @@ textarea {
 .recommendation-section label {
 	display: block;
 	margin-bottom: 5px;
-	color: var(--text-secondary);
+	color: #666;
 }
 
 .predicted-section textarea {
 	width: 773px;
 	height: 89px;
-	border: 2px solid var(--text-primary);
+	border: 2px solid #000000;
 }
 
 /* ================== ส่วน layout รายการตรวจ & ตาราง ================== */
@@ -254,7 +254,7 @@ textarea {
 .patient-header h1 {
 	font-size: 48px;
 	font-weight: 700;
-	color: var(--text-primary);
+	color: #111111;
 	margin: 0;
 }
 
@@ -267,7 +267,7 @@ textarea {
 .header-separator {
 	width: 2px;
 	height: 44px;
-	background-color: var(--text-primary);
+	background-color: #000000;
 }
 
 .patient-header-profile {
@@ -286,8 +286,8 @@ textarea {
 	border: none;
 	border-radius: 24px;
 	padding: 10px 28px;
-	background: var(--accent-secondary);
-	color: var(--text-primary);
+	background: #60db83;
+	color: #0d2816;
 	font-size: 16px;
 	font-weight: 600;
 	cursor: pointer;
@@ -302,7 +302,7 @@ textarea {
 }
 
 .patient-card {
-	background: var(--bg-card);
+	background: #ffffff;
 	border: 1.8px solid rgba(24, 70, 36, 0.7);
 	border-radius: 26px;
 	padding: 24px 28px 30px;
@@ -337,7 +337,7 @@ textarea {
 	align-items: center;
 	align-self: stretch;
 	gap: 16px;
-	background: linear-gradient(180deg, var(--bg-card) 0%, #f3f3f3 100%);
+	background: linear-gradient(180deg, #ffffff 0%, #f3f3f3 100%);
 	border: 1.6px solid rgba(140, 140, 140, 0.45);
 	border-radius: 30px;
 	padding: 28px 32px 24px;
@@ -349,7 +349,7 @@ textarea {
 	max-width: 100%;
 	min-height: 640px;
 	padding: 0;
-	background: var(--bg-card);
+	background: #ffffff;
 	border-radius: 24px;
 	border: 1.2px solid rgba(170, 170, 170, 0.46);
 	box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.05);
@@ -383,7 +383,7 @@ textarea {
 	border-spacing: 0;
 	font-size: 13px;
 	color: #1a1a1a;
-	background: var(--bg-card);
+	background: #ffffff;
 }
 
 .patient-orders thead th {
@@ -401,7 +401,7 @@ textarea {
 	padding: 10px 16px;
 	text-align: left;
 	border-bottom: 1px solid rgba(16, 44, 25, 0.12);
-	background: var(--bg-card);
+	background: #ffffff;
 	font-size: 13px;
 	vertical-align: middle;
 }
@@ -442,7 +442,7 @@ textarea {
 	justify-content: center;
 	min-width: 92px;
 	padding: 4px 10px;
-	border-radius: var(--border-radius-md);
+	border-radius: 12px;
 	font-weight: 700;
 	font-size: 12px;
 	border: 1.4px solid #c67a0b;
@@ -455,8 +455,8 @@ textarea {
 
 .outline-button {
 	border: 1.6px solid #565656;
-	border-radius: var(--border-radius-md);
-	background: linear-gradient(180deg, #fefefe 0%, var(--border-color) 100%);
+	border-radius: 12px;
+	background: linear-gradient(180deg, #fefefe 0%, #d9d9d9 100%);
 	padding: 5px 12px;
 	font-size: 12px;
 	font-weight: 700;
@@ -469,7 +469,7 @@ textarea {
 }
 
 .outline-button:hover {
-	background: linear-gradient(180deg, var(--bg-card) 0%, #cecece 100%);
+	background: linear-gradient(180deg, #ffffff 0%, #cecece 100%);
 }
 
 /* side info */
@@ -521,7 +521,7 @@ textarea {
 .patient-order-summary tbody td {
 	padding: 12px 14px;
 	border-bottom: 1px solid rgba(16, 44, 25, 0.12);
-	background: var(--bg-card);
+	background: #ffffff;
 }
 
 .patient-order-summary tbody tr:last-child td {

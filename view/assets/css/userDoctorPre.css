@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
-    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
-    --fontColorBlack: var(--text-primary);
-    --fontColorWhite: var(--bg-card);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
+    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --fontColorBlack: rgb(0, 0, 0);
+    --fontColorWhite: rgb(255, 255, 255);
     --backgroundColor: #E6FFED;
     --backgroundColorWhite: #ffff;
 }
@@ -49,14 +49,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid var(--text-primary);
+    border-left: 1px solid #000;
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: var(--accent-secondary);
+    background: #60DB83;
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -73,9 +73,9 @@
 }
 
 .patient-box {
-    border-radius: var(--border-radius-md);
-    border: 1px solid var(--text-primary);
-    background-color: var(--bg-card);
+    border-radius: 12px;
+    border: 1px solid #000;
+    background-color: #FFFFFF;
 }
 
 .patient-infor {
@@ -103,7 +103,7 @@
     /* ❌ เอาขอบออก */
     outline: none;
     /* ❌ เอาเส้นขอบเวลา focus ออก */
-    color: var(--bg-card);
+    color: #fff;
     width: 120px;
     height: 30px;
     border-radius: 15px;
@@ -117,14 +117,14 @@
 .paper-wrap {
     width: 100%;
     background: #F2F2F2;
-    border: 1px solid var(--text-primary);
+    border: 1px solid #000;
     border-radius: 6px;
 }
 
 .paper {
     margin: 20px;
-    background: var(--bg-card);
-    border: 1px solid var(--border-color);
+    background: #fff;
+    border: 1px solid #d9d9d9;
     border-radius: 6px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
     padding: 20px;
@@ -138,7 +138,7 @@
 
 .paper-sep {
     margin-top: 5px;
-    background-color: var(--text-primary);
+    background-color: #000;
 }
 
 .paper-title {
@@ -208,7 +208,7 @@
 .order-table .th-code,
 .order-table .th-name {
     padding: 8px 10px;
-    border-bottom: 1px solid var(--text-primary);
+    border-bottom: 1px solid #000;
     /* เส้นแนวนอนใต้หัวตาราง */
     position: relative;
     /* เพิ่มส่วนนี้เพื่อจัดให้อยู่ตรงกลางแนวตั้งและแนวนอน */
@@ -225,7 +225,7 @@
     bottom: -10px;
     left: 140px;
     width: 0.5px;
-    background: var(--text-primary);
+    background: #000;
     pointer-events: none;
 }
 
@@ -234,7 +234,7 @@
 .order-table .td {
     padding: 5px 5px;
     /* ระยะห่างข้อความบน–ล่าง */
-    border-bottom: 1px solid var(--text-primary);
+    border-bottom: 1px solid #000;
     /* เส้นแนวนอนคั่นแถว */
     position: relative;
 }
@@ -276,7 +276,7 @@
     padding: 14px 18px;
     font-size: 16px;
     font-family: 'Inter', sans-serif;
-    color: var(--text-primary);
+    color: #333;
     outline: none;
 }
 
@@ -325,7 +325,7 @@
 .sign .line {
     width: 178px;
     height: 1px;
-    background: var(--text-primary);
+    background: #000;
     margin-bottom: 6px;
     /* ระยะระหว่างเส้นกับคำอธิบาย */
 }
@@ -362,7 +362,7 @@
         margin: 0 !important;
         padding: 0 !important;
         width: 100% !important;
-        background: var(--bg-card) !important;
+        background: #fff !important;
     }
 
     /* กันบล็อกสำคัญถูกตัดหน้า */

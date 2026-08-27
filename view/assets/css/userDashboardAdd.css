@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
-    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
-    --fontColorBlack: var(--text-primary);
-    --fontColorWhite: var(--bg-card);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
+    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --fontColorBlack: rgb(0, 0, 0);
+    --fontColorWhite: rgb(255, 255, 255);
     --backgroundColor: #E6FFED;
 }
 
@@ -31,7 +31,7 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color: var(--bg-card);
+    background-color: #fff;
 }
 
 .topLeft {
@@ -69,8 +69,8 @@
     height: fit-content;
     width: 100%;
     max-width: 1100px;
-    background-color: var(--bg-card);
-    border: 2px solid var(--text-primary);
+    background-color: #ffffff;
+    border: 2px solid #000;
     border-radius: 15px;
     padding: 25px;
     margin: 50px 0;
@@ -81,7 +81,7 @@
     font-size: 28px;
     font-weight: 700;
     margin-bottom: 25px;
-    color: var(--text-primary);
+    color: #333;
 }
 
 .form-grid {
@@ -99,7 +99,7 @@
     margin-bottom: 6px;
     font-weight: 600;
     font-size: 14px;
-    color: var(--text-primary);
+    color: #444;
 }
 
 .form-group input[type="text"],
@@ -107,7 +107,7 @@
 .form-group textarea {
     width: 100%;
     padding: 10px 12px;
-    border: 1px solid var(--border-color);
+    border: 1px solid #ccc;
     border-radius: 5px;
     font-size: 14px;
     font-family: 'Sarabun', sans-serif;
@@ -158,7 +158,7 @@
 .date-wrapper input {
     width: 100%;
     padding: 10px 12px;
-    border: 1px solid var(--border-color);
+    border: 1px solid #ccc;
     border-radius: 5px;
     font-size: 14px;
 }

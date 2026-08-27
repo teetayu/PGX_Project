@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
-    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
-    --fontColorBlack: var(--text-primary);
-    --fontColorWhite: var(--bg-card);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
+    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --fontColorBlack: rgb(0, 0, 0);
+    --fontColorWhite: rgb(255, 255, 255);
     --backgroundColor: #E6FFED;
     --backgroundColorWhite: #ffff;
 }
@@ -49,14 +49,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid var(--text-primary);
+    border-left: 1px solid #000;
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: var(--accent-secondary);
+    background: #60DB83;
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -76,7 +76,7 @@
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	background-color: var(--bg-card);
+	background-color: #ffffff;
 	padding: 32px 56px 28px;
 	margin: -40px -56px 32px;
 	border-bottom: 1px solid rgba(20, 56, 31, 0.14);
@@ -85,7 +85,7 @@
 .patient2-header h1 {
 	font-size: 48px;
 	font-weight: 700;
-	color: var(--text-primary);
+	color: #111111;
 	margin: 0;
 }
 
@@ -98,7 +98,7 @@
 .header-separator {
 	width: 2px;
 	height: 44px;
-	background-color: var(--text-primary);
+	background-color: #000000;
 	border-radius: 1px;
 }
 
@@ -118,8 +118,8 @@
 	border: none;
 	border-radius: 24px;
 	padding: 10px 28px;
-	background: var(--accent-secondary);
-	color: var(--text-primary);
+	background: #60db83;
+	color: #0d2816;
 	font-size: 16px;
 	font-weight: 600;
 	cursor: pointer;
@@ -139,7 +139,7 @@
 	background-color: white;
 	padding: 20px;
 	border-radius: 10px;
-	border: 2px solid var(--text-primary);
+	border: 2px solid #000000;
 }
 
 .input-group {
@@ -151,25 +151,25 @@
 
 .input-group label {
 	min-width: 150px;
-	color: var(--text-primary);
+	color: #333;
 	font-size: 14px;
 }
 
 input[type="text"] {
 	width: 100px;
 	padding: 6px 10px;
-	border: 2px solid var(--text-primary);
+	border: 2px solid #000000;
 	border-radius: 4px;
-	background-color: var(--bg-card);
+	background-color: #ffffff;
 	font-size: 14px;
 }
 
 textarea {
 	width: 100%;
 	padding: 10px;
-	border: 2px solid var(--text-primary);
+	border: 2px solid #000000;
 	border-radius: 4px;
-	background-color: var(--bg-card);
+	background-color: #ffffff;
 	min-height: 80px;
 	resize: none;
 }
@@ -178,14 +178,14 @@ textarea {
 .patient-info {
 	background: white;
 	padding: 0;
-	border-radius: var(--border-radius-sm);
-	border: 2px solid var(--text-primary);
+	border-radius: 8px;
+	border: 2px solid #000000;
 	height: fit-content;
 }
 
 .patient-info h2 {
 	background-color: white;
-	color: var(--text-primary);
+	color: #333;
 	margin: 0;
 	padding: 12px 15px;
 	font-size: 16px;
@@ -208,12 +208,12 @@ textarea {
 }
 
 .info-item label {
-	color: var(--text-secondary);
+	color: #666;
 	font-size: 14px;
 }
 
 .info-item span {
-	color: var(--text-primary);
+	color: #333;
 	font-size: 14px;
 	font-weight: 500;
 }
@@ -227,13 +227,13 @@ textarea {
 .recommendation-section label {
 	display: block;
 	margin-bottom: 5px;
-	color: var(--text-secondary);
+	color: #666;
 }
 
 .predicted-section textarea {
 	width: 773px;
 	height: 89px;
-	border: 2px solid var(--text-primary);
+	border: 2px solid #000000;
 }
 
 /* ================== ตาราง / พาเนลแบบ patient2-panels ================== */
@@ -245,7 +245,7 @@ textarea {
 }
 
 .patient2-panel {
-	background: var(--bg-card);
+	background: #ffffff;
 	border: 1.8px solid rgba(24, 70, 36, 0.7);
 	border-radius: 26px;
 	padding: 24px 28px 30px;
@@ -259,7 +259,7 @@ textarea {
 	margin-bottom: 20px;
 	padding-bottom: 12px;
 	border-bottom: 1px solid rgba(18, 52, 30, 0.45);
-	background: var(--bg-card);
+	background: #ffffff;
 }
 
 .patient2-panel-head h2 {
@@ -273,7 +273,7 @@ textarea {
 	display: flex;
 	align-items: center;
 	border: 1.5px solid #0f2818;
-	border-radius: var(--border-radius-xl);
+	border-radius: 20px;
 	overflow: hidden;
 }
 
@@ -320,7 +320,7 @@ textarea {
 .patient2-table th {
 	font-size: 15px;
 	font-weight: 700;
-	color: var(--text-primary);
+	color: #111111;
 }
 
 /* คอลัมน์ status / การดำเนินการ */
@@ -351,7 +351,7 @@ textarea {
 }
 
 .status-pill--green {
-	background: linear-gradient(180deg, #b8ffb4 0%, var(--accent-secondary) 100%);
+	background: linear-gradient(180deg, #b8ffb4 0%, #60db83 100%);
 	color: #0c3e1f;
 }
 
@@ -367,9 +367,9 @@ textarea {
 
 /* ปุ่มการดำเนินการ */
 .action-button {
-	border: 1.6px solid var(--text-primary);
-	border-radius: var(--border-radius-lg);
-	background: var(--bg-card);
+	border: 1.6px solid #111111;
+	border-radius: 16px;
+	background: #ffffff;
 	padding: 6px 16px;
 	font-size: 13px;
 	font-weight: 600;
@@ -423,7 +423,7 @@ textarea {
 	border-radius: 22px;
 	padding: 10px 26px;
 	background: linear-gradient(180deg, #2ba746 0%, #208337 100%);
-	color: var(--bg-card);
+	color: #ffffff;
 	font-size: 15px;
 	font-weight: 600;
 	cursor: pointer;

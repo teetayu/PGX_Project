@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
-    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
-    --fontColorBlack: var(--text-primary);
-    --fontColorWhite: var(--bg-card);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
+    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --fontColorBlack: rgb(0, 0, 0);
+    --fontColorWhite: rgb(255, 255, 255);
     --backgroundColor: #E6FFED;
     --backgroundColorWhite: #ffff;
 }
@@ -49,14 +49,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid var(--text-primary);
+    border-left: 1px solid #000;
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: var(--accent-secondary);
+    background: #60DB83;
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -81,9 +81,9 @@
 .patient-box {
     width: fit-content;
     padding: 30px;
-    border-radius: var(--border-radius-md);
-    border: 1px solid var(--text-primary);
-    background-color: var(--bg-card);
+    border-radius: 12px;
+    border: 1px solid #000;
+    background-color: #FFFFFF;
 }
 
 .patient-form {
@@ -108,9 +108,9 @@
 
 .patient-form2 {
     padding: 30px;
-    border-radius: var(--border-radius-md);
-    border: 1px solid var(--text-primary);
-    background-color: var(--bg-secondary);
+    border-radius: 12px;
+    border: 1px solid #000;
+    background-color: #FAFAFA;
 }
 
 .order-id {
@@ -169,7 +169,7 @@
     /* 👈 ยืดเส้นออกทางขวา */
     height: 1px;
     width: 100%;
-    border-bottom: 1px solid var(--text-primary);
+    border-bottom: 1px solid #000;
 }
 
 .genotype-group {
@@ -193,7 +193,7 @@
     /* 👈 คำนวณตำแหน่งเส้น: ห่างจากขวาพอดีกับ select */
     width: 1px;
     height: 147%;
-    background-color: var(--text-primary);
+    background-color: #000;
     /* สีของเส้น */
 }
 
@@ -223,7 +223,7 @@
     /* ❌ เอาขอบออก */
     outline: none;
     /* ❌ เอาเส้นขอบเวลา focus ออก */
-    color: var(--bg-card);
+    color: #fff;
     width: 150px;
     height: 45px;
     border-radius: 15px;
@@ -284,8 +284,8 @@
 .input1 {
     width: 250px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -293,8 +293,8 @@
 .input2 {
     width: 308px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -303,8 +303,8 @@
     margin-left: 7px;
     width: 308px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -313,8 +313,8 @@
     margin-left: 4px;
     width: 265px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -323,8 +323,8 @@
     margin-left: 38px;
     width: 265px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }
@@ -333,8 +333,8 @@
     margin-left: 89px;
     width: 265px;
     height: 30px;
-    border: 1px solid var(--text-primary);
-    border-radius: var(--border-radius-sm);
+    border: 1px solid #000;
+    border-radius: 8px;
     padding: 4px 10px;
     text-align: center;
 }

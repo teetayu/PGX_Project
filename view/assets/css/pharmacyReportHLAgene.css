@@ -150,7 +150,7 @@
     border-radius: 24px;
     padding: 10px 28px;
     background: var(--accent-secondary);
-    color: var(--text-primary);
+    color: #0d2816;
     font-size: 16px;
     font-weight: 600;
     cursor: pointer;
@@ -188,7 +188,7 @@
     margin: 0;
     font-size: 18px;
     font-weight: 700;
-    color: var(--text-primary);
+    color: #0f3b1e;
 }
 
 /* ไอคอนวงกลมด้านซ้าย */
@@ -244,7 +244,7 @@
 
 /* เภสัชกร = แดง */
 .verify-dot.red {
-    background: var(--accent-red);
+    background: #FF5A5A;
 }
 
 /* ตัวเนื้อหาการ์ด */
@@ -302,37 +302,37 @@
 
 /* ปุ่มยืนยันผลตรวจ (เขียว) */
 .btn-confirm {
-    background: var(--accent-green);
-    border-color: var(--accent-primary);
+    background: #41C465;
+    border-color: #2C9447;
     color: var(--text-primary);
 }
 
 /* ปุ่มส่งแก้ไขผลตรวจ (แดง) */
 .btn-revise {
-    background: var(--accent-red);
-    border-color: var(--accent-red);
+    background: #FF5C5C;
+    border-color: #C63D3D;
     color: var(--text-primary);
 }
 
 /* ปุ่มพิมพ์ใบผลตรวจ (เทา) */
 .print-button {
-    background: var(--bg-secondary);
-    border-color: var(--border-color);
+    background: #E9E9E9;
+    border-color: #BDBDBD;
     color: var(--text-primary);
     min-width: auto;
 }
 
 /* เอฟเฟกต์ hover เบา ๆ */
 .btn-confirm:hover {
-    background: var(--accent-primary-hover);
+    background: #39b65a;
 }
 
 .btn-revise:hover {
-    background: var(--accent-red);
+    background: #FF5E5E;
 }
 
 .print-button:hover {
-    background: var(--border-color);
+    background: #dedede;
 }
 
 /* ========== Table ผลตรวจ ส่วนบน ========== */
@@ -344,7 +344,7 @@
     overflow: hidden;
     background: var(--bg-secondary);
     font-size: 14px;
-    color: var(--text-primary);
+    color: #143820;
     table-layout: fixed;
 }
 
@@ -390,7 +390,7 @@
     justify-content: flex-start;
     min-height: 32px;
     padding: 4px 14px;
-    border: 1.2px solid var(--text-primary);
+    border: 1.2px solid #0f341b;
     border-radius: 6px;
     background: var(--bg-secondary);
     font-size: 14px;
@@ -458,7 +458,7 @@
     justify-content: flex-start;
     min-height: 32px;
     padding: 4px 14px;
-    border: 1.2px solid var(--text-primary);
+    border: 1.2px solid #0f341b;
     border-radius: 6px;
     background: var(--bg-secondary);
     font-size: 14px;
@@ -516,7 +516,7 @@
     max-width: 90%;
     background: var(--bg-card);
     border-radius: 6px;
-    border: 1px solid var(--border-color);
+    border: 1px solid #8b8b8b;
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
     overflow: hidden;
     font-family: "Kanit", "Prompt", sans-serif;
@@ -539,7 +539,7 @@
     width: 24px;
     height: 24px;
     border-radius: 50%;
-    border: 1px solid var(--border-color);
+    border: 1px solid #999999;
     background: var(--bg-card);
     cursor: pointer;
     font-size: 14px;
@@ -563,7 +563,7 @@
 .modal-textarea {
     width: 100%;
     min-height: 170px;
-    border: 1px solid var(--border-color);
+    border: 1px solid #888888;
     border-radius: 3px;
     padding: 8px 10px;
     font-size: 13px;
@@ -591,14 +591,14 @@
 /* ยกเลิก = ปุ่มขาว */
 .modal-btn.cancel {
     background: var(--bg-card);
-    border-color: var(--border-color);
+    border-color: #BBBBBB;
     color: var(--text-primary);
 }
 
 /* ส่งแก้ไข = ปุ่มแดง */
 .modal-btn.submit {
-    background: var(--accent-red);
-    border-color: var(--accent-red);
+    background: #FF5C5C;
+    border-color: #C63D3D;
     color: var(--text-primary);
 }
 
@@ -608,5 +608,5 @@
 }
 
 .modal-btn.submit:hover {
-    background: var(--accent-red);
+    background: #f65353;
 }

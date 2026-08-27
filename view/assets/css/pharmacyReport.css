@@ -6,10 +6,10 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, var(--accent-primary));
-    --greenOriginalRight: linear-gradient(to right, #305038, var(--accent-primary));
-    --fontColorBlack: var(--text-primary);
-    --fontColorWhite: var(--bg-card);
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
+    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --fontColorBlack: rgb(0, 0, 0);
+    --fontColorWhite: rgb(255, 255, 255);
     --backgroundColor: #E6FFED;
 }
 
@@ -41,14 +41,14 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid var(--text-primary);
+    border-left: 1px solid #000;
 }
 
 .newPatients {
     align-items: center;
     border: none;
     border-radius: 25px;
-    background: var(--accent-secondary);
+    background: #60DB83;
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
@@ -68,7 +68,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: var(--bg-card);
+    background: #FFFFFF;
     padding: 32px 56px 28px;
     margin: -40px -56px 32px;
     border-bottom: 1px solid rgba(20, 56, 31, 0.14);
@@ -119,7 +119,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: var(--bg-card);
+    background: #FFFFFF;
     padding: 32px 56px 28px;
     margin: -40px -56px 32px;
     border-bottom: 1px solid rgba(20, 56, 31, 0.14);
@@ -139,7 +139,7 @@ body {
 .divider {
     width: 1px;
     height: 50px;
-    background: var(--text-primary);
+    background: #000;
 }
 
 .user-img {
@@ -150,8 +150,8 @@ body {
 .New-Patients {
     min-width: 180px;
     height: 45px;
-    background: var(--accent-secondary);
-    border-radius: var(--border-radius-xl);
+    background: #60DB83;
+    border-radius: 20px;
     border: none;
     padding: 0 14px;
     display: inline-flex;
@@ -206,7 +206,7 @@ body {
 .filter-item input {
     width: 180px;
     height: 32px;
-    border-radius: var(--border-radius-sm);
+    border-radius: 8px;
     border: none;
     padding: 0 12px;
 }
@@ -214,7 +214,7 @@ body {
 .filter-item select {
     width: 125px;
     height: 32px;
-    border-radius: var(--border-radius-sm);
+    border-radius: 8px;
     border: none;
     padding: 0 12px;
 }
@@ -282,7 +282,7 @@ body {
 .clear-button {
     width: 215px;
     height: 44px;
-    border-radius: var(--border-radius-md);
+    border-radius: 12px;
     border: 1px solid #8F8C8C;
     background: white;
     font-weight: bold;
@@ -297,9 +297,9 @@ body {
     width: 100%;
     margin-top: 24px;
     padding: 0 32px 32px;
-    border-radius: var(--border-radius-md);
-    border: 1px solid var(--text-primary);
-    background-color: var(--bg-card);
+    border-radius: 12px;
+    border: 1px solid #000;
+    background-color: #FFFFFF;
 }
 
 .report-table table {
@@ -323,7 +323,7 @@ body {
 .badge {
     display: inline-block;
     padding: 4px 14px;
-    border-radius: var(--border-radius-sm);
+    border-radius: 8px;
 
     /* ขอบส้มเข้ม */
     border: 1px solid #FF9317;
