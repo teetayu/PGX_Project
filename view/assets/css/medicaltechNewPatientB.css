@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
     --backgroundColorWhite: #ffff;
 }
 
@@ -49,18 +49,18 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid #000;
+    border-left: 1px solid var(--text-primary);
 }
 
 .newPatients {
     align-items: center;
     border: none;
-    border-radius: 25px;
-    background: #60DB83;
+    border-radius: var(--border-radius-pill);
+    background: var(--accent-secondary);
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
-    padding: 10px 25px;
+    padding: var(--spacing-md) 25px;
 }
 
 /* ============ Main content เนื้อหา============ */
@@ -82,9 +82,9 @@
 .patient-box {
     width: fit-content;
     padding: 30px 0 30px 30px;
-    border-radius: 12px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
 }
 
 .form-card {
@@ -116,8 +116,8 @@
 }
 
 .form-label {
-    font-size: 18px;
-    color: #000;
+    font-size: var(--font-size-lg);
+    color: var(--text-primary);
     margin-bottom: 3px;
 }
 
@@ -138,9 +138,9 @@
     width: 180px;
     height: 40px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
-    border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #F2F2F2;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-secondary);
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
 }
@@ -149,9 +149,9 @@
     width: 370px;
     height: 40px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
-    border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #F2F2F2;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-secondary);
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
 }
@@ -160,9 +160,9 @@
     width: 285px;
     height: 40px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
-    border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #F2F2F2;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-secondary);
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
 }
@@ -171,9 +171,9 @@
     width: 135px;
     height: 40px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
-    border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #F2F2F2;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-secondary);
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
 }
@@ -182,9 +182,9 @@
     width: 1086px;
     height: 80px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
-    border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #F2F2F2;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-secondary);
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
 }
@@ -193,20 +193,20 @@
     width: 128px;
     height: 40px;
     /* ✅ ให้แต่ละช่องขยายเท่ากัน */
-    border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #F2F2F2;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-secondary);
     padding: 8px 12px 8px 16px;
     /* ⬅ เพิ่ม padding ซ้ายให้ placeholder ขยับ */
 }
 
 /* เอฟเฟกต์ตอนคลิก */
 .input:focus {
-    box-shadow: rgba(255, 255, 255, 0.1);
+    box-shadow: var(--shadow-md);
 }
 
 .input2:focus {
-    box-shadow: rgba(255, 255, 255, 0.1);
+    box-shadow: var(--shadow-md);
 }
 
 .inline {
@@ -224,9 +224,9 @@
     gap: 5px;
     display: inline-flex;
     /* วาง radio + ข้อความในบรรทัดเดียว */
-    font-size: 18px;
+    font-size: var(--font-size-lg);
     /* ✅ ขนาดข้อความ */
-    color: #000;
+    color: var(--text-primary);
     cursor: pointer;
     /* ✅ ให้เปลี่ยนเป็นมือเมื่อ hover */
     white-space: nowrap;
@@ -236,15 +236,15 @@
 .inline input[type="radio"] {
     width: 20px;
     height: 20px;
-    border: 10px solid #000;
+    border: 10px solid var(--text-primary);
     border-radius: 50%;
     /* ✅ ทำให้เป็นวงกลม */
-    accent-color: #000;
-    border: 2px solid #000;
+    accent-color: var(--text-primary);
+    border: 2px solid var(--text-primary);
     /* ✅ ขอบดำ */
     border-radius: 50%;
     /* ✅ วงกลม */
-    background-color: #F2F2F2;
+    background-color: var(--bg-secondary);
     /* ✅ พื้นหลังเทา */
     cursor: pointer;
     margin: 0;
@@ -268,19 +268,19 @@
     /* ❌ เอาขอบออก */
     outline: none;
     /* ❌ เอาเส้นขอบเวลา focus ออก */
-    color: #fff;
+    color: var(--bg-card);
     width: 157px;
     height: 41px;
-    border-radius: 15px;
+    border-radius: var(--border-radius-lg);
     /* ✅ โค้งมนแบบในภาพ */
-    font-size: 18px;
+    font-size: var(--font-size-lg);
     cursor: pointer;
     transition: background-color 0.2s ease, transform 0.04s ease;
-    background: linear-gradient(to right, #314B38, #1DBE32);
+    background: linear-gradient(to right, var(--accent-primary-hover), #1DBE32);
 }
 
 .btn-secondary:hover {
-    background: linear-gradient(to right, #2E6040, #27C33B);
+    background: linear-gradient(to right, var(--accent-primary-hover), #27C33B);
 }
 
 .btn-secondary:active {
@@ -292,12 +292,12 @@
     /* ❌ เอาขอบออก */
     outline: none;
     /* ❌ เอาเส้นขอบเวลา focus ออก */
-    color: #fff;
+    color: var(--bg-card);
     width: 297px;
     height: 41px;
-    border-radius: 15px;
+    border-radius: var(--border-radius-lg);
     /* ✅ โค้งมนแบบในภาพ */
-    font-size: 18px;
+    font-size: var(--font-size-lg);
     cursor: pointer;
     transition: background-color 0.2s ease, transform 0.04s ease;
     background: #009200;

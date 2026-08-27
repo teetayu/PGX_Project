@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
 }
 
 /* headerSetting */
@@ -31,7 +31,7 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color: #fff;
+    background-color: var(--bg-card);
 }
 
 .topLeft {
@@ -69,19 +69,19 @@
     height: fit-content;
     width: 100%;
     max-width: 1100px;
-    background-color: #ffffff;
-    border: 2px solid #000;
-    border-radius: 15px;
+    background-color: var(--bg-card);
+    border: 2px solid var(--text-primary);
+    border-radius: var(--border-radius-lg);
     padding: 25px;
     margin: 50px 0;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-md);
 }
 
 .patient-form-container h2 {
     font-size: 28px;
     font-weight: 700;
     margin-bottom: 25px;
-    color: #333;
+    color: var(--text-primary);
 }
 
 .form-grid {
@@ -98,24 +98,24 @@
 .form-group label {
     margin-bottom: 6px;
     font-weight: 600;
-    font-size: 14px;
-    color: #444;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
 }
 
 .form-group input[type="text"],
 .form-group select,
 .form-group textarea {
     width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    font-size: 14px;
+    padding: var(--spacing-md) 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-sm);
     font-family: 'Sarabun', sans-serif;
 }
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-    color: #aaa;
+    color: var(--text-muted);
     font-style: italic;
 }
 
@@ -143,7 +143,7 @@
 
 .gender-options input[type="radio"] {
     width: auto;
-    accent-color: #006400;
+    accent-color: var(--accent-primary-hover);
 }
 
 .gender-options label {
@@ -157,10 +157,10 @@
 
 .date-wrapper input {
     width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    font-size: 14px;
+    padding: var(--spacing-md) 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-sm);
 }
 
 .split-group {
@@ -190,10 +190,10 @@
 }
 
 .form-buttons button {
-    padding: 10px 20px;
+    padding: var(--spacing-md) 20px;
     border: none;
-    border-radius: 5px;
-    font-size: 14px;
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-sm);
     font-weight: 700;
     color: white;
     cursor: pointer;
@@ -202,17 +202,17 @@
 }
 
 .btn-secondary {
-    background-color: #006400;
+    background-color: var(--accent-primary-hover);
 }
 
 .btn-secondary:hover {
-    background-color: #004d00;
+    background-color: var(--accent-primary-hover);
 }
 
 .btn-primary {
-    background-color: #008000;
+    background-color: var(--accent-primary-hover);
 }
 
 .btn-primary:hover {
-    background-color: #006400;
+    background-color: var(--accent-primary-hover);
 }

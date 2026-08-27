@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
     --backgroundColorWhite: #ffff;
 }
 
@@ -49,18 +49,18 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid #000;
+    border-left: 1px solid var(--text-primary);
 }
 
 .newPatients {
     align-items: center;
     border: none;
-    border-radius: 25px;
-    background: #60DB83;
+    border-radius: var(--border-radius-pill);
+    background: var(--accent-secondary);
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
-    padding: 10px 25px;
+    padding: var(--spacing-md) 25px;
 }
 
 /* ============ Main content เนื้อหา============ */
@@ -68,7 +68,7 @@
 .patient2-content {
     flex: 1 1 auto;
     padding: 40px 56px;
-    background: linear-gradient(180deg, #f3fff1 0%, #e1f3db 55%, #d2eccb 100%);
+    background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--border-light) 55%, var(--border-color) 100%);
     overflow-x: hidden;
     overflow-y: auto;
 }
@@ -77,7 +77,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #ffffff;
+    background-color: var(--bg-card);
     padding: 32px 56px 28px;
     margin: -40px -56px 32px;
     border-bottom: 1px solid rgba(20, 56, 31, 0.14);
@@ -86,7 +86,7 @@
 .patient2-header h1 {
     margin: 0;
     font-size: 48px;
-    color: #111;
+    color: var(--text-primary);
     font-weight: 700;
 }
 
@@ -99,8 +99,8 @@
 .patient2-header-separator {
     width: 2px;
     height: 42px;
-    background: #000000;
-    border-radius: 1px;
+    background: var(--text-primary);
+    border-radius: var(--border-radius-sm);
 }
 
 .patient2-search-button {
@@ -111,8 +111,8 @@
     justify-content: center;
     border-radius: 50%;
     border: 1.8px solid rgba(34, 104, 58, 0.6);
-    background: #ffffff;
-    box-shadow: 0 6px 18px rgba(22, 64, 37, 0.18);
+    background: var(--bg-card);
+    box-shadow: var(--shadow-md);
     cursor: pointer;
 }
 
@@ -137,22 +137,22 @@
 
 .patient2-header-chip {
     border: none;
-    border-radius: 24px;
-    padding: 10px 28px;
-    background: #60db83;
-    color: #0d2816;
-    font-size: 16px;
+    border-radius: var(--border-radius-pill);
+    padding: var(--spacing-md) 28px;
+    background: var(--accent-secondary);
+    color: var(--text-primary);
+    font-size: var(--font-size-base);
     font-weight: 600;
     cursor: pointer;
-    box-shadow: 0 6px 18px rgba(22, 64, 37, 0.18);
+    box-shadow: var(--shadow-md);
 }
 
 /* ========== Result Card ========== */
 .result-card {
-    background: #ffffff;
-    border: 2px solid #cccccc;
-    border-radius: 20px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: var(--border-radius-pill);
+    box-shadow: var(--shadow-md);
     max-width: calc(100% - 112px);
     width: 100%;
     margin: 0 auto;
@@ -177,9 +177,9 @@
 
 .result-card-title h2 {
     margin: 0;
-    font-size: 18px;
+    font-size: var(--font-size-lg);
     font-weight: 700;
-    color: #0f3b1e;
+    color: var(--text-primary);
 }
 
 /* ไอคอนวงกลมด้านซ้าย */
@@ -190,9 +190,9 @@
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background: linear-gradient(180deg, #a8f4a8 0%, #5ed65e 100%);
+    background: linear-gradient(180deg, #a8f4a8 0%, var(--accent-secondary) 100%);
     border: 2px solid #4dc44d;
-    box-shadow: 0 4px 8px rgba(77, 196, 77, 0.2);
+    box-shadow: var(--shadow-md);
 }
 
 .result-card-icon-img {
@@ -204,34 +204,34 @@
 /* ปุ่มพิมพ์ */
 .print-button {
     border: none;
-    border-radius: 20px;
-    padding: 10px 24px;
-    background: linear-gradient(90deg, #12a541 0%, #0b5b24 100%);
-    color: #ffffff;
-    font-size: 14px;
+    border-radius: var(--border-radius-pill);
+    padding: var(--spacing-md) 24px;
+    background: linear-gradient(90deg, var(--accent-primary) 0%, var(--accent-primary-hover) 100%);
+    color: var(--bg-card);
+    font-size: var(--font-size-sm);
     font-weight: 600;
-    box-shadow: 0 4px 12px rgba(12, 78, 31, 0.18);
+    box-shadow: var(--shadow-md);
     cursor: pointer;
     min-width: 180px;
     text-align: center;
 }
 
 .print-button:hover {
-    background: linear-gradient(90deg, #14b549 0%, #0d6527 100%);
+    background: linear-gradient(90deg, var(--accent-primary) 0%, var(--accent-primary-hover) 100%);
 }
 
 /* ตัวเนื้อหาการ์ด */
 .result-card-body {
     padding: 24px;
-    background: #f5f5f5;
-    border-radius: 12px;
-    border: 2px solid #dddddd;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    background: var(--bg-secondary);
+    border-radius: var(--border-radius-lg);
+    border: 2px solid var(--border-color);
+    box-shadow: var(--shadow-md);
 }
 
 .result-meta {
     margin-bottom: 8px;
-    font-size: 14px;
+    font-size: var(--font-size-sm);
     font-weight: 700;
 }
 
@@ -250,11 +250,11 @@
     width: 100%;
     border-collapse: collapse;
     border: 1px solid rgba(24, 70, 36, 0.3);
-    border-radius: 8px;
+    border-radius: var(--border-radius-md);
     overflow: hidden;
-    background: #f5f5f5;
-    font-size: 14px;
-    color: #143820;
+    background: var(--bg-secondary);
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
     table-layout: fixed;
 }
 
@@ -262,12 +262,12 @@
 .result-info-table td {
     border-top: none;
     border-bottom: 1px solid rgba(24, 70, 36, 0.2);
-    padding: 10px 16px;
+    padding: var(--spacing-md) 16px;
     text-align: left;
 }
 
 .result-info-table th {
-    background: #f5f5f5;
+    background: var(--bg-secondary);
     font-weight: 700;
     width: 22%;
     border-left: none;
@@ -275,7 +275,7 @@
 }
 
 .result-info-table td {
-    background: #f5f5f5;
+    background: var(--bg-secondary);
     font-weight: 600;
     border-left: none;
     border-right: none;
@@ -300,12 +300,12 @@
     justify-content: flex-start;
     min-height: 32px;
     padding: 4px 14px;
-    border: 1.2px solid #0f341b;
-    border-radius: 6px;
-    background: #f5f5f5;
-    font-size: 14px;
-    color: #111111;
-    box-shadow: none;
+    border: 1.2px solid var(--text-primary);
+    border-radius: var(--border-radius-sm);
+    background: var(--bg-secondary);
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-md);
     width: 100%;
 }
 
@@ -313,7 +313,7 @@
 
 .geno-section {
     width: 100%;
-    background: #f5f5f5;
+    background: var(--bg-secondary);
     border-top: none !important;
 }
 

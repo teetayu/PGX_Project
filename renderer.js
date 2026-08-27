@@ -252,38 +252,6 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
 
-<<<<<<< Updated upstream
-      // ✅ ถ้าเป็น admin ให้ไปหน้า admin-manage-user.html
-      if (res.isAdmin) {
-          window.location.href = "C:\\GitHub Desktop\\PGxSystem\\view\\admin-manage-user.html";
-          return;
-      }
-
-      // ถ้าไม่ใช่ admin ใช้ role_id ตัดสินใจ
-      switch (res.user.role_id) {
-          case 1:
-              window.location.href = "doctor-main.html";
-              break;
-          case 2:
-              window.location.href = "pharmacist-main.html";
-              break;
-          case 3:
-              window.location.href = "C:\\GitHub Desktop\\PGxSystem\\เทคนิกการแพทย์\\MedicalTechDoctor.html";
-              break;
-          case 4:
-              window.location.href = "C:\\GitHub Desktop\\PGxSystem\\User page\\Userpage_patientnew.html";
-              break;
-          default:
-              alert("role_id ไม่ถูกต้อง");
-              break;
-      }
-
-    } catch (err) {
-      console.error("Login failed:", err);
-      alert("เกิดข้อผิดพลาดในการเข้าสู่ระบบ");
-    }
-  });
-=======
       try {
         const res = await window.electronAPI.login(email, password);
         
@@ -310,7 +278,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 window.location.href = "pharmacyReport.html";
                 break;
             case 3:
-                window.location.href = "MedicalTechSend.html";
+                window.location.href = "medicaltechSend.html";
                 break;
             case 4:
                 window.location.href = "userPatientNew.html";
@@ -326,33 +294,10 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
->>>>>>> Stashed changes
 });
 //login section end
 
 //new patient section start
-<<<<<<< Updated upstream
-const patientFormEl = document.getElementById('patientForm');
-if (patientFormEl) {
-  patientFormEl.addEventListener('submit', async (e) => {
-    e.preventDefault();
-
-    const data = {
-        fname: document.querySelector('[name="firstName"]').value,
-        lname: document.querySelector('[name="lastName"]').value,
-        age: parseInt(document.querySelector('[name="age"]').value),
-        gender: document.querySelector('[name="gender"]:checked')?.value,
-        id_number: document.querySelector('[name="Idnumber"]').value,
-        phone_number: document.querySelector('[name="phone"]').value,
-        physician: document.querySelector('[name="physician"]').value,
-        hospital: document.querySelector('[name="hospital"]').value,
-        request_date: document.querySelector('[name="requestDate"]').value,
-        report_date: document.querySelector('[name="reportedDate"]').value,
-        weight: parseFloat(document.querySelector('[name="weightKg"]').value),
-        height: parseFloat(document.querySelector('[name="heightCm"]').value),
-        annotation: document.querySelector('[name="text"]').value
-    };
-=======
 const patientForm = document.getElementById('patientForm');
 if (patientForm) {
     patientForm.addEventListener('submit', async (e) => {
@@ -373,7 +318,6 @@ if (patientForm) {
             height: parseFloat(document.querySelector('[name="heightCm"]').value),
             annotation: document.querySelector('[name="text"]').value
         };
->>>>>>> Stashed changes
 
         try {
             const res = await window.electronAPI.createPatient(data);
@@ -386,15 +330,6 @@ if (patientForm) {
             console.error('Error saving patient:', err);
             alert('เกิดข้อผิดพลาดในการบันทึกข้อมูล');
         }
-<<<<<<< Updated upstream
-    } catch (err) {
-        console.error('Error saving patient:', err);
-        alert('เกิดข้อผิดพลาดในการบันทึกข้อมูล');
-    }
-  });
-}
-
-=======
     });
 }
 //ดึงข้อมูลแพทย์
@@ -431,7 +366,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     console.error('Error loading hospitals:', err);
   }
 });
->>>>>>> Stashed changes
 
 
 // โหลดข้อมูลผู้ใช้ตอนหน้าเว็บพร้อม

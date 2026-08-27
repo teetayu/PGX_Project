@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
 }
 
 /* headerSetting */
@@ -53,18 +53,18 @@
 
 .content-box-header {
     color: black;
-    font-size: 18px;
+    font-size: var(--font-size-lg);
     padding: 30px 0 30px 50px;
 }
 
 /* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
 
 :root {
-    --green-primary: #198754;
-    --grey-light: #f0f0f0;
-    --grey-dark: #BCBCBC;
-    --border-color: #dee2e6;
-    --red-delete: #dc3545;
+    --green-primary: var(--accent-primary);
+    --grey-light: var(--bg-secondary);
+    --grey-dark: var(--border-color);
+    --border-color: var(--border-light);
+    --red-delete: var(--accent-red);
 }
 
 .consent-container {
@@ -72,9 +72,9 @@
     height: 100%;
     max-height: 1000px;
     max-width: 1100px;
-    background-color: #ffffff;
-    border: 1px solid #ccc;
-    border-radius: 8px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
     padding: 24px;
 }
 
@@ -93,17 +93,17 @@ nav li {
 
 nav a {
     text-decoration: none;
-    color: #333;
+    color: var(--text-primary);
     padding: 8px 16px;
-    border-radius: 6px;
+    border-radius: var(--border-radius-sm);
     font-weight: 500;
     transition: background-color 0.2s ease;
     cursor: pointer;
 }
 
 nav a.active {
-    background-color: #00820F;
-    color: #ffffff;
+    background-color: var(--accent-primary-hover);
+    color: var(--bg-card);
 }
 
 nav a:not(.active):hover {
@@ -111,7 +111,7 @@ nav a:not(.active):hover {
 }
 
 .content-box {
-    border-radius: 12px;
+    border-radius: var(--border-radius-lg);
     padding: 24px;
     margin-top: 24px;
     position: relative;
@@ -120,7 +120,7 @@ nav a:not(.active):hover {
 .content-box h2 {
     margin-top: 0;
     font-size: 1.5rem;
-    color: #222;
+    color: var(--text-primary);
 }
 
 /* Page 1: e-Consent */
@@ -137,7 +137,7 @@ nav a:not(.active):hover {
 
 .setting-item label {
     font-size: 1rem;
-    color: #444;
+    color: var(--text-secondary);
 }
 
 .setting-item input[type="checkbox"] {
@@ -152,11 +152,11 @@ nav a:not(.active):hover {
     position: absolute;
     top: 34px;
     right: 33px;
-    background: linear-gradient(to right, #305038, #278133);
+    background: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     color: white;
     border: none;
-    padding: 10px 16px;
-    border-radius: 6px;
+    padding: var(--spacing-md) 16px;
+    border-radius: var(--border-radius-sm);
     font-weight: bold;
     cursor: pointer;
     font-size: 1rem;
@@ -177,10 +177,10 @@ nav a:not(.active):hover {
 }
 
 .template-item {
-    border: 1px solid #000000;
-    background-color: #ffffff;
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
     padding: 16px;
-    border-radius: 8px;
+    border-radius: var(--border-radius-md);
     width: 70%;
     width: 720px;
 }
@@ -199,27 +199,27 @@ nav a:not(.active):hover {
 .btn {
     padding: 8px 16px;
     border: none;
-    border-radius: 6px;
+    border-radius: var(--border-radius-sm);
     cursor: pointer;
     font-weight: 500;
 }
 
 .btn-edit {
-    background-color: #ffffff;
-    color: #333;
+    background-color: var(--bg-card);
+    color: var(--text-primary);
     width: 100px;
-    border: 1px solid #000000;
+    border: 1px solid var(--text-primary);
     font-weight: bold;
-    font-size: 16px;
+    font-size: var(--font-size-base);
 }
 
 .btn-delete {
-    background-color: #FF5E5E;
+    background-color: var(--accent-red);
     color: white;
     width: 100px;
-    border: 1px solid #000000;
+    border: 1px solid var(--text-primary);
     font-weight: bold;
-    font-size: 16px;
+    font-size: var(--font-size-base);
 }
 
 /* Page 3: Policy */
@@ -231,31 +231,31 @@ nav a:not(.active):hover {
 
 .info-box {
     width: 30%;
-    border: 1px solid #000000;
-    background-color: #ffffff;
-    border-radius: 8px;
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
+    border-radius: var(--border-radius-md);
     padding: 16px;
 }
 
 .info-box label {
     font-size: 0.9rem;
-    color: #000000;
+    color: var(--text-primary);
     display: block;
 }
 
 .info-box .data {
     font-size: 1.75rem;
     font-weight: 600;
-    color: #000;
+    color: var(--text-primary);
     margin-top: 4px;
 }
 
 /* Page 4: DPIA & Breach */
 
 .text-1 {
-    background-color: #BCBCBC;
-    padding: 20px;
-    border-radius: 8px;
+    background-color: var(--border-color);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius-md);
     border: 1px solid grey;
 }
 
@@ -264,9 +264,9 @@ nav a:not(.active):hover {
 }
 
 .text-2 {
-    background-color: #BCBCBC;
-    padding: 20px;
-    border-radius: 8px;
+    background-color: var(--border-color);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius-md);
     border: 1px solid grey;
     height: 350px;
 }

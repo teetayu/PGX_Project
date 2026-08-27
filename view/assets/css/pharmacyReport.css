@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
 }
 
 /* headerSetting */
@@ -41,24 +41,24 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid #000;
+    border-left: 1px solid var(--text-primary);
 }
 
 .newPatients {
     align-items: center;
     border: none;
-    border-radius: 25px;
-    background: #60DB83;
+    border-radius: var(--border-radius-pill);
+    background: var(--accent-secondary);
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
-    padding: 10px 25px;
+    padding: var(--spacing-md) 25px;
 }
 
 .main-content {
     flex: 1 1 auto;
     height: 100%;
-    background: linear-gradient(180deg, #f3fff1 0%, #e1f3db 55%, #d2eccb 100%);
+    background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--border-light) 55%, var(--border-color) 100%);
     padding: 40px 56px;
     overflow-y: auto;
     overflow-x: hidden;
@@ -68,7 +68,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #FFFFFF;
+    background: var(--bg-card);
     padding: 32px 56px 28px;
     margin: -40px -56px 32px;
     border-bottom: 1px solid rgba(20, 56, 31, 0.14);
@@ -80,7 +80,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #E6FFED;
+    background-color: var(--bg-secondary);
 } */
 
 /* html,
@@ -101,7 +101,7 @@ body {
 /* .main-content {
     flex: 1 1 auto;
     height: 100%;
-    background: linear-gradient(180deg, #f3fff1 0%, #e1f3db 55%, #d2eccb 100%);
+    background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--border-light) 55%, var(--border-color) 100%);
     padding: 40px 56px;
     overflow-y: auto;
     overflow-x: hidden;
@@ -119,7 +119,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #FFFFFF;
+    background: var(--bg-card);
     padding: 32px 56px 28px;
     margin: -40px -56px 32px;
     border-bottom: 1px solid rgba(20, 56, 31, 0.14);
@@ -139,7 +139,7 @@ body {
 .divider {
     width: 1px;
     height: 50px;
-    background: #000;
+    background: var(--text-primary);
 }
 
 .user-img {
@@ -150,8 +150,8 @@ body {
 .New-Patients {
     min-width: 180px;
     height: 45px;
-    background: #60DB83;
-    border-radius: 20px;
+    background: var(--accent-secondary);
+    border-radius: var(--border-radius-pill);
     border: none;
     padding: 0 14px;
     display: inline-flex;
@@ -172,8 +172,8 @@ body {
 
 /* ============ กล่องเขียว ============ */
 .box-left {
-    background: linear-gradient(to right, #3a4a3f, #1a9e3e);
-    border-radius: 10px;
+    background: linear-gradient(to right, var(--text-secondary), var(--accent-primary));
+    border-radius: var(--border-radius-md);
     padding: 16px 24px;
     color: white;
 
@@ -206,7 +206,7 @@ body {
 .filter-item input {
     width: 180px;
     height: 32px;
-    border-radius: 8px;
+    border-radius: var(--border-radius-md);
     border: none;
     padding: 0 12px;
 }
@@ -214,7 +214,7 @@ body {
 .filter-item select {
     width: 125px;
     height: 32px;
-    border-radius: 8px;
+    border-radius: var(--border-radius-md);
     border: none;
     padding: 0 12px;
 }
@@ -282,8 +282,8 @@ body {
 .clear-button {
     width: 215px;
     height: 44px;
-    border-radius: 12px;
-    border: 1px solid #8F8C8C;
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--text-muted);
     background: white;
     font-weight: bold;
     cursor: pointer;
@@ -297,9 +297,9 @@ body {
     width: 100%;
     margin-top: 24px;
     padding: 0 32px 32px;
-    border-radius: 12px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
 }
 
 .report-table table {
@@ -310,29 +310,29 @@ body {
 
 .report-table thead th {
     font-weight: bold;
-    padding: 10px 12px;
-    border-bottom: 2px solid #e5e7eb;
+    padding: var(--spacing-md) 12px;
+    border-bottom: 2px solid var(--border-light);
 }
 
 .report-table tbody td {
-    padding: 10px 12px;
-    border-bottom: 2px solid #e5e7eb;
+    padding: var(--spacing-md) 12px;
+    border-bottom: 2px solid var(--border-light);
     text-align: center;
 }
 
 .badge {
     display: inline-block;
     padding: 4px 14px;
-    border-radius: 8px;
+    border-radius: var(--border-radius-md);
 
     /* ขอบส้มเข้ม */
-    border: 1px solid #FF9317;
+    border: 1px solid var(--accent-orange);
 
     /* พื้นหลังส้มอ่อน */
-    background-color: #FFF4E5;
+    background-color: var(--bg-secondary);
 
     /* สีตัวอักษรส้มเข้ม */
-    color: #FF9317;
+    color: var(--accent-orange);
 
     font-size: 11px;
     font-weight: 700;
@@ -343,7 +343,7 @@ body {
 
 .select-btn {
     padding: 4px 12px;
-    background: #e9ecef;
-    border-radius: 6px;
-    border: 1px solid #bbb;
+    background: var(--border-light);
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--border-color);
 }

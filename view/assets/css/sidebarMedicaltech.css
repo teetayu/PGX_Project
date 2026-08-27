@@ -6,8 +6,8 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #304B38, #249031);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
 }
@@ -44,7 +44,7 @@
     text-decoration: none;
     color: var(--fontColorWhite);
     display: block;
-    padding: 20px 40px;
+    padding: var(--spacing-lg) 40px;
 }
 
 .sidebarMedicaltech ul li.logout a {
@@ -53,7 +53,7 @@
     text-decoration: none;
     color: var(--fontColorBlack);
     display: block;
-    padding: 20px 40px;
+    padding: var(--spacing-lg) 40px;
 }
 
 .sidebarMedicaltech ul li.active a:hover {
@@ -62,11 +62,11 @@
 
 .selectMenu {
     background-color: rgba(255, 255, 255, 0.2);
-    /* border-right: 7px solid #60DB83; */
+    /* border-right: 7px solid var(--accent-secondary); */
 }
 
 .sidebarMedicaltech ul li.logout {
     margin-top: auto;
-    background-color: #E6FFED;
+    background-color: var(--bg-secondary);
     opacity: 50%;
 }

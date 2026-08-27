@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
 }
 
 /* headerSetting */
@@ -53,24 +53,24 @@
 
 .content-box-header {
     color: black;
-    font-size: 18px;
+    font-size: var(--font-size-lg);
     padding: 30px 50px;
 }
 
 /* --- Global Styles & Variables --- */
 :root {
-    --color-green: #28a745;
-    --color-green-light: #e9f5e9;
-    --color-red: #dc3545;
-    --color-red-light: #fff1f0;
-    --color-yellow: #ffc107;
-    --color-yellow-light: #fffbe6;
-    --color-grey-light: #f0f2f5;
-    --color-grey-medium: #d9d9d9;
-    --color-grey-dark: #8c8c8c;
-    --color-text: #333;
-    --border-radius: 8px;
-    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --color-green: var(--accent-primary);
+    --color-green-light: var(--bg-secondary);
+    --color-red: var(--accent-red);
+    --color-red-light: var(--bg-secondary);
+    --color-yellow: var(--accent-yellow);
+    --color-yellow-light: var(--bg-secondary);
+    --color-grey-light: var(--bg-secondary);
+    --color-grey-medium: var(--border-color);
+    --color-grey-dark: var(--text-muted);
+    --color-text: var(--text-primary);
+    --border-radius: var(--border-radius-md);
+    --box-shadow: var(--shadow-md);
 }
 
 h2 {
@@ -92,10 +92,10 @@ h2 {
 
 /* --- Card Styles --- */
 .card {
-    background-color: #ffffff;
+    background-color: var(--bg-card);
     border-radius: var(--border-radius);
     padding: 1.5rem;
-    box-shadow: var(--box-shadow);
+    box-shadow: var(--shadow-md);
 }
 
 .card-header {
@@ -123,12 +123,12 @@ h2 {
 }
 
 .btn-green {
-    background: linear-gradient(to right, #305038, #278133);
+    background: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     color: white;
 }
 
 .btn-green:hover {
-    background-color: #218838;
+    background-color: var(--accent-primary);
 }
 
 .btn i {
@@ -140,7 +140,7 @@ h2 {
     flex: 1;
     display: flex;
     flex-direction: column;
-    border: 1px solid #000000;
+    border: 1px solid var(--text-primary);
 }
 
 .preview-area {
@@ -188,13 +188,13 @@ input[type="file"] {
     width: 100%;
     padding: 0.75rem;
     font-size: 1rem;
-    background-color: #60DB83;
+    background-color: var(--accent-secondary);
 }
 
 /* --- Positions Card --- */
 .positions-card {
     flex: 2;
-    border: 1px solid #000000;
+    border: 1px solid var(--text-primary);
 }
 
 .permission-tags .tag {
@@ -202,7 +202,7 @@ input[type="file"] {
     background-color: var(--color-green-light);
     color: var(--color-text);
     padding: 0.25rem 0.6rem;
-    border-radius: 4px;
+    border-radius: var(--border-radius-sm);
     font-size: 0.8rem;
     margin: 2px;
 }
@@ -210,12 +210,12 @@ input[type="file"] {
 /* --- ISO Card --- */
 .iso-card {
     width: 100%;
-    border: 1px solid #000000;
+    border: 1px solid var(--text-primary);
 }
 
 .status-badge {
     padding: 0.25rem 0.75rem;
-    border-radius: 12px;
+    border-radius: var(--border-radius-lg);
     font-size: 0.8rem;
     font-weight: 500;
 }
@@ -227,7 +227,7 @@ input[type="file"] {
 
 .status-expiring {
     background-color: var(--color-yellow-light);
-    color: #d48806;
+    color: var(--accent-orange);
 }
 
 .status-expired {
@@ -274,7 +274,7 @@ table {
 .position-center td {
     padding: 0.9rem;
     text-align: center;
-    border: 1px solid #000000;
+    border: 1px solid var(--text-primary);
     vertical-align: middle;
 }
 
@@ -283,14 +283,14 @@ table {
 }
 
 thead th {
-    color: #000000;
+    color: var(--text-primary);
     font-weight: 500;
     font-size: 1rem;
     font-weight: bold;
 }
 
 tbody tr:hover {
-    background-color: #fcfcfc;
+    background-color: var(--bg-main);
 }
 
 .action-icon {
@@ -327,10 +327,10 @@ tbody tr:hover {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background-color: #ffffff;
+    background-color: var(--bg-card);
     padding: 25px 30px;
-    border-radius: 12px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-md);
     z-index: 101;
     width: 90%;
     max-width: 500px;
@@ -345,14 +345,14 @@ tbody tr:hover {
     background: none;
     border: none;
     font-size: 28px;
-    color: #888;
+    color: var(--text-muted);
     cursor: pointer;
 }
 
 /* Delete */
 
 .btn-delete {
-    background-color: #dc3545; /* สีแดงสำหรับปุ่มลบ */
+    background-color: var(--accent-red); /* สีแดงสำหรับปุ่มลบ */
     color: white;
     border: none;
 }
@@ -366,7 +366,7 @@ tbody tr:hover {
     margin-top: 0;
     margin-bottom: 25px;
     font-size: 24px;
-    color: #333;
+    color: var(--text-primary);
 }
 
 /* * Styles สำหรับ Form ภายใน Pop-up
@@ -378,19 +378,19 @@ tbody tr:hover {
 .form-group label {
     display: block;
     margin-bottom: 6px;
-    font-size: 14px;
-    color: #555;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
 }
 
 .form-group input[type="text"],
 .form-group input[type="date"] {
     width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
+    padding: var(--spacing-md) 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
     box-sizing: border-box;
     /* สำคัญมากเพื่อให้ padding ไม่ทำให้กล่องล้น */
-    font-size: 14px;
+    font-size: var(--font-size-sm);
 }
 
 /* สำหรับช่องวันที่ 2 ช่อง (วันที่ออก/หมดอายุ) */
@@ -426,16 +426,16 @@ tbody tr:hover {
 /* ปุ่มอัปโหลดไฟล์ (แบบที่ 4, 5) */
 .file-upload-label {
     display: inline-block;
-    padding: 10px 15px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
+    padding: var(--spacing-md) 15px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
     cursor: pointer;
-    background-color: #f9f9f9;
-    font-size: 14px;
+    background-color: var(--bg-main);
+    font-size: var(--font-size-sm);
 }
 
 .file-upload-label:hover {
-    background-color: #f0f0f0;
+    background-color: var(--bg-secondary);
 }
 
 /* ซ่อน input[type="file"] ตัวจริง */
@@ -452,30 +452,30 @@ input[type="file"].hidden {
 }
 
 .modal-buttons button {
-    padding: 10px 30px;
+    padding: var(--spacing-md) 30px;
     border: none;
-    border-radius: 6px;
-    font-size: 16px;
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-base);
     font-weight: 500;
     cursor: pointer;
 }
 
 .btn-cancel {
-    background-color: #f0f0f0;
-    color: #555;
-    border: 1px solid #ddd;
+    background-color: var(--bg-secondary);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
 }
 
 .btn-cancel:hover {
-    background-color: #e0e0e0;
+    background-color: var(--border-light);
 }
 
 .btn-confirm {
-    background-color: #28a745;
+    background-color: var(--accent-primary);
     /* สีเขียว */
     color: white;
 }
 
 .btn-confirm:hover {
-    background-color: #218838;
+    background-color: var(--accent-primary);
 }

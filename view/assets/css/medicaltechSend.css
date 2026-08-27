@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
     --backgroundColorWhite: #ffff;
 }
 
@@ -49,18 +49,18 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid #000;
+    border-left: 1px solid var(--text-primary);
 }
 
 .newPatients {
     align-items: center;
     border: none;
-    border-radius: 25px;
-    background: #60DB83;
+    border-radius: var(--border-radius-pill);
+    background: var(--accent-secondary);
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
-    padding: 10px 25px;
+    padding: var(--spacing-md) 25px;
 }
 
 /* ============ Main content เนื้อหา============ */
@@ -69,7 +69,7 @@
     width: 80%;
     height: 100vh;
     overflow-y: auto;
-    background-color: #E6FFED;
+    background-color: var(--bg-secondary);
 } */
 
 /* .header {
@@ -79,7 +79,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #FFFFFF;
+    background: var(--bg-card);
     box-sizing: border-box;
     padding: 16px 24px;
     z-index: 60;
@@ -105,10 +105,10 @@
     align-items: center;
     gap: 8px;
     border: none;
-    background: #60DB83;
-    color: #000;
+    background: var(--accent-secondary);
+    color: var(--text-primary);
     font-size: 20px;
-    border-radius: 20px;
+    border-radius: var(--border-radius-pill);
     justify-content: center;
     cursor: pointer;
     transition: background .2s ease, transform .04s ease;
@@ -117,7 +117,7 @@
 } */
 
 /* .New-Patients:hover {
-    background-color: #8DD88C;
+    background-color: var(--accent-secondary);
 } */
 
 /* .New-Patients:active {
@@ -140,16 +140,16 @@
 /* .divider {
     width: 1px;
     height: 50px;
-    background: #000;
+    background: var(--text-primary);
     margin: 0 4px 0 2px;
 } */
 
 .send-box {
     width: fit-content;
     padding: 32px;
-    border-radius: 12px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
 }
 
 .send-toolbar {
@@ -167,30 +167,30 @@
 .search-wrap {
     display: flex;
     align-items: center;
-    background: linear-gradient(to right, #314D38, #268432);
-    border: 1px solid #000;
-    border-radius: 8px;
+    background: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
+    border: 1px solid var(--text-primary);
+    border-radius: var(--border-radius-md);
     padding: 6px;
     width: 550px;
     height: 35px;
-    color: #FFFFFF;
+    color: var(--bg-card);
 }
 
 .search-label {
-    font-size: 14px;
+    font-size: var(--font-size-sm);
     padding: 6px;
 }
 
 .search-input {
     width: 330px;
     height: 25px;
-    border-radius: 6px;
+    border-radius: var(--border-radius-sm);
     transition: all 0.2s ease-in-out;
 }
 
 .search-input:focus {
     outline: none;
-    border: 2px solid #C0FFD2;
+    border: 2px solid var(--border-color);
     /* เขียวสว่างสดใส */
     transition: all 0.25s ease-in-out;
 }
@@ -199,27 +199,27 @@
     width: 110px;
     height: 25px;
     margin-left: 10px;
-    background-color: #C0FFD2;
-    color: #000;
-    font-size: 14px;
+    background-color: var(--border-color);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
     font-weight: bold;
-    border-radius: 12px;
+    border-radius: var(--border-radius-lg);
 }
 
 /* เมื่อเอาเมาส์วางบนปุ่ม */
 .search-button:hover {
-    background-color: #bfffe0;
+    background-color: var(--border-light);
     /* เขียวมิ้นต์สว่างมาก */
-    box-shadow: 0 0 10px rgba(80, 230, 150, 0.5);
+    box-shadow: var(--shadow-md);
     transform: scale(1.05);
 }
 
 /* เมื่อกดปุ่ม (active) */
 .search-button:active {
-    background-color: #d7ffee;
+    background-color: var(--border-light);
     /* สีเขียวเกือบขาว สดใสมาก */
     transform: scale(0.97);
-    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.15);
+    box-shadow: var(--shadow-md);
 }
 
 .send-grid {
@@ -230,9 +230,9 @@
 .table-scroll {
     width: 630px;
     height: 530px;
-    border-radius: 10px;
-    border: 1px solid #000;
-    padding: 10px 10px 10px 10px;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--text-primary);
+    padding: var(--spacing-md) 10px 10px 10px;
     /*(บน , ขวา 1, ล่าง , ซ้าย )*/
     overflow: auto;
 }
@@ -240,21 +240,21 @@
 .order-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 14px;
-    color: #000;
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
     text-align: center;
 }
 
 .order-table thead th {
     text-align: center;
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--text-primary);
     padding: 6px 10px;
 }
 
 .order-table tbody td {
     padding: 8px 10px;
     text-align: center;
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--text-primary);
     height: 20px;
 }
 
@@ -267,9 +267,9 @@
     display: grid;
     width: 450px;
     height: 530px;
-    border-radius: 10px;
-    border: 1px solid #000;
-    padding: 10px 10px 50px 10px;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--text-primary);
+    padding: var(--spacing-md) 10px 50px 10px;
     /*(บน , ขวา 1, ล่าง , ซ้าย )*/
     overflow: auto;
 }
@@ -281,15 +281,15 @@
 /* ตัวหนังสือ label */
 .form-row label,
 .form-rowtwo label {
-    font-size: 14px;
-    color: #000;
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
 }
 
 .form-row input {
     width: 420px;
     height: 35px;
-    border-radius: 6px;
-    border: 1px solid #000;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
     padding-left: 8px;
     font-weight: bold;
 }
@@ -307,8 +307,8 @@
 .form-rowtwo input {
     width: 202px;
     height: 30px;
-    border-radius: 6px;
-    border: 1px solid #000;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
     padding-left: 8px;
     font-weight: bold;
 }
@@ -327,10 +327,10 @@
     justify-content: center;
     width: 100px;
     height: 30px;
-    border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #ffffff;
-    font-size: 14px;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
+    font-size: var(--font-size-sm);
     font-weight: bold;
 }
 
@@ -348,40 +348,40 @@
 .btn-success {
     width: 120px;
     height: 30px;
-    background-color: #60DB83;
-    border: 1px solid #000;
-    border-radius: 6px;
-    font-size: 14px;
+    background-color: var(--accent-secondary);
+    border: 1px solid var(--text-primary);
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-sm);
     font-weight: bold;
 }
 
 .btn-danger {
     width: 120px;
     height: 30px;
-    background-color: #FF5E5E;
-    border: 1px solid #000;
-    border-radius: 6px;
-    font-size: 14px;
+    background-color: var(--accent-red);
+    border: 1px solid var(--text-primary);
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-sm);
     font-weight: bold;
 }
 
 .btn-neutral {
     width: 100px;
     height: 30px;
-    background-color: #ffffff;
-    border: 1px solid #000;
-    border-radius: 6px;
-    font-size: 14px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--text-primary);
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-sm);
     font-weight: bold;
 }
 
 /* ปุ่มขอบดำธรรมดา */
 .btn-ghost:hover {
-    background-color: #e8e8e8;
+    background-color: var(--border-light);
     /* สว่างขึ้นเล็กน้อย */
-    border-color: #007a2e;
+    border-color: var(--accent-primary-hover);
     /* ✅ ขอบเขียวอ่อน */
-    color: #007a2e;
+    color: var(--accent-primary-hover);
     transform: scale(1.03);
     /* ขยายเบา ๆ */
 }
@@ -390,7 +390,7 @@
 .btn-success:hover {
     background-color: #8ff0a7;
     /* ✅ เขียวสว่างขึ้น */
-    border-color: #007a2e;
+    border-color: var(--accent-primary-hover);
     transform: scale(1.03);
 }
 
@@ -404,9 +404,9 @@
 
 /* ปุ่มเทา */
 .btn-neutral:hover {
-    background-color: #eaeaea;
+    background-color: var(--border-light);
     /* เทาสว่างขึ้น */
-    border-color: #007a2e;
+    border-color: var(--accent-primary-hover);
     /* ให้ดู active */
     transform: scale(1.03);
 }
@@ -422,15 +422,13 @@
 
 /* ===== ไฮไลท์แถวที่ถูกเลือก (เขียวอ่อน) ===== */
 .order-table tbody tr.selected {
-    background: #E0FFE0;
+    background: var(--border-light);
     /* พื้นแถว */
 }
 
 /* เส้นเขียวบน/ล่างบาง ๆ ให้ดูเด่นขึ้น */
 .order-table tbody tr.selected {
-    box-shadow:
-        inset 0 2px 0 #c8eecf,
-        inset 0 -2px 0 #c8eecf;
+    box-shadow: var(--shadow-md);
 }
 
 /* ===== ซ่อนปุ่มตอนเริ่มต้น ===== */
@@ -442,7 +440,7 @@
 
 /* (ออปชัน) ทำให้ฟอร์มดูยังเป็นโหมดว่าง ๆ ตอนยังไม่เลือก */
 .panel-detail:not(.active) .input {
-    background-color: #ffffff;
+    background-color: var(--bg-card);
 }
 
 /* (เมื่อมีการเลือกแถวแล้ว) */

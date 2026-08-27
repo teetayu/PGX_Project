@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
     --backgroundColorWhite: #ffff;
 }
 
@@ -49,18 +49,18 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid #000;
+    border-left: 1px solid var(--text-primary);
 }
 
 .newPatients {
     align-items: center;
     border: none;
-    border-radius: 25px;
-    background: #60DB83;
+    border-radius: var(--border-radius-pill);
+    background: var(--accent-secondary);
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
-    padding: 10px 25px;
+    padding: var(--spacing-md) 25px;
 }
 
 /* ============ Main content เนื้อหา============ */
@@ -73,17 +73,17 @@
 }
 
 .patient-box {  
-    border-radius: 12px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
 }
 
 .patient {
-    background-color: #EFEFEF;
+    background-color: var(--bg-secondary);
     box-sizing: border-box;
     border-top-left-radius: 12px;
     border-top-right-radius: 12px;
-    padding: 15px;
+    padding: var(--spacing-md);
 }
 
 .order-patient {
@@ -113,12 +113,12 @@
 
 .patient-info p strong {
     font-weight: normal;
-    font-size: 18px;
+    font-size: var(--font-size-lg);
 }
 
 .patient-info p {
     font-weight: bold;
-    font-size: 18px;
+    font-size: var(--font-size-lg);
     display: flex;
     align-items: center;
     gap: 9px;
@@ -128,12 +128,12 @@
 .row1 {
     display: flex;
     flex-direction: column;
-    padding: 10px 20px;
+    padding: var(--spacing-md) 20px;
     align-items: stretch;
 }
 
 .form-label {
-    font-size: 16px;
+    font-size: var(--font-size-base);
     font-weight: bold;
     margin: 10px 0;
 }
@@ -141,9 +141,9 @@
 .input1 {
     width: 680px;
     height: 40px;
-    border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
     padding: 8px 12px 8px 16px;
 }
 
@@ -155,9 +155,9 @@
 .input2 {
     width: 325px;
     height: 40px;
-    border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
     padding: 8px 12px 8px 16px;
     margin-right: 30px;
 }
@@ -165,22 +165,22 @@
 .input3 {
     width: 325px;
     height: 40px;
-    border-radius: 6px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
     padding: 8px 12px 8px 16px;
 }
 
 .check-box {
-    border: 1px solid #000;
-    border-radius: 5px;
-    padding: 10px 12px 16px;
+    border: 1px solid var(--text-primary);
+    border-radius: var(--border-radius-sm);
+    padding: var(--spacing-md) 12px 16px;
     height: 402px;
     width: 680px;
 }
 
 .sel-title {
-    font-size: 16px;
+    font-size: var(--font-size-base);
     font-weight: bold;
     margin: 10px 0;
 }
@@ -190,13 +190,13 @@
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    font-size: 14px;
+    font-size: var(--font-size-sm);
     gap: 15px;
 }
 
 .check-box hr {
     border: none;
-    border-top: 1px solid #000;
+    border-top: 1px solid var(--text-primary);
     margin: 6px -12px -6px -12px;
 }
 
@@ -205,17 +205,17 @@
     font-size: 10px;
     display: flex;
     flex-direction: row;
-    background-color: #ffffff;
+    background-color: var(--bg-card);
     border: none;
-    border-radius: 6px;
+    border-radius: var(--border-radius-sm);
     padding: 8px 4px;
     overflow: hidden;
     cursor: pointer;
 }
 
 .tab-btn.active {
-    background: linear-gradient(to right, #314B38, #1DBE32);
-    color: #fff;
+    background: linear-gradient(to right, var(--accent-primary-hover), #1DBE32);
+    color: var(--bg-card);
     font-weight: bold;
 }
 
@@ -228,7 +228,7 @@
     grid-template-columns: 2.5fr 2fr 2fr;
     column-gap: 5px;
     row-gap: 6px;
-    padding: 10px 6px 6px 10px;
+    padding: var(--spacing-md) 6px 6px 10px;
 }
 
 .checklist {
@@ -253,18 +253,18 @@
 .btn-secondary {
     border: none;
     outline: none;
-    color: #fff;
+    color: var(--bg-card);
     width: 150px;
     height: 45px;
-    border-radius: 15px;
-    font-size: 16px;
+    border-radius: var(--border-radius-lg);
+    font-size: var(--font-size-base);
     cursor: pointer;
     transition: background-color 0.2s ease, transform 0.04s ease;
-    background: linear-gradient(to right, #314B38, #1DBE32);
+    background: linear-gradient(to right, var(--accent-primary-hover), #1DBE32);
 }
 
 .btn-secondary:hover {
-    background: linear-gradient(to right, #2E6040, #27C33B);
+    background: linear-gradient(to right, var(--accent-primary-hover), #27C33B);
 }
 
 .btn-secondary:active {
@@ -274,22 +274,22 @@
 .row2 {
     display: flex;
     flex-direction: column;
-    padding: 10px 20px;
+    padding: var(--spacing-md) 20px;
 }
 
 .panel-title {
-    font-size: 16px;
+    font-size: var(--font-size-base);
     margin: 10px 0;
 }
 
 .selected-table {
     width: 400px;
     height: 562px;
-    border: 1px solid #000;
-    border-radius: 6px;
-    background: #FAFAFA;
+    border: 1px solid var(--text-primary);
+    border-radius: var(--border-radius-sm);
+    background: var(--bg-main);
     overflow: hidden;
-    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    box-shadow: var(--shadow-md);
 }
 
 .table {
@@ -297,7 +297,7 @@
     width: 100%;
     border-collapse: collapse;
     table-layout: fixed;
-    font-size: 14px;
+    font-size: var(--font-size-sm);
     position: relative;
 }
 
@@ -316,13 +316,13 @@
     bottom: 0;
     left: 140px;
     width: 1px;
-    background: #000;
+    background: var(--text-primary);
     pointer-events: none;
 }
 
 /* ----- เส้นใต้หัวตาราง “เส้นเดียว” ----- */
 .table thead th {
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--text-primary);
     padding: 6px 8px;
 }
 
@@ -368,7 +368,7 @@
     background: repeating-linear-gradient(to bottom,
             transparent,
             transparent calc(var(--row-h) - 1px),
-            #000 calc(var(--row-h)),
+            var(--text-primary) calc(var(--row-h)),
             transparent calc(var(--row-h) + 1px));
 }
 

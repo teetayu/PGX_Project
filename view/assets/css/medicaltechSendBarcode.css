@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
     --backgroundColorWhite: #ffff;
 }
 
@@ -49,18 +49,18 @@
     flex-direction: row;
     align-items: center;
     gap: 20px;
-    border-left: 1px solid #000;
+    border-left: 1px solid var(--text-primary);
 }
 
 .newPatients {
     align-items: center;
     border: none;
-    border-radius: 25px;
-    background: #60DB83;
+    border-radius: var(--border-radius-pill);
+    background: var(--accent-secondary);
     color: var(--fontColorBlack);
     font-size: 20px;
     cursor: pointer;
-    padding: 10px 25px;
+    padding: var(--spacing-md) 25px;
 }
 
 /* ============ Main content เนื้อหา============ */
@@ -79,9 +79,9 @@
 }
 
 .patient-box {
-    padding: 20px;
-    border: 1px solid #000;
-    background-color: #FFFFFF;
+    padding: var(--spacing-lg);
+    border: 1px solid var(--text-primary);
+    background-color: var(--bg-card);
     width: 1065px;
 }
 
@@ -104,23 +104,23 @@
 .btn-print {
     border: none;
     outline: none;
-    color: #fff;
+    color: var(--bg-card);
     width: 120px;
     height: 30px;
-    border-radius: 15px;
-    font-size: 14px;
+    border-radius: var(--border-radius-lg);
+    font-size: var(--font-size-sm);
     cursor: pointer;
     transition: background-color 0.2s ease, transform 0.04s ease;
-    background: linear-gradient(to right, #314B38, #1DBE32);
+    background: linear-gradient(to right, var(--accent-primary-hover), #1DBE32);
 }
 
 .paper-wrap {
-    background: #F2F2F2;
-    border: 1px solid #000;
+    background: var(--bg-secondary);
+    border: 1px solid var(--text-primary);
 }
 
 .paper {
-    background: #fff;
+    background: var(--bg-card);
     padding: 25px;
 }
 
@@ -132,7 +132,7 @@
 
 .paper-sep {
     margin-top: 5px;
-    background-color: #000;
+    background-color: var(--text-primary);
 }
 
 .paper-title {
@@ -148,12 +148,12 @@
 }
 
 .date .d {
-    font-size: 14px;
+    font-size: var(--font-size-sm);
     font-weight: bold;
 }
 
 .name-hn {
-    font-size: 16px;
+    font-size: var(--font-size-base);
     margin-top: 5px;
     margin-bottom: 8px;
     display: flex;
@@ -166,7 +166,7 @@
 .order-title {
     margin-top: 5px;
     margin-bottom: 8px;
-    font-size: 16px;
+    font-size: var(--font-size-base);
     font-weight: bold;
 }
 
@@ -179,11 +179,11 @@
     margin-left: 10px;
     width: 620px;
     height: 130px;
-    border: 1px solid #F3F3F3;
-    background-color: #F3F3F3;
-    border-radius: 4px;
+    border: 1px solid var(--bg-secondary);
+    background-color: var(--bg-secondary);
+    border-radius: var(--border-radius-sm);
     overflow: hidden;
-    box-shadow: 0 8px 14px rgba(0, 0, 0, .12);
+    box-shadow: var(--shadow-md);
     padding: 14px 22px 16px;
     /* เว้นซ้าย-ขวาเพื่อให้เส้นไม่ชนขอบ */
     position: relative;
@@ -196,13 +196,13 @@
     grid-template-columns: 250px 1fr;
     /* ปรับ 240-280 ได้ตามหน้า */
     align-items: center;
-    font-size: 16px;
+    font-size: var(--font-size-base);
 }
 
 .order-table .th-code,
 .order-table .th-name {
     padding: 8px 10px;
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--text-primary);
     /* เส้นแนวนอนใต้หัวตาราง */
     position: relative;
     /* เพิ่มส่วนนี้เพื่อจัดให้อยู่ตรงกลางแนวตั้งและแนวนอน */
@@ -219,7 +219,7 @@
     bottom: -10px;
     left: 140px;
     width: 0.5px;
-    background: #000;
+    background: var(--text-primary);
     pointer-events: none;
 }
 
@@ -228,21 +228,21 @@
 .order-table .td {
     padding: 5px 5px;
     /* ระยะห่างข้อความบน–ล่าง */
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--text-primary);
     /* เส้นแนวนอนคั่นแถว */
     position: relative;
 }
 
 /* รหัสการตรวจ (คอลัมน์ซ้าย) */
 .order-table .td.code {
-    font-size: 16px;
+    font-size: var(--font-size-base);
     font-weight: bold;
     position: relative;
 }
 
 /* ชื่อการตรวจ (คอลัมน์ขวา) */
 .order-table .td.name {
-    font-size: 16px;
+    font-size: var(--font-size-base);
     font-weight: bold;
 }
 
@@ -256,31 +256,31 @@
 }
 
 .note-k {
-    font-size: 14px;
+    font-size: var(--font-size-sm);
 }
 
 /* ===== ช่องกรอก (กล่องรายละเอียด) ===== */
 .input {
     width: 328px;
     height: 65px;
-    background: #fdfdfd;
+    background: var(--bg-card);
     border: none;
-    border-radius: 3px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: var(--border-radius-sm);
+    box-shadow: var(--shadow-md);
     padding: 14px 18px;
-    font-size: 16px;
+    font-size: var(--font-size-base);
     font-family: 'Inter', sans-serif;
-    color: #333;
+    color: var(--text-primary);
     outline: none;
 }
 
 .input::placeholder {
-    color: #b5b5b5;
-    font-size: 12px;
+    color: var(--border-color);
+    font-size: var(--font-size-xs);
 }
 
 .box-infor {
-    padding: 10px 20px;
+    padding: var(--spacing-md) 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -289,7 +289,7 @@
 
 .infor-title {
     font-weight: bold;
-    font-size: 16px;
+    font-size: var(--font-size-base);
     margin-bottom: 2px;
 }
 
@@ -300,8 +300,8 @@
     column-gap: 40px;
     row-gap: 2px;
     line-height: 1.3;
-    font-size: 14px;
-    color: #000;
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
 }
 
 .sign-row {
@@ -320,13 +320,13 @@
 .sign .line {
     width: 178px;
     height: 1px;
-    background: #000;
+    background: var(--text-primary);
     margin-bottom: 6px;
     /* ระยะระหว่างเส้นกับคำอธิบาย */
 }
 
 .label {
-    font-size: 14px;
+    font-size: var(--font-size-sm);
 }
 
 @media print {
@@ -357,7 +357,7 @@
         margin: 0 !important;
         padding: 0 !important;
         width: 100% !important;
-        background: #fff !important;
+        background: var(--bg-card) !important;
     }
 
     /* กันบล็อกสำคัญถูกตัดหน้า */
@@ -392,19 +392,19 @@
     width: 320px;
     height: 190px;
     margin: 10px auto;
-    padding: 10px 0 8px 0;
-    border: 1px dashed #000;
+    padding: var(--spacing-md) 0 8px 0;
+    border: 1px dashed var(--text-primary);
     /* เส้นกรอบจุดไข่ปลา */
     text-align: center;
     /* จัดทุกอย่างให้อยู่กึ่งกลาง */
 }
 
 .title-bar {
-    font-size: 18px;
+    font-size: var(--font-size-lg);
     font-weight: bold;
 }
 
 .title-bar2 {
-    font-size: 14px;
+    font-size: var(--font-size-sm);
     font-weight: bold;
 }

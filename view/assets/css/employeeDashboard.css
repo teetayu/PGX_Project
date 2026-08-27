@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
 }
 
 /* headerSetting */
@@ -31,7 +31,7 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color: #fff;
+    background-color: var(--bg-card);
 }
 
 .topLeft {
@@ -60,7 +60,7 @@
 /* StyleContentCeter */
 
 .center {
-    background-color: #E6FFED;
+    background-color: var(--bg-secondary);
 }
 
 .centerOne h1 {
@@ -71,7 +71,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    padding: var(--spacing-lg);
     font-family: Arial, sans-serif;
 }
 
@@ -79,9 +79,9 @@
     display: flex;
     align-items: center;
     background: var(--greenOriginalRight);
-    border-radius: 12px;
+    border-radius: var(--border-radius-lg);
     padding: 8px 12px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow-md);
     color: white;
     margin-right: 20px;
 }
@@ -95,17 +95,17 @@
 
 .search-container input[type="text"] {
     border: none;
-    border-radius: 8px;
-    padding: 10px;
+    border-radius: var(--border-radius-md);
+    padding: var(--spacing-md);
     font-size: 1rem;
     width: 350px;
 }
 
 .search-container .search-btn {
-    background-color: #C0FFD2;
+    background-color: var(--border-color);
     border: none;
-    border-radius: 8px;
-    padding: 10px 18px;
+    border-radius: var(--border-radius-md);
+    padding: var(--spacing-md) 18px;
     margin-left: 10px;
     cursor: pointer;
     font-weight: bold;
@@ -119,14 +119,14 @@
 
 .buttonText {
     text-decoration: none;
-    color: #000;
+    color: var(--text-primary);
 }
 
 .action-btn {
-    background-color: #60DB83;
-    color: #000;
+    background-color: var(--accent-secondary);
+    color: var(--text-primary);
     border: none;
-    border-radius: 8px;
+    border-radius: var(--border-radius-md);
     padding: 12px 22px;
     font-size: 1rem;
     font-weight: bold;
@@ -134,7 +134,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow-md);
 }
 
 .action-btn i {
@@ -146,7 +146,7 @@
 .centerContent {
     width: 100%;
     max-width: 1600px;
-    padding: 20px 40px 40px;
+    padding: var(--spacing-lg) 40px 40px;
     display: flex;
     flex-direction: row;
 }
@@ -162,16 +162,16 @@
 
 .stat-card {
     flex: 1;
-    padding: 20px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-md);
     display: flex;
     flex-direction: column;
 }
 
 .stat-title {
     font-size: 1rem;
-    color: #333;
+    color: var(--text-primary);
     margin-bottom: 8px;
 }
 
@@ -181,15 +181,15 @@
 }
 
 .stat-card.card-white {
-    background-color: #ffffff;
+    background-color: var(--bg-card);
 }
 
 .stat-card.card-white .stat-value {
-    color: #000;
+    color: var(--text-primary);
 }
 
 .stat-card.card-yellow {
-    background-color: #fff3cd;
+    background-color: var(--border-light);
 }
 
 .stat-card.card-yellow .stat-value {
@@ -197,19 +197,19 @@
 }
 
 .stat-card.card-green {
-    background-color: #d1e7dd;
+    background-color: var(--border-color);
 }
 
 .stat-card.card-green .stat-value {
-    color: #0f5132;
+    color: var(--accent-primary-hover);
 }
 
 .stat-card.card-red {
-    background-color: #f8d7da;
+    background-color: var(--border-light);
 }
 
 .stat-card.card-red .stat-value {
-    color: #58151c;
+    color: var(--text-primary);
 }
 
 .textCenter {
@@ -239,10 +239,10 @@
 }
 
 .card {
-    background-color: #ffffff;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-    border: 1px solid #e0e0e0;
+    background-color: var(--bg-card);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-light);
     padding: 0;
     overflow: hidden;
 }
@@ -285,10 +285,10 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #f9f9f9;
-    border: 1px dashed #ccc;
-    border-radius: 8px;
-    color: #888;
+    background-color: var(--bg-main);
+    border: 1px dashed var(--border-color);
+    border-radius: var(--border-radius-md);
+    color: var(--text-muted);
 }
 
 .usage-list {
@@ -300,8 +300,8 @@
 .usage-list li {
     display: flex;
     justify-content: space-between;
-    padding: 10px 0;
-    border-bottom: 1px solid #f0f0f0;
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--bg-secondary);
     font-size: 0.95rem;
 }
 
@@ -324,7 +324,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 12px 0;
-    border-bottom: 1px solid #f0f0f0;
+    border-bottom: 1px solid var(--bg-secondary);
     font-size: 0.95rem;
 }
 
@@ -342,14 +342,14 @@
 .case-list .case-code {
     flex-basis: 25%;
     text-align: center;
-    color: #555;
+    color: var(--text-secondary);
 }
 
 .case-list .case-date,
 .case-list .case-status {
     flex-basis: 40%;
     text-align: right;
-    color: #555;
+    color: var(--text-secondary);
 }
 
 .dot {
@@ -370,11 +370,11 @@
 }
 
 .green-dot {
-    background-color: #6fcf97;
+    background-color: var(--accent-secondary);
 }
 
 .text-red {
-    color: #d9534f;
+    color: var(--accent-red);
     font-weight: bold;
 }
 
@@ -384,16 +384,16 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color: #D9D9D9;
-    padding: 20px 40px;
-    border-top: 1px solid #e0e0e0;
-    color: #555;
+    background-color: var(--border-color);
+    padding: var(--spacing-lg) 40px;
+    border-top: 1px solid var(--border-light);
+    color: var(--text-secondary);
 }
 
 .bottomLeft h2 {
     font-size: 1.1rem;
     margin-bottom: 10px;
-    color: #333;
+    color: var(--text-primary);
 }
 
 .bottomLeft p {
@@ -407,7 +407,7 @@
     background: var(--greenOriginalRight);
     cursor: pointer;
     border: none;
-    border-radius: 8px;
+    border-radius: var(--border-radius-md);
     color: white;
     font-weight: bold;
     transition: background-color 0.2s ease;

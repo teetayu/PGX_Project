@@ -6,11 +6,11 @@
 }
 
 :root {
-    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
-    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --greenOriginalBottom: linear-gradient(to bottom, var(--accent-primary-hover), var(--accent-primary));
+    --greenOriginalRight: linear-gradient(to right, var(--accent-primary-hover), var(--accent-primary));
     --fontColorBlack: rgb(0, 0, 0);
     --fontColorWhite: rgb(255, 255, 255);
-    --backgroundColor: #E6FFED;
+    --backgroundColor: var(--bg-secondary);
     --backgroundColorWhite: #ffff;
 }
 
@@ -50,16 +50,16 @@
 	width: calc(var(--frame-width) - var(--sidebar-width));
 	height: var(--frame-height);
 	padding: var(--frame-padding);
-	background-color: #E6FFED;
+	background-color: var(--bg-secondary);
 	overflow-y: auto;
 	position: relative;
-	border-left: 2px solid #ffffff;
+	border-left: 2px solid var(--bg-card);
 }
 header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	background-color: #E6FFED;
+	background-color: var(--bg-secondary);
 	padding: 18px 30px;
 	margin: -20px -20px 20px -20px;
 	border-bottom: 1px solid rgba(0,0,0,0.06);
@@ -69,7 +69,7 @@ header {
 header h2 {
 	margin: 0;
 	font-size: 48px;
-	color: #111;
+	color: var(--text-primary);
 	font-weight: 700;
 }
 
@@ -84,8 +84,8 @@ header h2 {
 .user-profile .sep {
 	width: 1px;
 	height: 28px;
-	background: #000000;
-	border-radius: 1px;
+	background: var(--text-primary);
+	border-radius: var(--border-radius-sm);
 	margin-right: 8px;
 }
 
@@ -96,7 +96,7 @@ header h2 {
 	width: 36px;
 	height: 36px;
 	border-radius: 50%;
-	border: 1px solid #000000;
+	border: 1px solid var(--text-primary);
 	background: transparent;
 }
 
@@ -107,11 +107,11 @@ header h2 {
 }
 
 .user-profile .user-chip {
-	background: #60DB83;
-	color: #000000;
+	background: var(--accent-secondary);
+	color: var(--text-primary);
 	padding: 8px 14px;
-	border-radius: 20px;
-	font-size: 14px;
+	border-radius: var(--border-radius-pill);
+	font-size: var(--font-size-sm);
 	font-weight: 600;
 }
 
@@ -120,14 +120,14 @@ header h2 {
 	grid-template-columns: 3fr 2fr;
 	gap: 20px;
 	width: 100%;
-	padding: 20px;
+	padding: var(--spacing-lg);
 }
 
 .genotype-section {
 	background-color: white;
-	padding: 20px;
-	border-radius: 10px;
-	border: 2px solid #000000;
+	padding: var(--spacing-lg);
+	border-radius: var(--border-radius-md);
+	border: 2px solid var(--text-primary);
 }
 
 .input-group {
@@ -139,25 +139,25 @@ header h2 {
 
 .input-group label {
 	min-width: 150px;
-	color: #333;
-	font-size: 14px;
+	color: var(--text-primary);
+	font-size: var(--font-size-sm);
 }
 
 input[type="text"] {
 	width: 100px;
 	padding: 6px 10px;
-	border: 2px solid #000000;
-	border-radius: 4px;
-	background-color: #ffffff;
-	font-size: 14px;
+	border: 2px solid var(--text-primary);
+	border-radius: var(--border-radius-sm);
+	background-color: var(--bg-card);
+	font-size: var(--font-size-sm);
 }
 
 textarea {
 	width: 100%;
-	padding: 10px;
-	border: 2px solid #000000;
-	border-radius: 4px;
-	background-color: #ffffff;
+	padding: var(--spacing-md);
+	border: 2px solid var(--text-primary);
+	border-radius: var(--border-radius-sm);
+	background-color: var(--bg-card);
 	min-height: 80px;
 	resize: none;
 }
@@ -165,23 +165,23 @@ textarea {
 .patient-info {
 	background: white;
 	padding: 0;
-	border-radius: 8px;
-	border: 2px solid #000000;
+	border-radius: var(--border-radius-md);
+	border: 2px solid var(--text-primary);
 	height: fit-content;
 }
 
 .patient-info h2 {
 	background-color: white;
-	color: #333;
+	color: var(--text-primary);
 	margin: 0;
 	padding: 12px 15px;
-	font-size: 16px;
-	border-bottom: 2px solid #fffdfd;
+	font-size: var(--font-size-base);
+	border-bottom: 2px solid var(--bg-card);
 	text-align: center;
 }
 
 .info-grid {
-	padding: 15px;
+	padding: var(--spacing-md);
 	display: grid;
 	gap: 12px;
 }
@@ -195,13 +195,13 @@ textarea {
 }
 
 .info-item label {
-	color: #666;
-	font-size: 14px;
+	color: var(--text-secondary);
+	font-size: var(--font-size-sm);
 }
 
 .info-item span {
-	color: #333;
-	font-size: 14px;
+	color: var(--text-primary);
+	font-size: var(--font-size-sm);
 	font-weight: 500;
 }
 
@@ -212,13 +212,13 @@ textarea {
 .predicted-section label, .recommendation-section label {
 	display: block;
 	margin-bottom: 5px;
-	color: #666;
+	color: var(--text-secondary);
 }
 
 .predicted-section textarea {
 	width: 773px;
 	height: 89px;
-	border: 2px solid #000000;
+	border: 2px solid var(--text-primary);
 }
 
 @media (max-width: 980px) {
@@ -243,15 +243,15 @@ textarea {
 .knowledge2-content {
 	flex: 1 1 auto;
 	padding: 0;
-	background: linear-gradient(180deg, #f3fff1 0%, #e1f3db 55%, #d2eccb 100%);
+	background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--border-light) 55%, var(--border-color) 100%);
 }
 
 .knowledge2-content header {
-	background: #ffffff;
+	background: var(--bg-card);
 	margin: 0 0 32px;
 	padding: 26px 56px;
 	border-radius: 0;
-	box-shadow: 0 4px 12px rgba(16, 72, 34, 0.08);
+	box-shadow: var(--shadow-md);
 }
 
 .knowledge2-header {
@@ -259,7 +259,7 @@ textarea {
 	padding: 0;
 	background: transparent;
 	border: none;
-	box-shadow: none;
+	box-shadow: var(--shadow-md);
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
@@ -268,7 +268,7 @@ textarea {
 .knowledge2-header h1 {
 	font-size: 48px;
 	font-weight: 700;
-	color: #111111;
+	color: var(--text-primary);
 	margin: 0;
 	letter-spacing: normal;
 }
@@ -282,8 +282,8 @@ textarea {
 .knowledge2-header-separator {
 	width: 2px;
 	height: 42px;
-	background: #000000;
-	border-radius: 1px;
+	background: var(--text-primary);
+	border-radius: var(--border-radius-sm);
 }
 
 .knowledge2-search-button {
@@ -294,8 +294,8 @@ textarea {
 	justify-content: center;
 	border-radius: 50%;
 	border: 1.8px solid rgba(34, 104, 58, 0.6);
-	background: #ffffff;
-	box-shadow: 0 6px 18px rgba(22, 64, 37, 0.18);
+	background: var(--bg-card);
+	box-shadow: var(--shadow-md);
 	cursor: pointer;
 }
 
@@ -320,14 +320,14 @@ textarea {
 
 .knowledge2-header-chip {
 	border: none;
-	border-radius: 24px;
-	padding: 10px 28px;
-	background: #60db83;
-	color: #0d2816;
-	font-size: 16px;
+	border-radius: var(--border-radius-pill);
+	padding: var(--spacing-md) 28px;
+	background: var(--accent-secondary);
+	color: var(--text-primary);
+	font-size: var(--font-size-base);
 	font-weight: 600;
 	cursor: pointer;
-	box-shadow: 0 6px 18px rgba(22, 64, 37, 0.18);
+	box-shadow: var(--shadow-md);
 }
 
 .knowledge2-section {
@@ -340,11 +340,11 @@ textarea {
 	.knowledge2-card {
 		width: min(1480px, 100%);
 		max-width: 1480px;
-		background: #ffffff;
-		border: 2px solid #244c2e;
-		border-radius: 26px;
+		background: var(--bg-card);
+		border: 2px solid var(--accent-primary-hover);
+		border-radius: var(--border-radius-pill);
 		padding: 28px 30px 36px;
-		box-shadow: 0 18px 36px rgba(21, 63, 35, 0.15);
+		box-shadow: var(--shadow-md);
 	}
 
 	.knowledge2-card-head {
@@ -359,36 +359,36 @@ textarea {
 	.knowledge2-tabs {
 		display: inline-flex;
 		gap: 10px;
-		background: #f1f7f0;
+		background: var(--bg-secondary);
 		border: 1px solid rgba(20, 60, 32, 0.2);
-		border-radius: 32px;
+		border-radius: var(--border-radius-pill);
 		padding: 4px;
 	}
 
 	.knowledge2-tab {
 		border: none;
-		border-radius: 28px;
-		padding: 10px 28px;
+		border-radius: var(--border-radius-pill);
+		padding: var(--spacing-md) 28px;
 		background: transparent;
-		color: #2a4d33;
-		font-size: 16px;
+		color: var(--accent-primary-hover);
+		font-size: var(--font-size-base);
 		font-weight: 600;
 		cursor: pointer;
 		transition: all 0.2s ease;
 	}
 
 	.knowledge2-tab.is-active {
-		background: linear-gradient(180deg, #268432 0%, #1d5b28 100%);
-		color: #ffffff;
-		box-shadow: 0 6px 12px rgba(30, 120, 54, 0.3);
+		background: linear-gradient(180deg, var(--accent-primary) 0%, var(--accent-primary-hover) 100%);
+		color: var(--bg-card);
+		box-shadow: var(--shadow-md);
 	}
 
 	.knowledge2-card-icon {
 		width: 44px;
 		height: 44px;
 		border-radius: 100%;
-		background: radial-gradient(circle at 40% 40%, #a9f3a0 0%, #60db83 55%, #3ea956 100%);
-		border: 2px solid #111111;
+		background: radial-gradient(circle at 40% 40%, #a9f3a0 0%, var(--accent-secondary) 55%, var(--accent-primary) 100%);
+		border: 2px solid var(--text-primary);
 		display: flex;
 		align-items: center;
 		justify-content: center;
@@ -413,23 +413,23 @@ textarea {
 		align-items: center;
 		justify-content: space-between;
 		padding: 18px 24px;
-		background: #f7f7f6;
+		background: var(--bg-secondary);
 		border: 1px solid rgba(22, 60, 34, 0.15);
-		border-radius: 18px;
+		border-radius: var(--border-radius-xl);
 	}
 
 	.knowledge2-item-text {
-		font-size: 18px;
+		font-size: var(--font-size-lg);
 		font-weight: 600;
-		color: #1f3826;
+		color: var(--text-primary);
 	}
 
 	.knowledge2-download {
 		width: 48px;
 		height: 48px;
-		border-radius: 14px;
-		border: 2px solid #111111;
-		background: #ffffff;
+		border-radius: var(--border-radius-lg);
+		border: 2px solid var(--text-primary);
+		background: var(--bg-card);
 		display: flex;
 		align-items: center;
 		justify-content: center;
@@ -439,7 +439,7 @@ textarea {
 	}
 
 	.knowledge2-download:hover {
-		background: #ebf6ea;
+		background: var(--bg-secondary);
 	}
 
 	.knowledge2-download-icon {
