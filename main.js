@@ -42,7 +42,7 @@ function createWindow() {
   });
 
   // โหลดไฟล์ HTML
-  win.loadFile(path.join(__dirname, 'view', 'loginMain.html'))
+  win.loadFile(path.join(__dirname, 'view', 'pages', 'loginMain.html'))
     .catch((err) => {
       console.error('Failed to load admin-manage-user.html:', err);
     });

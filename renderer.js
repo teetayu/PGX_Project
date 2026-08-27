@@ -241,32 +241,18 @@ if (searchForm) {
 // document.getElementById("role").addEventListener("change", applyFilters);
 
 document.addEventListener("DOMContentLoaded", () => {
-    const loginBtn = document.getElementById("login-btn");
-    if (loginBtn) {
-        loginBtn.addEventListener("click", async () => {
-            // login logic
-        });
-    }
-
-  loginBtn.addEventListener("click", async () => {
-    const email = document.getElementById("email").value;
-    const password = document.getElementById("password").value;
-    
-
-    if (!email || !password) {
-      alert("กรุณากรอกอีเมลและรหัสผ่าน");
-      return;
-    }
-
-    try {
-      const res = await window.electronAPI.login(email, password);
-
+  const loginBtn = document.getElementById("login-btn");
+  if (loginBtn) {
+    loginBtn.addEventListener("click", async () => {
+      const email = document.getElementById("email").value;
+      const password = document.getElementById("password").value;
       
-      if (!res.success) {
-          alert(res.message);
-          return;
+      if (!email || !password) {
+        alert("กรุณากรอกอีเมลและรหัสผ่าน");
+        return;
       }
 
+<<<<<<< Updated upstream
       // ✅ ถ้าเป็น admin ให้ไปหน้า admin-manage-user.html
       if (res.isAdmin) {
           window.location.href = "C:\\GitHub Desktop\\PGxSystem\\view\\admin-manage-user.html";
@@ -297,10 +283,55 @@ document.addEventListener("DOMContentLoaded", () => {
       alert("เกิดข้อผิดพลาดในการเข้าสู่ระบบ");
     }
   });
+=======
+      try {
+        const res = await window.electronAPI.login(email, password);
+        
+        if (!res.success) {
+            alert(res.message);
+            return;
+        }
+
+        // บันทึกข้อมูล user ลง sessionStorage
+        sessionStorage.setItem('currentUser', JSON.stringify(res.user));
+
+        // ✅ ถ้าเป็น admin ให้ไปหน้า adminManageUser.html
+        if (res.isAdmin) {
+            window.location.href = "adminManageUser.html";
+            return;
+        }
+
+        // ถ้าไม่ใช่ admin ใช้ role_id ตัดสินใจ
+        switch (res.user.role_id) {
+            case 1:
+                window.location.href = "doctorReport.html";
+                break;
+            case 2:
+                window.location.href = "pharmacyReport.html";
+                break;
+            case 3:
+                window.location.href = "MedicalTechSend.html";
+                break;
+            case 4:
+                window.location.href = "userPatientNew.html";
+                break;
+            default:
+                alert("role_id ไม่ถูกต้อง");
+                break;
+        }
+
+      } catch (err) {
+        console.error("Login failed:", err);
+        alert("เกิดข้อผิดพลาดในการเข้าสู่ระบบ");
+      }
+    });
+  }
+>>>>>>> Stashed changes
 });
 //login section end
 
 //new patient section start
+<<<<<<< Updated upstream
 const patientFormEl = document.getElementById('patientForm');
 if (patientFormEl) {
   patientFormEl.addEventListener('submit', async (e) => {
@@ -321,14 +352,41 @@ if (patientFormEl) {
         height: parseFloat(document.querySelector('[name="heightCm"]').value),
         annotation: document.querySelector('[name="text"]').value
     };
+=======
+const patientForm = document.getElementById('patientForm');
+if (patientForm) {
+    patientForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
 
-    try {
-        const res = await window.electronAPI.createPatient(data);
-        if (res.success) {
-            alert('บันทึกข้อมูลสำเร็จ');
-        } else {
-            alert('เกิดข้อผิดพลาด: ' + res.message);
+        const data = {
+            fname: document.querySelector('[name="firstName"]').value,
+            lname: document.querySelector('[name="lastName"]').value,
+            age: parseInt(document.querySelector('[name="age"]').value),
+            gender: document.querySelector('[name="gender"]:checked')?.value,
+            id_number: document.querySelector('[name="Idnumber"]').value,
+            phone_number: document.querySelector('[name="phone"]').value,
+            physician: document.querySelector('[name="physician"]').value, // ตอนนี้เป็น physician_id แล้ว
+            hospital: document.querySelector('[name="hospital"]').value,   // ตอนนี้เป็น hospital_id แล้ว
+            request_date: document.querySelector('[name="requestDate"]').value,
+            report_date: document.querySelector('[name="reportedDate"]').value,
+            weight: parseFloat(document.querySelector('[name="weightKg"]').value),
+            height: parseFloat(document.querySelector('[name="heightCm"]').value),
+            annotation: document.querySelector('[name="text"]').value
+        };
+>>>>>>> Stashed changes
+
+        try {
+            const res = await window.electronAPI.createPatient(data);
+            if (res.success) {
+                alert('บันทึกข้อมูลสำเร็จ');
+            } else {
+                alert('เกิดข้อผิดพลาด: ' + res.message);
+            }
+        } catch (err) {
+            console.error('Error saving patient:', err);
+            alert('เกิดข้อผิดพลาดในการบันทึกข้อมูล');
         }
+<<<<<<< Updated upstream
     } catch (err) {
         console.error('Error saving patient:', err);
         alert('เกิดข้อผิดพลาดในการบันทึกข้อมูล');
@@ -336,6 +394,44 @@ if (patientFormEl) {
   });
 }
 
+=======
+    });
+}
+//ดึงข้อมูลแพทย์
+document.addEventListener('DOMContentLoaded', async () => {
+  // โหลดรายชื่อแพทย์
+  try {
+    const physicianSelect = document.getElementById('physician-select');
+    if (physicianSelect) {
+      const physicians = await window.electronAPI.getPhysicians();
+      physicians.forEach(p => {
+        const opt = document.createElement('option');
+        opt.value = p.physician_id;
+        opt.textContent = p.name;
+        physicianSelect.appendChild(opt);
+      });
+    }
+  } catch (err) {
+    console.error('Error loading physicians:', err);
+  }
+
+  // โหลดรายชื่อโรงพยาบาล
+  try {
+    const hospitalSelect = document.getElementById('hospital-select');
+    if (hospitalSelect) {
+      const hospitals = await window.electronAPI.getHospitals();
+      hospitals.forEach(h => {
+        const opt = document.createElement('option');
+        opt.value = h.hospital_id;
+        opt.textContent = h.name;
+        hospitalSelect.appendChild(opt);
+      });
+    }
+  } catch (err) {
+    console.error('Error loading hospitals:', err);
+  }
+});
+>>>>>>> Stashed changes
 
 
 // โหลดข้อมูลผู้ใช้ตอนหน้าเว็บพร้อม

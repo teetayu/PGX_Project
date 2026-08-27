@@ -1,0 +1,332 @@
+.reportDetailPage {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--bg-main);
+}
+
+.main-content {
+    flex-grow: 1;
+    margin-left: 280px; /* from sidebar */
+    padding: var(--spacing-xl);
+    display: flex;
+    flex-direction: column;
+}
+
+.patient2-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-card);
+    padding: var(--spacing-lg) var(--spacing-xl);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    margin-bottom: var(--spacing-xl);
+}
+
+.patient2-header h1 {
+    margin: 0;
+    font-size: var(--font-size-xl);
+}
+
+.patient2-header-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.patient2-header-separator {
+    width: 1px;
+    height: 42px;
+    background: var(--border-color);
+}
+
+.patient2-header-profile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.patient2-header-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+}
+
+.patient2-header-chip {
+    border: none;
+    border-radius: 24px;
+    padding: 10px 24px;
+    background: var(--accent-secondary);
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.result-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: var(--spacing-xl);
+}
+
+.result-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.result-card-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.result-card-icon-container {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(39, 129, 51, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.verify-status {
+    display: flex;
+    gap: 32px;
+}
+
+.verify-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+}
+
+.verify-dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: var(--border-color); /* Default gray */
+}
+
+.verify-dot.green {
+    background-color: var(--accent-green);
+}
+
+.verify-dot.red {
+    background-color: var(--accent-red);
+}
+
+.result-card-body {
+    background: var(--bg-main);
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--border-color);
+    padding: var(--spacing-xl);
+}
+
+.result-meta {
+    margin-bottom: var(--spacing-md);
+    font-weight: 700;
+}
+
+.result-meta .label {
+    font-size: var(--font-size-lg);
+    color: var(--text-secondary);
+}
+
+.result-meta .value {
+    font-size: var(--font-size-xl);
+    color: var(--text-primary);
+}
+
+.result-info-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-card);
+    border-radius: var(--border-radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    margin-bottom: var(--spacing-lg);
+}
+
+.result-info-table th, .result-info-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.result-info-table th {
+    font-weight: 600;
+    color: var(--text-secondary);
+    background: var(--bg-main);
+    width: 25%;
+}
+
+.result-info-table td .field {
+    border: none;
+    background: transparent;
+    font-weight: 500;
+    color: var(--text-primary);
+    width: 100%;
+}
+
+.result-info-table td input.field {
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 4px 8px;
+    background: var(--bg-card);
+}
+
+.geno-section {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+}
+
+.geno-row {
+    display: flex;
+    border-bottom: 1px solid var(--border-color);
+    min-height: 40px;
+}
+
+.geno-row:last-child {
+    border-bottom: none;
+}
+
+.geno-left {
+    flex: 0 0 40%;
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    background: var(--bg-main);
+    border-right: 1px solid var(--border-color);
+}
+
+.geno-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+}
+
+.geno-label {
+    font-weight: 600;
+    color: var(--text-secondary);
+    min-width: 150px;
+}
+
+.geno-text {
+    font-weight: 600;
+}
+
+.geno-input {
+    width: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 6px 12px;
+}
+
+.result-card-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: var(--spacing-xl);
+}
+
+.result-footer-left {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.btn-confirm {
+    padding: 10px 24px;
+    background-color: var(--accent-green);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-revise {
+    padding: 10px 24px;
+    background-color: var(--accent-red);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.print-button {
+    padding: 10px 24px;
+    background-color: var(--accent-primary);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Modals */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
+.modal-box {
+    background: var(--bg-card);
+    padding: var(--spacing-xl);
+    border-radius: var(--border-radius-lg);
+    width: 90%;
+    max-width: 500px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-md);
+}
+
+.modal-textarea {
+    width: 100%;
+    height: 120px;
+    margin-bottom: var(--spacing-md);
+    padding: var(--spacing-sm);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--spacing-md);
+}
+
+.modal-btn {
+    padding: 8px 16px;
+    border-radius: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.modal-btn.cancel {
+    background: var(--bg-secondary);
+}
+
+.modal-btn.submit {
+    background: var(--accent-primary);
+    color: white;
+}

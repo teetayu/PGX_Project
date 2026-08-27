@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage User</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/sidebar.css">
+    <link rel="stylesheet" href="../assets/css/adminManageUser.css">
+</head>
+<body>
+    <div class="adminManageUserPage">
+        
+        <!-- Sidebar container -->
+        <div class="sidebarAdmin" id="sidebarAdmin"></div>
+
+        <div class="main-content">
+            <div class="header">
+                <h1>Admin Dashboard</h1>
+                <p>Manage system users, roles, and access levels</p>
+            </div>
+
+            <div class="content">
+                <!-- Search and Actions -->
+                <div class="content-box">
+                    <div class="box-left">
+                        <form class="search-bar" id="search-form">
+                            <div class="input-group-horizontal">
+                                <label for="username">Search User</label>
+                                <input type="text" id="username" placeholder="Name or email">
+                            </div>
+
+                            <div class="input-group-horizontal">
+                                <label for="role">Role</label>
+                                <select id="role" name="role">
+                                    <option value="all">All Roles</option>
+                                    <option value="admin">Admin</option>
+                                    <option value="user">User</option>
+                                </select>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">Search</button>
+                        </form>
+                    </div>
+
+                    <div class="box-right">
+                        <button class="add-user-button btn btn-primary">Create New User</button>
+                    </div>
+                </div>
+
+                <!-- User Table -->
+                <div class="content-box-two">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>E-mail</th>
+                                <th>Role</th>
+                                <th>Access Level</th>
+                                <th>Date Added</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="user-table-body">
+                            <!-- Populated by renderer.js -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit User Modal -->
+    <div id="user-modal-overlay" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header-close">
+                <span id="close-modal-btn" class="modal-close">&times;</span>
+            </div>
+
+            <div class="modal-header">
+                <h2 id="modal-title">Edit User Details</h2>
+            </div>
+
+            <div class="modal-body">
+                <form class="form-grid" id="edit-user-form">
+                    <div class="form-column">
+                        <div class="form-group">
+                            <label for="modal-firstname">First Name & Last Name</label>
+                            <div class="input-with-icon">
+                                <div class="input-group-horizontal">
+                                    <input type="text" id="modal-firstname" placeholder="First Name">
+                                    <input type="text" id="modal-lastname" placeholder="Last Name">
+                                </div>
+                                <span class="field-icon">&#9998;</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="modal-email">Email</label>
+                            <div class="input-with-icon">
+                                <input type="email" id="modal-email" placeholder="example@email.com">
+                                <span class="field-icon">&#9998;</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="modal-password">Password</label>
+                            <div class="input-with-icon">
+                                <input type="password" id="modal-password" value="●●●●●●●●">
+                                <span class="field-icon">&#9998;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-column">
+                        <div class="form-group">
+                            <label for="modal-job-role">Job Role</label>
+                            <div class="input-with-icon">
+                                <select id="modal-job-role">
+                                    <option value="doctor">แพทย์</option>
+                                    <option value="pharmacist">เภสัช</option>
+                                    <option value="medical-staff">นักเทคนิคการแพทย์</option>
+                                    <option value="staff">พนักงาน</option>
+                                </select>
+                                <span class="field-icon">&#9998;</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="modal-access-level">Access Level</label>
+                            <div class="input-with-icon">
+                                <select id="modal-access-level">
+                                    <option value="admin">Admin</option>
+                                    <option value="user">User</option>
+                                </select>
+                                <span class="field-icon">&#9998;</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="modal-confirm-password">Confirm Password</label>
+                            <div class="input-with-icon">
+                                <input type="password" id="modal-confirm-password" value="●●●●●●●●">
+                                <span class="field-icon">&#9998;</span>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <div class="modal-footer">
+                <button class="confirm-btn btn btn-primary">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../../renderer.js"></script>
+    <script src="../assets/js/adminManageUser.js"></script>
+    <script src="../assets/js/sidebar.js"></script>
+</body>
+</html>
