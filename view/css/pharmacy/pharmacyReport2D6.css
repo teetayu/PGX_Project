@@ -1,0 +1,406 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --primary-color: #2b7a3e;
+    --primary-light: #60DB83;
+    --primary-hover: #4dc270;
+    --bg-color: #f8fdf9;
+    --text-dark: #222;
+    --text-gray: #666;
+    --border-color: #e0e0e0;
+    --input-bg: #fff;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* headerSetting */
+
+.pharmacyReport2D6Page {
+    display: flex;
+    flex-direction: row;
+}
+
+.main-content {
+    flex-grow: 1;
+    overflow-y: auto;
+    background-color: var(--bg-color);
+    margin-left: 350px;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 40px;
+    background-color: white;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header h1 {
+    color: var(--primary-color);
+    font-size: 32px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxRight {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    border-left: 1px solid var(--border-color);
+    padding-left: 20px;
+}
+
+.newPatients {
+    align-items: center;
+    border: none;
+    border-radius: 0;
+    background-color: var(--primary-light);
+    color: var(--text-dark);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 25px;
+    transition: background-color 0.2s ease;
+}
+
+.newPatients:hover {
+    background-color: var(--primary-hover);
+}
+
+/* ============ Main content เนื้อหา============ */
+
+.patient2-content {
+    flex: 1 1 auto;
+    padding: 40px 56px;
+    background-color: var(--bg-color);
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.patient2-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 32px 56px 28px;
+    margin: -40px -56px 32px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.patient2-header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.patient2-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.patient2-header-separator {
+    width: 1px;
+    height: 42px;
+    background-color: var(--border-color);
+}
+
+.patient2-search-button {
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+    background: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.patient2-search-button:hover {
+    background-color: #f1f1f1;
+}
+
+.patient2-search-button img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.patient2-header-profile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.patient2-header-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 0;
+    object-fit: contain;
+}
+
+.patient2-header-chip {
+    border: none;
+    border-radius: 0;
+    padding: 10px 28px;
+    background-color: var(--primary-light);
+    color: var(--text-dark);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.patient2-header-chip:hover {
+    background-color: var(--primary-hover);
+}
+
+/* ========== Result Card ========== */
+.result-card {
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    box-shadow: var(--shadow-light);
+    max-width: calc(100% - 112px);
+    width: 100%;
+    margin: 0 auto;
+    padding: 24px;
+    position: relative;
+}
+
+/* หัวการ์ด */
+.result-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0 16px;
+    margin-bottom: 24px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.result-card-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.result-card-title h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* ไอคอนวงกลมด้านซ้าย */
+.result-card-icon-container {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 0;
+    background-color: var(--primary-light);
+}
+
+.result-card-icon-img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+/* ปุ่มพิมพ์ */
+.print-button {
+    border: none;
+    border-radius: 0;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    min-width: 180px;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.print-button:hover {
+    background-color: var(--primary-hover);
+}
+
+/* ตัวเนื้อหาการ์ด */
+.result-card-body {
+    padding: 24px;
+    background-color: #ffffff;
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+}
+
+.result-meta {
+    margin-bottom: 16px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.result-meta .label {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.result-meta .value {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* ========== Table ผลตรวจ ส่วนบน ========== */
+.result-info-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    overflow: hidden;
+    background: #f9f9f9;
+    font-size: 14px;
+    color: var(--text-dark);
+    table-layout: fixed;
+}
+
+.result-info-table th,
+.result-info-table td {
+    border-top: none;
+    border-bottom: 1px solid var(--border-color);
+    padding: 16px 20px;
+    text-align: left;
+}
+
+.result-info-table th {
+    background: #f1f1f1;
+    font-weight: 700;
+    width: 22%;
+    border-left: none;
+    border-right: 1px solid var(--border-color);
+}
+
+.result-info-table td {
+    background: #ffffff;
+    font-weight: 600;
+    border-left: none;
+    border-right: none;
+    word-wrap: break-word;
+}
+
+.result-info-table tr:last-child th,
+.result-info-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* ลบเส้นคั่นแนวนอน 3 แถวแรก */
+.result-info-table tr:nth-child(-n+3) th,
+.result-info-table tr:nth-child(-n+3) td {
+    border-bottom: none !important;
+}
+
+/* ช่อง input-like */
+.field {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 40px;
+    padding: 8px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: var(--text-dark);
+    box-shadow: none;
+    width: 100%;
+    transition: border-color 0.2s ease;
+}
+
+.field:focus {
+    outline: none;
+    border-color: var(--primary-light);
+}
+
+/* ===== GENOTYPE BLOCK ===== */
+
+.geno-section {
+    width: 100%;
+    background: #ffffff;
+    border-top: none !important;
+}
+
+.geno-row {
+    display: flex;
+    min-height: 40px;
+    border-top: 1px solid var(--border-color);
+}
+
+/* เอาเส้นบนแถวแรกออก (ยีนที่ตรวจ) */
+.geno-row:first-child {
+    border-top: none !important;
+}
+
+/* ซ้าย = Label + Genotype */
+.geno-left {
+    flex: 0 0 38%;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 12px;
+}
+
+/* ⭐ เส้นตั้งฝั่งขวาของคอลัมน์ซ้าย (ต่อกันทุกแถว) */
+.geno-row .geno-left {
+    border-right: 1px solid var(--border-color);
+}
+
+/* ขวา = ช่องว่าง */
+.geno-right {
+    flex: 1;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+}
+
+/* indentation Genotype ย่อย */
+.geno-indent {
+    padding-left: 97px;
+}
+
+/* label */
+.geno-label {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--text-gray);
+    white-space: nowrap;
+}
+
+.geno-text {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-dark);
+}
+
+/* ถ้า label ว่าง ให้ Genotype รองลงมาเยื้องให้ตรงบรรทัดบน */
+.geno-row .geno-label:empty+.geno-text {
+    padding-left: 67px;
+}
+
+@media (max-width: 1280px) {
+    .patient2-content {
+        padding: 36px 32px 48px;
+    }
+}

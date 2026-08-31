@@ -1,0 +1,418 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --primary-color: #2b7a3e;
+    --primary-light: #60DB83;
+    --primary-hover: #4dc270;
+    --bg-color: #f8fdf9;
+    --text-dark: #222;
+    --text-gray: #666;
+    --border-color: #e0e0e0;
+    --input-bg: #fff;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.05);
+    
+    --row-h: 28px;
+}
+
+/* headerSetting */
+
+.userPatientOrder {
+    display: flex;
+    flex-direction: row;
+}
+
+.main-content {
+    flex-grow: 1;
+    overflow-y: auto;
+    background-color: var(--bg-color);
+    margin-left: 350px;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 40px;
+    background-color: white;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header h1 {
+    color: var(--primary-color);
+    font-size: 32px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxRight {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    border-left: 1px solid var(--border-color);
+    padding-left: 20px;
+}
+
+.newPatients {
+    align-items: center;
+    border: none;
+    border-radius: 0;
+    background-color: var(--primary-light);
+    color: var(--text-dark);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 25px;
+    transition: background-color 0.2s ease;
+}
+
+.newPatients:hover {
+    background-color: var(--primary-hover);
+}
+
+/* ============ Main content เนื้อหา============ */
+
+.patientBig {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 40px;
+}
+
+.patient-box {  
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+    background-color: #FFFFFF;
+    box-shadow: var(--shadow-light);
+}
+
+.patient {
+    background-color: #f9f9f9;
+    box-sizing: border-box;
+    border-radius: 0;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.order-patient {
+    display: flex;
+    flex-direction: column;
+}
+
+.row-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.form-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.patient-info {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.patient-info p strong {
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--text-gray);
+}
+
+.patient-info p {
+    font-weight: 600;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    color: var(--text-dark);
+}
+
+.row1 {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    align-items: stretch;
+}
+
+.form-label {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 12px 0 8px;
+    color: var(--text-dark);
+}
+
+.input1 {
+    width: 680px;
+    height: 40px;
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+    background-color: #FFFFFF;
+    padding: 8px 12px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+}
+
+.input1:focus, .input2:focus, .input3:focus {
+    outline: none;
+    border-color: var(--primary-light);
+}
+
+.column {
+    display: flex;
+    flex-direction: row;
+}
+
+.input2 {
+    width: 325px;
+    height: 40px;
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+    background-color: #FFFFFF;
+    padding: 8px 12px;
+    font-size: 14px;
+    margin-right: 30px;
+    transition: border-color 0.2s ease;
+}
+
+.input3 {
+    width: 325px;
+    height: 40px;
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+    background-color: #FFFFFF;
+    padding: 8px 12px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+}
+
+.check-box {
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    padding: 16px;
+    height: 420px;
+    width: 680px;
+}
+
+.sel-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 16px 0 12px;
+    color: var(--text-dark);
+}
+
+.test-tabs {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.check-box hr {
+    border: none;
+    border-top: 1px solid var(--border-color);
+    margin: 0 -16px 12px;
+}
+
+.tab-btn {
+    font-weight: 600;
+    font-size: 11px;
+    display: flex;
+    flex-direction: row;
+    background-color: #f1f1f1;
+    color: var(--text-gray);
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    padding: 10px;
+    cursor: pointer;
+    flex: 1;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+}
+
+.tab-panel {
+    display: none;
+}
+
+.check-grid {
+    display: grid;
+    grid-template-columns: 2.5fr 2fr 2fr;
+    column-gap: 12px;
+    row-gap: 8px;
+    padding: 10px 6px;
+}
+
+.checklist {
+    display: flex;
+    flex-direction: column;
+}
+
+.chk {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    color: var(--text-dark);
+    gap: 8px;
+    margin: 4px 0;
+}
+
+.chk input[type="checkbox"] {
+    accent-color: var(--primary-color);
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin: 24px;
+    border-top: 1px solid var(--border-color);
+    padding-top: 24px;
+}
+
+.btn-secondary {
+    border: none;
+    outline: none;
+    color: #fff;
+    width: 180px;
+    height: 45px;
+    border-radius: 0;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    background-color: var(--primary-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-hover);
+}
+
+.row2 {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.panel-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 12px 0;
+    color: var(--text-dark);
+}
+
+.selected-table {
+    width: 400px;
+    height: 574px;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    background: #ffffff;
+    overflow: hidden;
+    box-shadow: var(--shadow-light);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 13px;
+    position: relative;
+}
+
+.table thead th:first-child,
+.table tbody td:first-child {
+    width: 140px;
+    text-align: center;
+    border-right: none;
+}
+
+/* ----- เส้นแนวตั้งตรงกลาง ----- */
+.table::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 140px;
+    width: 1px;
+    background: var(--border-color);
+    pointer-events: none;
+}
+
+/* ----- เส้นใต้หัวตาราง “เส้นเดียว” ----- */
+.table thead th {
+    border-bottom: 1px solid var(--border-color);
+    padding: 10px 8px;
+    color: var(--text-dark);
+}
+
+/* ไม่ให้เซลล์สร้างเส้นเอง (กันเส้นซ้อน) */
+.table th,
+.table td {
+    border-bottom: none;
+    padding: 8px 12px;
+    line-height: 1.5;
+    color: var(--text-dark);
+}
+
+/* โครงสร้างสำหรับตีเส้นว่างด้วย gradient */
+.table thead,
+.table tbody tr {
+    /* ให้คอลัมน์กว้างเท่ากัน */
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+.table tbody {
+    position: relative;
+    height: 600px;
+    overflow: hidden;
+    border-bottom: none;
+}
+
+/* ปรับความสูงแถวได้จากตัวแปรนี้ */
+.table tbody::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: calc(100% - 1px);
+    /* ลดความสูงลง 1px กันเส้นล่างซ้ำ */
+    pointer-events: none;
+    z-index: 0;
+    background: repeating-linear-gradient(to bottom,
+            transparent,
+            transparent calc(var(--row-h) - 1px),
+            var(--border-color) calc(var(--row-h)),
+            transparent calc(var(--row-h) + 1px));
+}
+
+/* ให้แถวจริงทับบนพื้นหลัง */
+.table tbody tr {
+    position: relative;
+    z-index: 1;
+    font-size: 12px;
+}

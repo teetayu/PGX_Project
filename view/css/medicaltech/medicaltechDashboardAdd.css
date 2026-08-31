@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --primary-color: #2b7a3e;
+    --primary-light: #60DB83;
+    --primary-hover: #4dc270;
+    --bg-color: #f8fdf9;
+    --text-dark: #222;
+    --text-gray: #666;
+    --border-color: #e0e0e0;
+    --input-bg: #fff;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* headerSetting */
+
+.employeeDashboardPage {
+    display: flex;
+    flex-direction: row;
+}
+
+.header h1 {
+    color: var(--primary-color);
+    background-color: white;
+    font-size: 32px;
+    font-weight: 700;
+    padding: 25px 40px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #fff;
+}
+
+.topLeft {
+    font-size: 24px;
+}
+
+.topRight {
+    font-size: 13px;
+}
+
+.topLeft,
+.topRight {
+    display: flex;
+    align-items: center;
+    padding: 25px 40px;
+}
+
+.div2 {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-left: 350px;
+    min-height: 100vh;
+    background-color: var(--bg-color);
+}
+
+/* StyleContentCeter */
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.patient-form-container {
+    height: fit-content;
+    width: 100%;
+    max-width: 1100px;
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    padding: 32px;
+    margin: 50px 0;
+    box-shadow: var(--shadow-light);
+}
+
+.patient-form-container h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: var(--text-dark);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-dark);
+}
+
+.form-group input[type="text"],
+.form-group select,
+.form-group textarea,
+.date-wrapper input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--input-bg);
+    transition: border-color 0.2s ease;
+}
+
+.form-group input[type="text"]:focus,
+.form-group select:focus,
+.form-group textarea:focus,
+.date-wrapper input:focus {
+    outline: none;
+    border-color: var(--primary-light);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #aaa;
+    font-style: italic;
+}
+
+.name-inputs {
+    display: flex;
+    gap: 12px;
+}
+
+.name-inputs input {
+    flex: 1;
+}
+
+.gender-options {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.gender-options div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.gender-options input[type="radio"] {
+    width: auto;
+    accent-color: var(--primary-color);
+}
+
+.gender-options label {
+    margin-bottom: 0;
+    font-weight: 400;
+    color: var(--text-dark);
+}
+
+.date-wrapper {
+    position: relative;
+}
+
+.split-group {
+    display: flex;
+    gap: 12px;
+}
+
+.split-group .form-group {
+    flex: 1;
+}
+
+.form-group.remarks {
+    grid-column: 1 / -1;
+}
+
+.form-group.remarks textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.form-buttons {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.form-buttons button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background-color 0.2s ease;
+}
+
+.btn-secondary {
+    background-color: var(--text-gray);
+}
+
+.btn-secondary:hover {
+    background-color: #555;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="../css/login/loginMain.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="loginPage">
+
+        <div class="left">
+            <div class="welcome-message">
+                <p>Welcome to</p>
+                <h1>SWU-PGx Digital Platform</h1>
+                <p class="subtitle">Empowering personalized medicine and advanced healthcare.</p>
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="login-form">
+                <h2>Login to Your Account</h2>
+                <form class="box-form" id="loginForm">
+                    <div class="input-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                    </div>
+
+                    <div class="login-forgot-password">
+                        <a href="../login/loginForgetPass.html">Forgot your password?</a>
+                    </div>
+
+                    <div class="login-button">
+                        <button type="submit" id="login-btn">LOGIN</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </div>
+    <script src="../renderer.js"></script>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = document.getElementById('login-btn');
+            const originalText = btn.innerText;
+            
+            // Basic animation to show loading state
+            btn.innerText = 'LOGGING IN...';
+            btn.style.opacity = '0.8';
+            btn.style.cursor = 'wait';
+            
+            // Simulate network request delay
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.style.opacity = '1';
+                btn.style.cursor = 'pointer';
+                // Further logic would go here
+            }, 1500);
+        });
+    </script>
+</body>
+
+</html>
+

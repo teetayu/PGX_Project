@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --primary-color: #2b7a3e;
+    --primary-light: #60DB83;
+    --primary-hover: #4dc270;
+    --bg-color: #f8fdf9;
+    --text-dark: #222;
+    --text-gray: #666;
+    --border-color: #e0e0e0;
+    --input-bg: #fff;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.05);
+    
+    --greenOriginalBottom: linear-gradient(to bottom, #305038, #278133);
+    --greenOriginalRight: linear-gradient(to right, #305038, #278133);
+    --fontColorBlack: rgb(0, 0, 0);
+    --fontColorWhite: rgb(255, 255, 255);
+    --backgroundColor: #f8fdf9;
+    --backgroundColorWhite: #ffff;
+}
+
+/* headerSetting */
+
+.doctorReportPage {
+    display: flex;
+    flex-direction: row;
+}
+
+.main-content {
+    flex-grow: 1;
+    overflow-y: auto;
+    background-color: #f8fdf9;
+    margin-left: 350px; /* Assuming sidebar is fixed width */
+    min-height: 100vh;
+    padding: 40px 56px;
+    overflow-x: hidden;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--backgroundColorWhite);
+    padding: 32px 56px 28px;
+    margin: -40px -56px 32px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header h1 {
+    color: var(--primary-color);
+    font-size: 32px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxRight {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    height: 50px;
+    border-left: 1px solid var(--border-color);
+    padding-left: 20px;
+}
+
+.user-img {
+    width: 40px;
+    height: 40px;
+}
+
+.newPatients {
+    align-items: center;
+    border: none;
+    border-radius: 0;
+    background: var(--primary-light);
+    color: var(--fontColorWhite);
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 10px 25px;
+    transition: all 0.3s ease;
+}
+
+.newPatients:hover {
+    background: var(--primary-hover);
+}
+
+/* ======================================================
+   =============== Filter Box Layout =====================
+   ====================================================== */
+
+.tab {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.content-box-one {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    padding: 0;
+    width: 100%;
+}
+
+/* ============ กล่องเขียว ============ */
+.box-left {
+    background: var(--primary-color);
+    border-radius: 0;
+    padding: 24px;
+    color: white;
+    box-shadow: var(--shadow-light);
+
+    width: calc(100% - 240px); /* Leave room for buttons */
+
+    display: grid;
+    /* 4 คอลัมน์เท่ากัน พอดีกล่อง */
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: 20px;
+    row-gap: 20px;
+
+    /* จัด layout ตามที่ต้องการ */
+    grid-template-areas:
+        "name position level status"
+        "date time page .";
+}
+
+/* ฟิลด์แต่ละอัน */
+.filter-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* ช่อง input/select */
+.filter-item input,
+.filter-item select {
+    width: 100%;
+    height: 38px;
+    border-radius: 0;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 0 12px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.filter-item input:focus,
+.filter-item select:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    border-color: white;
+}
+
+.filter-item input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* ===== map filter แต่ละอันลง grid-area ===== */
+/* Remove hardcoded negative margins for better grid alignment */
+.box-left .filter-item:nth-child(1) { grid-area: name; }
+.box-left .filter-item:nth-child(2) { grid-area: position; }
+.box-left .filter-item:nth-child(3) { grid-area: level; }
+.box-left .filter-item:nth-child(4) { grid-area: status; }
+.box-left .filter-item:nth-child(5) { grid-area: date; }
+.box-left .filter-item:nth-child(6) { grid-area: time; }
+.box-left .filter-item:nth-child(7) { grid-area: page; }
+
+/* For date and time which have multiple inputs in one cell */
+.box-left .filter-item:nth-child(5),
+.box-left .filter-item:nth-child(6) {
+    display: flex;
+    gap: 10px;
+}
+
+.box-left .filter-item:nth-child(5) select,
+.box-left .filter-item:nth-child(6) select {
+    width: 50%;
+}
+
+/* label “ถึง” */
+.filter-item .small {
+    font-size: 13px;
+}
+
+/* Option colors to ensure readability inside the select */
+.filter-item select option {
+    background-color: white;
+    color: var(--text-dark);
+}
+
+/* ปุ่มด้านขวา */
+.box-right2 {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 220px;
+}
+
+.search-button {
+    width: 100%;
+    height: 44px;
+    border-radius: 0;
+    border: none;
+    background: var(--primary-light);
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: var(--shadow-light);
+    transition: background-color 0.2s ease;
+}
+
+.search-button:hover {
+    background: var(--primary-hover);
+}
+
+.clear-button {
+    width: 100%;
+    height: 44px;
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+    background: white;
+    color: var(--text-dark);
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: var(--shadow-light);
+    transition: all 0.2s ease;
+}
+
+.clear-button:hover {
+    background: #f1f1f1;
+}
+
+/* ======================================================
+   =================== Tables ============================
+   ====================================================== */
+
+.report-section {
+    width: 100%;
+    margin-top: 24px;
+    padding: 24px;
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+    background-color: #FFFFFF;
+    box-shadow: var(--shadow-light);
+}
+
+.report-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.report-table thead th {
+    font-weight: 700;
+    padding: 16px 12px;
+    border-bottom: 2px solid var(--border-color);
+    color: var(--text-dark);
+    text-align: center;
+}
+
+.report-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.report-table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+.report-table tbody td {
+    padding: 16px 12px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+    color: var(--text-dark);
+    font-size: 14px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 0;
+    border: 1px solid #f5c518;
+    background-color: #fffaf0;
+    color: #b58900;
+    font-size: 12px;
+    font-weight: 700;
+    min-width: 120px;
+    text-align: center;
+}
+
+.select-btn {
+    padding: 8px 16px;
+    background: var(--primary-color);
+    color: white;
+    border-radius: 0;
+    border: none;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.select-btn:hover {
+    background: var(--primary-hover);
+}

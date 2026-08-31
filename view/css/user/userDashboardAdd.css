@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --primary-color: #2b7a3e;
+    --primary-light: #60DB83;
+    --primary-hover: #4dc270;
+    --bg-color: #f8fdf9;
+    --text-dark: #222;
+    --text-gray: #666;
+    --border-color: #e0e0e0;
+    --input-bg: #fff;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* headerSetting */
+
+.userDashboardPage {
+    display: flex;
+    flex-direction: row;
+}
+
+.div2 {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-left: 350px;
+    min-height: 100vh;
+    background-color: var(--bg-color);
+}
+
+.top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: white;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.topLeft,
+.topRight {
+    display: flex;
+    align-items: center;
+    padding: 25px 40px;
+}
+
+.topLeft {
+    font-size: 24px;
+}
+
+.header h1 {
+    color: var(--primary-color);
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.topRight {
+    font-size: 14px;
+    color: var(--text-gray);
+    font-weight: 500;
+}
+
+/* StyleContentCeter */
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.patient-form-container {
+    height: fit-content;
+    width: 100%;
+    max-width: 1200px;
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    padding: 40px;
+    box-shadow: var(--shadow-light);
+}
+
+.patient-form-container h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: var(--text-dark);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 12px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-dark);
+}
+
+.form-group input[type="text"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: var(--text-dark);
+    transition: border-color 0.2s ease;
+}
+
+.form-group input[type="text"]:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-light);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #999;
+    font-style: normal;
+}
+
+.name-inputs {
+    display: flex;
+    gap: 16px;
+}
+
+.name-inputs input {
+    flex: 1;
+}
+
+.gender-options {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding-top: 10px;
+}
+
+.gender-options div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.gender-options input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+.gender-options label {
+    margin-bottom: 0;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.date-wrapper {
+    position: relative;
+}
+
+.date-wrapper input {
+    width: 100%;
+    padding: 10px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+}
+
+.date-wrapper input:focus {
+    outline: none;
+    border-color: var(--primary-light);
+}
+
+.split-group {
+    display: flex;
+    gap: 16px;
+}
+
+.split-group .form-group {
+    flex: 1;
+}
+
+.form-group.remarks {
+    grid-column: 1 / -1;
+}
+
+.form-group.remarks textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.form-buttons {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-top: 32px;
+    border-top: 1px solid var(--border-color);
+    padding-top: 24px;
+}
+
+.form-buttons button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 0;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-secondary {
+    background-color: white;
+    color: var(--text-dark);
+    border: 1px solid var(--border-color) !important;
+}
+
+.btn-secondary:hover {
+    background-color: #f1f1f1;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}

@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --primary-color: #2b7a3e;
+    --primary-light: #60DB83;
+    --primary-hover: #4dc270;
+    --bg-color: #f8fdf9;
+    --text-dark: #222;
+    --text-gray: #666;
+    --border-color: #e0e0e0;
+    --input-bg: #fff;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* headerSetting */
+
+.userPatientNewPage {
+    display: flex;
+    flex-direction: row;
+}
+
+.main-content {
+    flex-grow: 1;
+    overflow-y: auto;
+    background-color: var(--bg-color);
+    margin-left: 350px;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 40px;
+    background-color: white;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header h1 {
+    color: var(--primary-color);
+    font-size: 32px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxRight {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    border-left: 1px solid var(--border-color);
+    padding-left: 20px;
+}
+
+.newPatients {
+    align-items: center;
+    border: none;
+    border-radius: 0;
+    background-color: var(--primary-light);
+    color: var(--text-dark);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 25px;
+    transition: background-color 0.2s ease;
+}
+
+.newPatients:hover {
+    background-color: var(--primary-hover);
+}
+
+/* ============ Main content เนื้อหา============ */
+
+.patientSum {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.patientBig {
+    display: flex;
+    flex-direction: column;
+    padding: 50px 40px;
+    align-items: center;
+}
+
+.patient-box {
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+    background-color: #FFFFFF;
+    padding: 40px;
+    width: 100%;
+    max-width: 1200px;
+    box-shadow: var(--shadow-light);
+}
+
+.form-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 24px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 12px;
+}
+
+/* ==== Form Layout เป็น 3 คอลัมน์ ==== */
+.form1,
+.form2,
+.form3,
+.form4 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+    gap: 24px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-label {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+/* กล่องรวมช่องชื่อ–นามสกุล */
+.name-input {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    width: 100%;
+}
+
+/* กล่องกรอกชื่อ/นามสกุล */
+.input, .input2, .input3, .input4, .input5, .input6 {
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+    background-color: #ffffff;
+    padding: 10px 16px;
+    font-size: 14px;
+    color: var(--text-dark);
+    transition: border-color 0.2s ease;
+}
+
+.input {
+    width: 200px;
+    height: 40px;
+}
+
+.input2 {
+    width: 370px;
+    height: 40px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+select.input2 {
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+}
+
+.input3 {
+    width: 285px;
+    height: 40px;
+}
+
+.input4 {
+    width: 140px;
+    height: 40px;
+}
+
+.input5 {
+    width: 100%;
+    min-width: 600px;
+    height: 80px;
+    resize: vertical;
+}
+
+.input6 {
+    width: 140px;
+    height: 40px;
+}
+
+/* เอฟเฟกต์ตอนคลิก */
+.input:focus, .input2:focus, .input3:focus, .input4:focus, .input5:focus, .input6:focus {
+    outline: none;
+    border-color: var(--primary-light);
+}
+
+.inline {
+    margin-top: 6px;
+    gap: 24px;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.inline label {
+    gap: 8px;
+    display: inline-flex;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-dark);
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.inline input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+    margin: 0;
+    vertical-align: middle;
+}
+
+/*ปุ่ม*/
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-top: 32px;
+    border-top: 1px solid var(--border-color);
+    padding-top: 24px;
+}
+
+.btn-secondary {
+    border: none;
+    outline: none;
+    color: var(--text-dark);
+    background-color: white;
+    border: 1px solid var(--border-color);
+    width: 160px;
+    height: 44px;
+    border-radius: 0;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #f1f1f1;
+}
+
+.btn-primary {
+    border: none;
+    outline: none;
+    color: #fff;
+    width: 200px;
+    height: 44px;
+    border-radius: 0;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    background-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}

@@ -1,0 +1,458 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --primary-color: #2b7a3e;
+    --primary-light: #60DB83;
+    --primary-hover: #4dc270;
+    --bg-color: #f8fdf9;
+    --text-dark: #222;
+    --text-gray: #666;
+    --border-color: #e0e0e0;
+    --input-bg: #fff;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* headerSetting */
+
+.adminManageUserPage {
+    display: flex;
+    flex-direction: row;
+}
+
+.main-content {
+    flex-grow: 1;
+    overflow-y: auto;
+    background-color: var(--bg-color);
+    margin-left: 350px;
+    min-height: 100vh;
+}
+
+.header h1 {
+    color: var(--primary-color);
+    background-color: white;
+    font-size: 32px;
+    font-weight: 700;
+    padding: 25px 40px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* contentBox */
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 30px;
+}
+
+.content-box {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px 0 20px;
+}
+
+.box-left {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    border-radius: 0;
+    background-color: white;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-light);
+}
+
+.search-bar label {
+    color: var(--text-dark);
+    font-weight: 600;
+    margin-right: 8px;
+    font-size: 14px;
+}
+
+.search-bar input[type="text"],
+.search-bar select {
+    border: 1px solid var(--border-color);
+    padding: 10px 16px;
+    border-radius: 0;
+    font-size: 14px;
+    color: var(--text-dark);
+    background-color: #f9f9f9;
+    transition: border-color 0.2s ease;
+}
+
+.search-bar input[type="text"]:focus,
+.search-bar select:focus {
+    outline: none;
+    border-color: var(--primary-light);
+}
+
+.search-bar input[type="text"] {
+    width: 250px;
+}
+
+.search-bar select {
+    width: 150px;
+}
+
+.search-bar label[for="role"] {
+    margin-left: 16px;
+}
+
+.search-bar button {
+    background-color: var(--primary-light);
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    padding: 11px 30px;
+    border-radius: 0;
+    cursor: pointer;
+    margin-left: 16px;
+    transition: background-color 0.2s ease;
+}
+
+.search-bar button:hover {
+    background-color: var(--primary-hover);
+}
+
+.box-right {
+    display: flex;
+    align-items: center;
+}
+
+.add-user-button {
+    font-weight: 600;
+    font-size: 15px;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 0;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: var(--shadow-light);
+    transition: background-color 0.2s ease;
+}
+
+.add-user-button:hover {
+    background-color: var(--primary-hover);
+}
+
+.content-box-two {
+    width: 90%;
+    max-width: 1200px;
+    background-color: #ffffff;
+    border-radius: 0;
+    padding: 24px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-light);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th,
+td {
+    padding: 16px 12px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.font-weight-bold {
+    font-weight: bold;
+}
+
+thead th {
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: 700;
+    border-bottom: 2px solid var(--border-color);
+}
+
+tbody td {
+    font-size: 14px;
+    color: var(--text-dark);
+}
+
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 16px;
+    font-size: 12px;
+    font-weight: 700;
+    color: white;
+    border-radius: 0;
+    width: auto;
+    min-width: 80px;
+    text-align: center;
+}
+
+.badge-admin {
+    background-color: #e53e3e;
+}
+
+.badge-user {
+    background-color: var(--primary-color);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-edit {
+    background-color: white;
+    color: var(--text-dark);
+    border: 1px solid var(--border-color);
+}
+
+.btn-edit:hover {
+    background-color: #f1f1f1;
+}
+
+.btn-delete {
+    background-color: #e53e3e;
+    color: white;
+}
+
+.btn-delete:hover {
+    background-color: #c53030;
+}
+
+/* ======================================== */
+/* ส่วน CSS ของ Pop-up Modal         */
+/* ======================================== */
+
+/* --- 1. สไตล์ของพื้นหลังสีเทา (Overlay) --- */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(2px);
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- 2. สไตล์ของกล่อง Pop-up สีขาว (Modal Content) --- */
+.modal-content {
+    background-color: #ffffff;
+    margin: auto;
+    padding: 32px 40px;
+    border-radius: 0;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 800px;
+    position: relative;
+    animation: slide-down 0.3s ease-out;
+}
+
+/* Animation */
+@keyframes slide-down {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* --- 3. สไตล์ส่วนหัว (Header) --- */
+.modal-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.modal-header-close {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+}
+
+.modal-close {
+    color: var(--text-gray);
+    font-size: 24px;
+    font-weight: normal;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s ease;
+}
+
+.modal-close:hover {
+    color: var(--text-dark);
+}
+
+/* --- 4. สไตล์ส่วนเนื้อหา (Body) และ Form --- */
+.modal-body {
+    padding-bottom: 16px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+  text-align: left;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    box-sizing: border-box;
+    font-size: 14px;
+    background-color: #f9f9f9;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-light);
+}
+
+/* --- สไตล์สำหรับกล่อง Input ที่จะมีไอคอน --- */
+.input-with-icon {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.input-with-icon input,
+.input-with-icon select,
+.input-with-icon .input-group-horizontal {
+    flex-grow: 1;
+    width: 100%;
+}
+
+/* --- สไตล์ของไอคอนดินสอ (✎) --- */
+.field-icon {
+    display: none;
+    font-size: 18px;
+    color: var(--text-gray);
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.modal-is-editing .field-icon {
+    display: block;
+}
+
+/* --- สไตล์สำหรับช่อง Input แนวนอน (ชื่อ-นามสกุล) --- */
+.input-group-horizontal {
+    display: flex;
+    gap: 16px;
+}
+
+.input-group-horizontal input {
+    width: 100%;
+}
+
+/* --- 5. สไตล์ส่วนท้าย (Footer) และปุ่มยืนยัน --- */
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: 24px 0 0;
+    border-top: 1px solid var(--border-color);
+    margin-top: 24px;
+}
+
+.confirm-btn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.confirm-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+/* --- CSS สำหรับหน้าจอมือถือ --- */
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-content {
+        padding: 24px;
+    }
+}
